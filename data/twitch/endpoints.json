@@ -1,0 +1,834 @@
+{
+  "meta": {
+    "source": "https://github.com/twitchdev/twitch-cli",
+    "commit": "fd7dac646eea56c9ac9c1d36893e611de855c21e"
+  },
+  "endpoints": [
+    {
+      "id": "twitch.helix.get.bits.cheermotes",
+      "method": "GET",
+      "path": "/helix/bits/cheermotes",
+      "group": "helix/bits",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/bits/cheermotes.go"
+    },
+    {
+      "id": "twitch.helix.get.bits.leaderboard",
+      "method": "GET",
+      "path": "/helix/bits/leaderboard",
+      "group": "helix/bits",
+      "scopes": [
+        "bits:read"
+      ],
+      "source": "internal/mock_api/endpoints/bits/leaderboard.go"
+    },
+    {
+      "id": "twitch.helix.get.games",
+      "method": "GET",
+      "path": "/helix/games",
+      "group": "helix/games",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/categories/games.go"
+    },
+    {
+      "id": "twitch.helix.get.games.top",
+      "method": "GET",
+      "path": "/helix/games/top",
+      "group": "helix/games",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/categories/top_games.go"
+    },
+    {
+      "id": "twitch.helix.get.content_classification_labels",
+      "method": "GET",
+      "path": "/helix/content_classification_labels",
+      "group": "helix/content_classification_labels",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/ccl/content_classification_labels.go"
+    },
+    {
+      "id": "twitch.helix.get.channel_points.custom_rewards.redemptions",
+      "method": "GET",
+      "path": "/helix/channel_points/custom_rewards/redemptions",
+      "group": "helix/channel_points",
+      "scopes": [
+        "channel:read:redemptions",
+        "channel:manage:redemptions"
+      ],
+      "source": "internal/mock_api/endpoints/channel_points/redemptions.go"
+    },
+    {
+      "id": "twitch.helix.patch.channel_points.custom_rewards.redemptions",
+      "method": "PATCH",
+      "path": "/helix/channel_points/custom_rewards/redemptions",
+      "group": "helix/channel_points",
+      "scopes": [
+        "channel:manage:redemptions"
+      ],
+      "source": "internal/mock_api/endpoints/channel_points/redemptions.go"
+    },
+    {
+      "id": "twitch.helix.get.channel_points.custom_rewards",
+      "method": "GET",
+      "path": "/helix/channel_points/custom_rewards",
+      "group": "helix/channel_points",
+      "scopes": [
+        "channel:read:redemptions",
+        "channel:manage:redemptions"
+      ],
+      "source": "internal/mock_api/endpoints/channel_points/rewards.go"
+    },
+    {
+      "id": "twitch.helix.post.channel_points.custom_rewards",
+      "method": "POST",
+      "path": "/helix/channel_points/custom_rewards",
+      "group": "helix/channel_points",
+      "scopes": [
+        "channel:manage:redemptions"
+      ],
+      "source": "internal/mock_api/endpoints/channel_points/rewards.go"
+    },
+    {
+      "id": "twitch.helix.delete.channel_points.custom_rewards",
+      "method": "DELETE",
+      "path": "/helix/channel_points/custom_rewards",
+      "group": "helix/channel_points",
+      "scopes": [
+        "channel:manage:redemptions"
+      ],
+      "source": "internal/mock_api/endpoints/channel_points/rewards.go"
+    },
+    {
+      "id": "twitch.helix.patch.channel_points.custom_rewards",
+      "method": "PATCH",
+      "path": "/helix/channel_points/custom_rewards",
+      "group": "helix/channel_points",
+      "scopes": [
+        "channel:manage:redemptions"
+      ],
+      "source": "internal/mock_api/endpoints/channel_points/rewards.go"
+    },
+    {
+      "id": "twitch.helix.post.channels.commercial",
+      "method": "POST",
+      "path": "/helix/channels/commercial",
+      "group": "helix/channels",
+      "scopes": [
+        "channel:edit:commercial"
+      ],
+      "source": "internal/mock_api/endpoints/channels/commercial.go"
+    },
+    {
+      "id": "twitch.helix.get.channels.editors",
+      "method": "GET",
+      "path": "/helix/channels/editors",
+      "group": "helix/channels",
+      "scopes": [
+        "channel:read:editors"
+      ],
+      "source": "internal/mock_api/endpoints/channels/editors.go"
+    },
+    {
+      "id": "twitch.helix.get.channels.followed",
+      "method": "GET",
+      "path": "/helix/channels/followed",
+      "group": "helix/channels",
+      "scopes": [
+        "user:read:follows"
+      ],
+      "source": "internal/mock_api/endpoints/channels/followed.go"
+    },
+    {
+      "id": "twitch.helix.get.channels.followers",
+      "method": "GET",
+      "path": "/helix/channels/followers",
+      "group": "helix/channels",
+      "scopes": [
+        "moderator:read:followers"
+      ],
+      "source": "internal/mock_api/endpoints/channels/followers.go"
+    },
+    {
+      "id": "twitch.helix.get.channels",
+      "method": "GET",
+      "path": "/helix/channels",
+      "group": "helix/channels",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/channels/information.go"
+    },
+    {
+      "id": "twitch.helix.patch.channels",
+      "method": "PATCH",
+      "path": "/helix/channels",
+      "group": "helix/channels",
+      "scopes": [
+        "channel:manage:broadcast"
+      ],
+      "source": "internal/mock_api/endpoints/channels/information.go"
+    },
+    {
+      "id": "twitch.helix.get.channels.vips",
+      "method": "GET",
+      "path": "/helix/channels/vips",
+      "group": "helix/channels",
+      "scopes": [
+        "channel:read:vips",
+        "channel:manage:vips"
+      ],
+      "source": "internal/mock_api/endpoints/channels/vips.go"
+    },
+    {
+      "id": "twitch.helix.post.channels.vips",
+      "method": "POST",
+      "path": "/helix/channels/vips",
+      "group": "helix/channels",
+      "scopes": [
+        "channel:manage:vips"
+      ],
+      "source": "internal/mock_api/endpoints/channels/vips.go"
+    },
+    {
+      "id": "twitch.helix.delete.channels.vips",
+      "method": "DELETE",
+      "path": "/helix/channels/vips",
+      "group": "helix/channels",
+      "scopes": [
+        "channel:manage:vips"
+      ],
+      "source": "internal/mock_api/endpoints/channels/vips.go"
+    },
+    {
+      "id": "twitch.helix.get.charity.campaigns",
+      "method": "GET",
+      "path": "/helix/charity/campaigns",
+      "group": "helix/charity",
+      "scopes": [
+        "channel:read:charity"
+      ],
+      "source": "internal/mock_api/endpoints/charity/campaigns.go"
+    },
+    {
+      "id": "twitch.helix.get.charity.donations",
+      "method": "GET",
+      "path": "/helix/charity/donations",
+      "group": "helix/charity",
+      "scopes": [
+        "channel:read:charity"
+      ],
+      "source": "internal/mock_api/endpoints/charity/donations.go"
+    },
+    {
+      "id": "twitch.helix.post.chat.announcements",
+      "method": "POST",
+      "path": "/helix/chat/announcements",
+      "group": "helix/chat",
+      "scopes": [
+        "moderator:manage:announcements"
+      ],
+      "source": "internal/mock_api/endpoints/chat/announcements.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.badges",
+      "method": "GET",
+      "path": "/helix/chat/badges",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/channel_badges.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.chatters",
+      "method": "GET",
+      "path": "/helix/chat/chatters",
+      "group": "helix/chat",
+      "scopes": [
+        "moderator:read:chatters"
+      ],
+      "source": "internal/mock_api/endpoints/chat/chatters.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.color",
+      "method": "GET",
+      "path": "/helix/chat/color",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/color.go"
+    },
+    {
+      "id": "twitch.helix.put.chat.color",
+      "method": "PUT",
+      "path": "/helix/chat/color",
+      "group": "helix/chat",
+      "scopes": [
+        "user:manage:chat_color"
+      ],
+      "source": "internal/mock_api/endpoints/chat/color.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.emotes.set",
+      "method": "GET",
+      "path": "/helix/chat/emotes/set",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/emote_set.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.emotes",
+      "method": "GET",
+      "path": "/helix/chat/emotes",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/emotes.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.badges.global",
+      "method": "GET",
+      "path": "/helix/chat/badges/global",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/global_badges.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.emotes.global",
+      "method": "GET",
+      "path": "/helix/chat/emotes/global",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/global_emotes.go"
+    },
+    {
+      "id": "twitch.helix.get.chat.settings",
+      "method": "GET",
+      "path": "/helix/chat/settings",
+      "group": "helix/chat",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/chat/settings.go"
+    },
+    {
+      "id": "twitch.helix.patch.chat.settings",
+      "method": "PATCH",
+      "path": "/helix/chat/settings",
+      "group": "helix/chat",
+      "scopes": [
+        "moderator:manage:chat_settings"
+      ],
+      "source": "internal/mock_api/endpoints/chat/settings.go"
+    },
+    {
+      "id": "twitch.helix.post.chat.shoutouts",
+      "method": "POST",
+      "path": "/helix/chat/shoutouts",
+      "group": "helix/chat",
+      "scopes": [
+        "moderator:manage:shoutouts"
+      ],
+      "source": "internal/mock_api/endpoints/chat/shoutouts.go"
+    },
+    {
+      "id": "twitch.helix.get.clips",
+      "method": "GET",
+      "path": "/helix/clips",
+      "group": "helix/clips",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/clips/clips.go"
+    },
+    {
+      "id": "twitch.helix.post.clips",
+      "method": "POST",
+      "path": "/helix/clips",
+      "group": "helix/clips",
+      "scopes": [
+        "clips:edit"
+      ],
+      "source": "internal/mock_api/endpoints/clips/clips.go"
+    },
+    {
+      "id": "twitch.helix.get.entitlements.drops",
+      "method": "GET",
+      "path": "/helix/entitlements/drops",
+      "group": "helix/entitlements",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/drops/entitlements.go"
+    },
+    {
+      "id": "twitch.helix.patch.entitlements.drops",
+      "method": "PATCH",
+      "path": "/helix/entitlements/drops",
+      "group": "helix/entitlements",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/drops/entitlements.go"
+    },
+    {
+      "id": "twitch.helix.get.goals",
+      "method": "GET",
+      "path": "/helix/goals",
+      "group": "helix/goals",
+      "scopes": [
+        "channel:read:goals"
+      ],
+      "source": "internal/mock_api/endpoints/goals/goals.go"
+    },
+    {
+      "id": "twitch.helix.get.hypetrain.events",
+      "method": "GET",
+      "path": "/helix/hypetrain/events",
+      "group": "helix/hypetrain",
+      "scopes": [
+        "channel:read:hype_train"
+      ],
+      "source": "internal/mock_api/endpoints/hype_train/hype_train.go"
+    },
+    {
+      "id": "twitch.helix.post.moderation.automod.message",
+      "method": "POST",
+      "path": "/helix/moderation/automod/message",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderator:manage:automod"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/automod_held.go"
+    },
+    {
+      "id": "twitch.helix.post.moderation.enforcements.status",
+      "method": "POST",
+      "path": "/helix/moderation/enforcements/status",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderation:read"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/automod_status.go"
+    },
+    {
+      "id": "twitch.helix.get.moderation.banned",
+      "method": "GET",
+      "path": "/helix/moderation/banned",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderation:read"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/banned.go"
+    },
+    {
+      "id": "twitch.helix.post.moderation.bans",
+      "method": "POST",
+      "path": "/helix/moderation/bans",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderator:manage:banned_users"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/bans.go"
+    },
+    {
+      "id": "twitch.helix.delete.moderation.bans",
+      "method": "DELETE",
+      "path": "/helix/moderation/bans",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderator:manage:banned_users"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/bans.go"
+    },
+    {
+      "id": "twitch.helix.delete.moderation.chat",
+      "method": "DELETE",
+      "path": "/helix/moderation/chat",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderator:manage:chat_messages"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/chat.go"
+    },
+    {
+      "id": "twitch.helix.get.moderation.moderators",
+      "method": "GET",
+      "path": "/helix/moderation/moderators",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderation:read",
+        "channel:manage:moderators"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/moderators.go"
+    },
+    {
+      "id": "twitch.helix.post.moderation.moderators",
+      "method": "POST",
+      "path": "/helix/moderation/moderators",
+      "group": "helix/moderation",
+      "scopes": [
+        "channel:manage:moderators"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/moderators.go"
+    },
+    {
+      "id": "twitch.helix.delete.moderation.moderators",
+      "method": "DELETE",
+      "path": "/helix/moderation/moderators",
+      "group": "helix/moderation",
+      "scopes": [
+        "channel:manage:moderators"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/moderators.go"
+    },
+    {
+      "id": "twitch.helix.get.moderation.shield_mode",
+      "method": "GET",
+      "path": "/helix/moderation/shield_mode",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderator:manage:shield_mode",
+        "moderator:read:shield_mode"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/shield_mode.go"
+    },
+    {
+      "id": "twitch.helix.put.moderation.shield_mode",
+      "method": "PUT",
+      "path": "/helix/moderation/shield_mode",
+      "group": "helix/moderation",
+      "scopes": [
+        "moderator:manage:shield_mode"
+      ],
+      "source": "internal/mock_api/endpoints/moderation/shield_mode.go"
+    },
+    {
+      "id": "twitch.helix.get.polls",
+      "method": "GET",
+      "path": "/helix/polls",
+      "group": "helix/polls",
+      "scopes": [
+        "channel:read:polls",
+        "channel:manage:polls"
+      ],
+      "source": "internal/mock_api/endpoints/polls/polls.go"
+    },
+    {
+      "id": "twitch.helix.post.polls",
+      "method": "POST",
+      "path": "/helix/polls",
+      "group": "helix/polls",
+      "scopes": [
+        "channel:manage:polls"
+      ],
+      "source": "internal/mock_api/endpoints/polls/polls.go"
+    },
+    {
+      "id": "twitch.helix.patch.polls",
+      "method": "PATCH",
+      "path": "/helix/polls",
+      "group": "helix/polls",
+      "scopes": [
+        "channel:manage:polls"
+      ],
+      "source": "internal/mock_api/endpoints/polls/polls.go"
+    },
+    {
+      "id": "twitch.helix.get.predictions",
+      "method": "GET",
+      "path": "/helix/predictions",
+      "group": "helix/predictions",
+      "scopes": [
+        "channel:read:predictions",
+        "channel:manage:predictions"
+      ],
+      "source": "internal/mock_api/endpoints/predictions/predictions.go"
+    },
+    {
+      "id": "twitch.helix.post.predictions",
+      "method": "POST",
+      "path": "/helix/predictions",
+      "group": "helix/predictions",
+      "scopes": [
+        "channel:manage:predictions"
+      ],
+      "source": "internal/mock_api/endpoints/predictions/predictions.go"
+    },
+    {
+      "id": "twitch.helix.patch.predictions",
+      "method": "PATCH",
+      "path": "/helix/predictions",
+      "group": "helix/predictions",
+      "scopes": [
+        "channel:manage:predictions"
+      ],
+      "source": "internal/mock_api/endpoints/predictions/predictions.go"
+    },
+    {
+      "id": "twitch.helix.post.raids",
+      "method": "POST",
+      "path": "/helix/raids",
+      "group": "helix/raids",
+      "scopes": [
+        "channel:manage:raids"
+      ],
+      "source": "internal/mock_api/endpoints/raids/raids.go"
+    },
+    {
+      "id": "twitch.helix.delete.raids",
+      "method": "DELETE",
+      "path": "/helix/raids",
+      "group": "helix/raids",
+      "scopes": [
+        "channel:manage:raids"
+      ],
+      "source": "internal/mock_api/endpoints/raids/raids.go"
+    },
+    {
+      "id": "twitch.helix.get.schedule.icalendar",
+      "method": "GET",
+      "path": "/helix/schedule/icalendar",
+      "group": "helix/schedule",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/schedule/ical.go"
+    },
+    {
+      "id": "twitch.helix.get.schedule",
+      "method": "GET",
+      "path": "/helix/schedule",
+      "group": "helix/schedule",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/schedule/schedule.go"
+    },
+    {
+      "id": "twitch.helix.post.schedule.segment",
+      "method": "POST",
+      "path": "/helix/schedule/segment",
+      "group": "helix/schedule",
+      "scopes": [
+        "channel:manage:schedule"
+      ],
+      "source": "internal/mock_api/endpoints/schedule/segment.go"
+    },
+    {
+      "id": "twitch.helix.delete.schedule.segment",
+      "method": "DELETE",
+      "path": "/helix/schedule/segment",
+      "group": "helix/schedule",
+      "scopes": [
+        "channel:manage:schedule"
+      ],
+      "source": "internal/mock_api/endpoints/schedule/segment.go"
+    },
+    {
+      "id": "twitch.helix.patch.schedule.segment",
+      "method": "PATCH",
+      "path": "/helix/schedule/segment",
+      "group": "helix/schedule",
+      "scopes": [
+        "channel:manage:schedule"
+      ],
+      "source": "internal/mock_api/endpoints/schedule/segment.go"
+    },
+    {
+      "id": "twitch.helix.patch.schedule.settings",
+      "method": "PATCH",
+      "path": "/helix/schedule/settings",
+      "group": "helix/schedule",
+      "scopes": [
+        "channel:manage:schedule"
+      ],
+      "source": "internal/mock_api/endpoints/schedule/settings.go"
+    },
+    {
+      "id": "twitch.helix.get.search.categories",
+      "method": "GET",
+      "path": "/helix/search/categories",
+      "group": "helix/search",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/search/categories.go"
+    },
+    {
+      "id": "twitch.helix.get.search.channels",
+      "method": "GET",
+      "path": "/helix/search/channels",
+      "group": "helix/search",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/search/channels.go"
+    },
+    {
+      "id": "twitch.helix.get.streams.followed",
+      "method": "GET",
+      "path": "/helix/streams/followed",
+      "group": "helix/streams",
+      "scopes": [
+        "user:read:follows",
+        "user:edit:follows"
+      ],
+      "source": "internal/mock_api/endpoints/streams/followed_streams.go"
+    },
+    {
+      "id": "twitch.helix.get.streams.markers",
+      "method": "GET",
+      "path": "/helix/streams/markers",
+      "group": "helix/streams",
+      "scopes": [
+        "user:read:broadcast",
+        "channel:manage:broadcast"
+      ],
+      "source": "internal/mock_api/endpoints/streams/markers.go"
+    },
+    {
+      "id": "twitch.helix.post.streams.markers",
+      "method": "POST",
+      "path": "/helix/streams/markers",
+      "group": "helix/streams",
+      "scopes": [
+        "channel:manage:broadcast"
+      ],
+      "source": "internal/mock_api/endpoints/streams/markers.go"
+    },
+    {
+      "id": "twitch.helix.get.streams.key",
+      "method": "GET",
+      "path": "/helix/streams/key",
+      "group": "helix/streams",
+      "scopes": [
+        "channel:read:stream_key"
+      ],
+      "source": "internal/mock_api/endpoints/streams/streamkey.go"
+    },
+    {
+      "id": "twitch.helix.get.streams",
+      "method": "GET",
+      "path": "/helix/streams",
+      "group": "helix/streams",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/streams/streams.go"
+    },
+    {
+      "id": "twitch.helix.get.subscriptions",
+      "method": "GET",
+      "path": "/helix/subscriptions",
+      "group": "helix/subscriptions",
+      "scopes": [
+        "channel:read:subscriptions"
+      ],
+      "source": "internal/mock_api/endpoints/subscriptions/subscriptions.go"
+    },
+    {
+      "id": "twitch.helix.get.subscriptions.user",
+      "method": "GET",
+      "path": "/helix/subscriptions/user",
+      "group": "helix/subscriptions",
+      "scopes": [
+        "user:read:subscriptions"
+      ],
+      "source": "internal/mock_api/endpoints/subscriptions/user_subscriptions.go"
+    },
+    {
+      "id": "twitch.helix.get.teams.channel",
+      "method": "GET",
+      "path": "/helix/teams/channel",
+      "group": "helix/teams",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/teams/channel_teams.go"
+    },
+    {
+      "id": "twitch.helix.get.teams",
+      "method": "GET",
+      "path": "/helix/teams",
+      "group": "helix/teams",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/teams/teams.go"
+    },
+    {
+      "id": "twitch.helix.get.users.blocks",
+      "method": "GET",
+      "path": "/helix/users/blocks",
+      "group": "helix/users",
+      "scopes": [
+        "user:read:blocked_users",
+        "user:manage:blocked_users"
+      ],
+      "source": "internal/mock_api/endpoints/users/blocks.go"
+    },
+    {
+      "id": "twitch.helix.delete.users.blocks",
+      "method": "DELETE",
+      "path": "/helix/users/blocks",
+      "group": "helix/users",
+      "scopes": [
+        "user:manage:blocked_users"
+      ],
+      "source": "internal/mock_api/endpoints/users/blocks.go"
+    },
+    {
+      "id": "twitch.helix.put.users.blocks",
+      "method": "PUT",
+      "path": "/helix/users/blocks",
+      "group": "helix/users",
+      "scopes": [
+        "user:manage:blocked_users"
+      ],
+      "source": "internal/mock_api/endpoints/users/blocks.go"
+    },
+    {
+      "id": "twitch.helix.get.users",
+      "method": "GET",
+      "path": "/helix/users",
+      "group": "helix/users",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/users/users.go"
+    },
+    {
+      "id": "twitch.helix.put.users",
+      "method": "PUT",
+      "path": "/helix/users",
+      "group": "helix/users",
+      "scopes": [
+        "user:edit"
+      ],
+      "source": "internal/mock_api/endpoints/users/users.go"
+    },
+    {
+      "id": "twitch.helix.get.videos",
+      "method": "GET",
+      "path": "/helix/videos",
+      "group": "helix/videos",
+      "scopes": [],
+      "source": "internal/mock_api/endpoints/videos/videos.go"
+    },
+    {
+      "id": "twitch.helix.delete.videos",
+      "method": "DELETE",
+      "path": "/helix/videos",
+      "group": "helix/videos",
+      "scopes": [
+        "channel:manage:videos"
+      ],
+      "source": "internal/mock_api/endpoints/videos/videos.go"
+    },
+    {
+      "id": "twitch.helix.post.whispers",
+      "method": "POST",
+      "path": "/helix/whispers",
+      "group": "helix/whispers",
+      "scopes": [
+        "user:manage:whispers"
+      ],
+      "source": "internal/mock_api/endpoints/whispers/whispers.go"
+    },
+    {
+      "id": "twitch.helix.post.eventsub.subscriptions",
+      "method": "POST",
+      "path": "/helix/eventsub/subscriptions",
+      "group": "eventsub/subscriptions",
+      "scopes": [],
+      "source": "internal/events/websocket/mock_server/manager.go"
+    },
+    {
+      "id": "twitch.helix.get.eventsub.subscriptions",
+      "method": "GET",
+      "path": "/helix/eventsub/subscriptions",
+      "group": "eventsub/subscriptions",
+      "scopes": [],
+      "source": "internal/events/websocket/mock_server/manager.go"
+    },
+    {
+      "id": "twitch.helix.delete.eventsub.subscriptions",
+      "method": "DELETE",
+      "path": "/helix/eventsub/subscriptions",
+      "group": "eventsub/subscriptions",
+      "scopes": [],
+      "source": "internal/events/websocket/mock_server/manager.go"
+    }
+  ]
+}

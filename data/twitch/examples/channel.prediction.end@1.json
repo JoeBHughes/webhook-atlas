@@ -1,0 +1,48 @@
+{
+  "subscription": {
+    "id": "12826",
+    "status": "enabled",
+    "type": "channel.prediction.end",
+    "version": "1",
+    "condition": {
+      "broadcaster_user_id": "12826"
+    },
+    "transport": {
+      "method": "webhook",
+      "callback": "https://example.com/webhooks/twitch"
+    },
+    "created_at": "2026-12-15T00:00:00.000000000Z",
+    "cost": 0
+  },
+  "event": {
+    "id": "12826",
+    "broadcaster_user_id": "12826",
+    "broadcaster_user_login": "examplestreamer",
+    "broadcaster_user_name": "ExampleStreamer",
+    "title": "Example title",
+    "winning_outcome_id": "12826",
+    "outcomes": [
+      {
+        "id": "12826",
+        "title": "Example title",
+        "color": "example",
+        "users": 100,
+        "channel_points": 100,
+        "top_predictors": [
+          {
+            "user_id": "12826",
+            "user_login": "examplestreamer",
+            "user_name": "ExampleStreamer",
+            "channel_points_won": 100,
+            "channel_points_used": 100
+          }
+        ]
+      }
+    ],
+    "started_at": "2026-12-15T00:00:00.000000000Z",
+    "locks_at": "2026-12-15T00:00:00.000000000Z",
+    "locked_at": "2026-12-15T00:00:00.000000000Z",
+    "ended_at": "2026-12-15T00:00:00.000000000Z",
+    "status": "example"
+  }
+}

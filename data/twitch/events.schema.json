@@ -1,0 +1,3395 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "definitions": {
+    "AdBreakBeginEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "requester_user_id": {
+          "type": "string"
+        },
+        "requester_user_login": {
+          "type": "string"
+        },
+        "requester_user_name": {
+          "type": "string"
+        },
+        "duration_seconds": {
+          "type": "integer"
+        },
+        "is_automatic": {
+          "type": "boolean"
+        },
+        "started_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "requester_user_id",
+        "requester_user_login",
+        "requester_user_name",
+        "duration_seconds",
+        "is_automatic",
+        "started_at"
+      ],
+      "x-go-struct": "AdBreakBeginEventSubEvent",
+      "x-go-file": "ad_break.go"
+    },
+    "AdBreakBeginEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/AdBreakBeginEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "AdBreakBeginEventSubResponse",
+      "x-go-file": "ad_break.go"
+    },
+    "APIResponse": {
+      "type": "object",
+      "properties": {
+        "data": {},
+        "pagination": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/APIPagination"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "type": "string"
+        },
+        "status": {
+          "type": "integer"
+        },
+        "message": {
+          "type": "string"
+        },
+        "template": {
+          "type": "string"
+        },
+        "total": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "date_range": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/BitsLeaderboardDateRange"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "points": {
+          "type": "integer"
+        }
+      },
+      "required": [],
+      "x-go-struct": "APIResponse",
+      "x-go-file": "api.go"
+    },
+    "APIPagination": {
+      "type": "object",
+      "properties": {
+        "cursor": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "x-go-struct": "APIPagination",
+      "x-go-file": "api.go"
+    },
+    "BitsLeaderboardDateRange": {
+      "type": "object",
+      "properties": {
+        "started_at": {
+          "type": "string"
+        },
+        "ended_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "started_at",
+        "ended_at"
+      ],
+      "x-go-struct": "BitsLeaderboardDateRange",
+      "x-go-file": "api.go"
+    },
+    "ExtensionAPIResponse": {
+      "type": "object",
+      "properties": {
+        "data": {},
+        "pagination": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "error": {
+          "type": "string"
+        },
+        "status": {
+          "type": "integer"
+        },
+        "message": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "x-go-struct": "ExtensionAPIResponse",
+      "x-go-file": "api.go"
+    },
+    "AuthorizationRevokeEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "client_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "client_id"
+      ],
+      "x-go-struct": "AuthorizationRevokeEvent",
+      "x-go-file": "authorization_revoke.go"
+    },
+    "AuthorizationRevokeEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/AuthorizationRevokeEvent"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "subscription"
+      ],
+      "x-go-struct": "AuthorizationRevokeEventSubResponse",
+      "x-go-file": "authorization_revoke.go"
+    },
+    "BanEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "moderator_user_id": {
+          "type": "string"
+        },
+        "moderator_user_login": {
+          "type": "string"
+        },
+        "moderator_user_name": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "banned_at": {
+          "type": "string"
+        },
+        "ends_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "is_permanent": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "moderator_user_id",
+        "moderator_user_login",
+        "moderator_user_name",
+        "reason",
+        "banned_at",
+        "is_permanent"
+      ],
+      "x-go-struct": "BanEventSubEvent",
+      "x-go-file": "ban.go"
+    },
+    "UnbanEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "moderator_user_id": {
+          "type": "string"
+        },
+        "moderator_user_login": {
+          "type": "string"
+        },
+        "moderator_user_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "moderator_user_id",
+        "moderator_user_login",
+        "moderator_user_name"
+      ],
+      "x-go-struct": "UnbanEventSubEvent",
+      "x-go-file": "ban.go"
+    },
+    "BanEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "ban": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/BanEventSubEvent"
+        }
+      },
+      "required": [
+        "ban",
+        "event"
+      ],
+      "x-go-struct": "BanEventSubResponse",
+      "x-go-file": "ban.go"
+    },
+    "ContentClassificationLabel": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "description",
+        "id",
+        "name"
+      ],
+      "x-go-struct": "ContentClassificationLabel",
+      "x-go-file": "ccl.go"
+    },
+    "ChannelUpdateEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "category_id": {
+          "type": "string"
+        },
+        "category_name": {
+          "type": "string"
+        },
+        "is_mature": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "content_classification_labels": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "title",
+        "language",
+        "category_id",
+        "category_name"
+      ],
+      "x-go-struct": "ChannelUpdateEventSubEvent",
+      "x-go-file": "channel_update.go"
+    },
+    "ChannelUpdateEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ChannelUpdateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "ChannelUpdateEventSubResponse",
+      "x-go-file": "channel_update.go"
+    },
+    "CharityEventSubEventAmount": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "integer"
+        },
+        "decimal_places": {
+          "type": "integer"
+        },
+        "currency": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "value",
+        "decimal_places",
+        "currency"
+      ],
+      "x-go-struct": "CharityEventSubEventAmount",
+      "x-go-file": "charity.go"
+    },
+    "CharityEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "campaign_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "user_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "user_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "user_login": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "charity_name": {
+          "type": "string"
+        },
+        "charity_description": {
+          "type": "string"
+        },
+        "charity_logo": {
+          "type": "string"
+        },
+        "charity_website": {
+          "type": "string"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/CharityEventSubEventAmount"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_amount": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/CharityEventSubEventAmount"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "target_amount": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/CharityEventSubEventAmount"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "started_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "stopped_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_name",
+        "broadcaster_user_login",
+        "charity_name",
+        "charity_logo"
+      ],
+      "x-go-struct": "CharityEventSubEvent",
+      "x-go-file": "charity.go"
+    },
+    "CharityEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CharityEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "CharityEventSubResponse",
+      "x-go-file": "charity.go"
+    },
+    "CheerEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "is_anonymous": {
+          "type": "boolean"
+        },
+        "message": {
+          "type": "string"
+        },
+        "bits": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "is_anonymous",
+        "message",
+        "bits"
+      ],
+      "x-go-struct": "CheerEventSubEvent",
+      "x-go-file": "cheer.go"
+    },
+    "CheerEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CheerEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "CheerEventSubResponse",
+      "x-go-file": "cheer.go"
+    },
+    "DropsEntitlementEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "events": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/DropsEntitlementEventSubEvent"
+          }
+        }
+      },
+      "required": [
+        "subscription",
+        "events"
+      ],
+      "x-go-struct": "DropsEntitlementEventSubResponse",
+      "x-go-file": "drops.go"
+    },
+    "DropsEntitlementEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "data": {
+          "$ref": "#/definitions/DropsEntitlementEventSubEventData"
+        }
+      },
+      "required": [
+        "id",
+        "data"
+      ],
+      "x-go-struct": "DropsEntitlementEventSubEvent",
+      "x-go-file": "drops.go"
+    },
+    "DropsEntitlementEventSubEventData": {
+      "type": "object",
+      "properties": {
+        "entitlement_id": {
+          "type": "string"
+        },
+        "benefit_id": {
+          "type": "string"
+        },
+        "campaign_id": {
+          "type": "string"
+        },
+        "organization_id": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "category_id": {
+          "type": "string"
+        },
+        "category_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "entitlement_id",
+        "benefit_id",
+        "campaign_id",
+        "organization_id",
+        "created_at",
+        "user_id",
+        "user_name",
+        "user_login",
+        "category_id",
+        "category_name"
+      ],
+      "x-go-struct": "DropsEntitlementEventSubEventData",
+      "x-go-file": "drops.go"
+    },
+    "EventsubSubscription": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "condition": {
+          "$ref": "#/definitions/EventsubCondition"
+        },
+        "transport": {
+          "$ref": "#/definitions/EventsubTransport"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "cost": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "type",
+        "version",
+        "condition",
+        "transport",
+        "created_at",
+        "cost"
+      ],
+      "x-go-struct": "EventsubSubscription",
+      "x-go-file": "eventsub.go"
+    },
+    "EventsubTransport": {
+      "type": "object",
+      "properties": {
+        "method": {
+          "type": "string"
+        },
+        "callback": {
+          "type": "string"
+        },
+        "session_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "method"
+      ],
+      "x-go-struct": "EventsubTransport",
+      "x-go-file": "eventsub.go"
+    },
+    "EventsubCondition": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "to_broadcaster_user_id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "from_broadcaster_user_id": {
+          "type": "string"
+        },
+        "moderator_user_id": {
+          "type": "string"
+        },
+        "client_id": {
+          "type": "string"
+        },
+        "extension_client_id": {
+          "type": "string"
+        },
+        "organization_id": {
+          "type": "string"
+        },
+        "category_id": {
+          "type": "string"
+        },
+        "campaign_id": {
+          "type": "string"
+        }
+      },
+      "required": [],
+      "x-go-struct": "EventsubCondition",
+      "x-go-file": "eventsub.go"
+    },
+    "EventsubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {}
+      },
+      "required": [
+        "subscription"
+      ],
+      "x-go-struct": "EventsubResponse",
+      "x-go-file": "eventsub.go"
+    },
+    "EventsubSubscriptionVerification": {
+      "type": "object",
+      "properties": {
+        "challenge": {
+          "type": "string"
+        },
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        }
+      },
+      "required": [
+        "challenge",
+        "subscription"
+      ],
+      "x-go-struct": "EventsubSubscriptionVerification",
+      "x-go-file": "eventsub.go"
+    },
+    "FollowEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "followed_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "followed_at"
+      ],
+      "x-go-struct": "FollowEventSubEvent",
+      "x-go-file": "follow.go"
+    },
+    "FollowEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/FollowEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "FollowEventSubResponse",
+      "x-go-file": "follow.go"
+    },
+    "GoalEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "is_achieved": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "current_amount": {
+          "type": "integer"
+        },
+        "target_amount": {
+          "type": "integer"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "ended_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_name",
+        "broadcaster_user_login",
+        "type",
+        "description",
+        "current_amount",
+        "target_amount",
+        "started_at"
+      ],
+      "x-go-struct": "GoalEventSubEvent",
+      "x-go-file": "goal.go"
+    },
+    "GoalEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/GoalEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "GoalEventSubResponse",
+      "x-go-file": "goal.go"
+    },
+    "ContributionData": {
+      "type": "object",
+      "properties": {
+        "total": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "total",
+        "type"
+      ],
+      "x-go-struct": "ContributionData",
+      "x-go-file": "hype_train.go"
+    },
+    "HypeTrainEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/HypeTrainEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "HypeTrainEventSubResponse",
+      "x-go-file": "hype_train.go"
+    },
+    "HypeTrainEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "level": {
+          "type": "integer"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "progress": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "goal": {
+          "type": "integer"
+        },
+        "top_contributions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/ContributionData"
+          }
+        },
+        "last_contribution": {
+          "$ref": "#/definitions/ContributionData"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "expires_at": {
+          "type": "string"
+        },
+        "ended_at": {
+          "type": "string"
+        },
+        "cooldown_ends_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "total",
+        "top_contributions"
+      ],
+      "x-go-struct": "HypeTrainEventSubEvent",
+      "x-go-file": "hype_train.go"
+    },
+    "ModeratorChangeEventData": {
+      "type": "object",
+      "properties": {
+        "broadcaster_id": {
+          "type": "string"
+        },
+        "broadcaster_name": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_id",
+        "broadcaster_name",
+        "user_id",
+        "user_name"
+      ],
+      "x-go-struct": "ModeratorChangeEventData",
+      "x-go-file": "moderator_change.go"
+    },
+    "ModeratorChangeEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ModeratorChangeEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "ModeratorChangeEventSubResponse",
+      "x-go-file": "moderator_change.go"
+    },
+    "ModeratorChangeEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name"
+      ],
+      "x-go-struct": "ModeratorChangeEventSubEvent",
+      "x-go-file": "moderator_change.go"
+    },
+    "PollEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PollEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "PollEventSubResponse",
+      "x-go-file": "poll.go"
+    },
+    "PollEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/PollEventSubEventChoice"
+          }
+        },
+        "bits_voting": {
+          "$ref": "#/definitions/PollEventSubEventGoodVoting"
+        },
+        "channel_points_voting": {
+          "$ref": "#/definitions/PollEventSubEventGoodVoting"
+        },
+        "status": {
+          "type": "string"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "ends_at": {
+          "type": "string"
+        },
+        "ended_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "title",
+        "choices",
+        "bits_voting",
+        "channel_points_voting",
+        "started_at"
+      ],
+      "x-go-struct": "PollEventSubEvent",
+      "x-go-file": "poll.go"
+    },
+    "PollEventSubEventChoice": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "bits_votes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "channel_points_votes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "votes": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title"
+      ],
+      "x-go-struct": "PollEventSubEventChoice",
+      "x-go-file": "poll.go"
+    },
+    "PollEventSubEventGoodVoting": {
+      "type": "object",
+      "properties": {
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "amount_per_vote": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "is_enabled",
+        "amount_per_vote"
+      ],
+      "x-go-struct": "PollEventSubEventGoodVoting",
+      "x-go-file": "poll.go"
+    },
+    "PredictionEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PredictionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "PredictionEventSubResponse",
+      "x-go-file": "prediction.go"
+    },
+    "PredictionEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "winning_outcome_id": {
+          "type": "string"
+        },
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/PredictionEventSubEventOutcomes"
+          }
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "locks_at": {
+          "type": "string"
+        },
+        "locked_at": {
+          "type": "string"
+        },
+        "ended_at": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "title",
+        "outcomes",
+        "started_at"
+      ],
+      "x-go-struct": "PredictionEventSubEvent",
+      "x-go-file": "prediction.go"
+    },
+    "PredictionEventSubEventOutcomes": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "color": {
+          "type": "string"
+        },
+        "users": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "channel_points": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "top_predictors": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/definitions/PredictionEventSubEventTopPredictors"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "color"
+      ],
+      "x-go-struct": "PredictionEventSubEventOutcomes",
+      "x-go-file": "prediction.go"
+    },
+    "PredictionEventSubEventTopPredictors": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "channel_points_won": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "channel_points_used": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "channel_points_used"
+      ],
+      "x-go-struct": "PredictionEventSubEventTopPredictors",
+      "x-go-file": "prediction.go"
+    },
+    "RaidEvent": {
+      "type": "object",
+      "properties": {
+        "to_broadcaster_user_id": {
+          "type": "string"
+        },
+        "to_broadcaster_user_login": {
+          "type": "string"
+        },
+        "to_broadcaster_user_name": {
+          "type": "string"
+        },
+        "from_broadcaster_user_id": {
+          "type": "string"
+        },
+        "from_broadcaster_user_login": {
+          "type": "string"
+        },
+        "from_broadcaster_user_name": {
+          "type": "string"
+        },
+        "viewers": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "to_broadcaster_user_id",
+        "to_broadcaster_user_login",
+        "to_broadcaster_user_name",
+        "from_broadcaster_user_id",
+        "from_broadcaster_user_login",
+        "from_broadcaster_user_name",
+        "viewers"
+      ],
+      "x-go-struct": "RaidEvent",
+      "x-go-file": "raids.go"
+    },
+    "RaidEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RaidEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "RaidEventSubResponse",
+      "x-go-file": "raids.go"
+    },
+    "RedemptionEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "user_input": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "reward": {
+          "$ref": "#/definitions/RedemptionReward"
+        },
+        "redeemed_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "user_id",
+        "user_login",
+        "user_name",
+        "user_input",
+        "status",
+        "reward",
+        "redeemed_at"
+      ],
+      "x-go-struct": "RedemptionEventSubEvent",
+      "x-go-file": "redemption.go"
+    },
+    "RedemptionReward": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "cost": {
+          "type": "integer"
+        },
+        "prompt": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "cost",
+        "prompt"
+      ],
+      "x-go-struct": "RedemptionReward",
+      "x-go-file": "redemption.go"
+    },
+    "RedemptionEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RedemptionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "RedemptionEventSubResponse",
+      "x-go-file": "redemption.go"
+    },
+    "RewardEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "is_paused": {
+          "type": "boolean"
+        },
+        "is_in_stock": {
+          "type": "boolean"
+        },
+        "title": {
+          "type": "string"
+        },
+        "cost": {
+          "type": "integer"
+        },
+        "prompt": {
+          "type": "string"
+        },
+        "is_user_input_required": {
+          "type": "boolean"
+        },
+        "should_redemptions_skip_request_queue": {
+          "type": "boolean"
+        },
+        "cooldown_expires_at": {
+          "type": "string"
+        },
+        "redemptions_redeemed_current_stream": {
+          "type": "integer"
+        },
+        "max_per_stream": {
+          "$ref": "#/definitions/RewardMax"
+        },
+        "max_per_user_per_stream": {
+          "$ref": "#/definitions/RewardMax"
+        },
+        "global_cooldown": {
+          "$ref": "#/definitions/RewardGlobalCooldown"
+        },
+        "background_color": {
+          "type": "string"
+        },
+        "image": {
+          "$ref": "#/definitions/RewardImage"
+        },
+        "default_image": {
+          "$ref": "#/definitions/RewardImage"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "is_enabled",
+        "is_paused",
+        "is_in_stock",
+        "title",
+        "cost",
+        "prompt",
+        "is_user_input_required",
+        "should_redemptions_skip_request_queue",
+        "cooldown_expires_at",
+        "redemptions_redeemed_current_stream",
+        "max_per_stream",
+        "max_per_user_per_stream",
+        "global_cooldown",
+        "background_color",
+        "image",
+        "default_image"
+      ],
+      "x-go-struct": "RewardEventSubEvent",
+      "x-go-file": "reward.go"
+    },
+    "RewardMax": {
+      "type": "object",
+      "properties": {
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "value": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "is_enabled",
+        "value"
+      ],
+      "x-go-struct": "RewardMax",
+      "x-go-file": "reward.go"
+    },
+    "RewardGlobalCooldown": {
+      "type": "object",
+      "properties": {
+        "is_enabled": {
+          "type": "boolean"
+        },
+        "seconds": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "is_enabled",
+        "seconds"
+      ],
+      "x-go-struct": "RewardGlobalCooldown",
+      "x-go-file": "reward.go"
+    },
+    "RewardImage": {
+      "type": "object",
+      "properties": {
+        "url_1x": {
+          "type": "string"
+        },
+        "url_2x": {
+          "type": "string"
+        },
+        "url_4x": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "url_1x",
+        "url_2x",
+        "url_4x"
+      ],
+      "x-go-struct": "RewardImage",
+      "x-go-file": "reward.go"
+    },
+    "RewardEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RewardEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "RewardEventSubResponse",
+      "x-go-file": "reward.go"
+    },
+    "ShieldModeEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ShieldModeEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "ShieldModeEventSubResponse",
+      "x-go-file": "shield_mode.go"
+    },
+    "ShieldModeEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "moderator_user_id": {
+          "type": "string"
+        },
+        "moderator_user_name": {
+          "type": "string"
+        },
+        "moderator_user_login": {
+          "type": "string"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "ended_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_name",
+        "broadcaster_user_login",
+        "moderator_user_id",
+        "moderator_user_name",
+        "moderator_user_login"
+      ],
+      "x-go-struct": "ShieldModeEventSubEvent",
+      "x-go-file": "shield_mode.go"
+    },
+    "ShoutoutCreateEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ShoutoutCreateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "ShoutoutCreateEventSubResponse",
+      "x-go-file": "shoutout.go"
+    },
+    "ShoutoutCreateEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "to_broadcaster_user_id": {
+          "type": "string"
+        },
+        "to_broadcaster_user_name": {
+          "type": "string"
+        },
+        "to_broadcaster_user_login": {
+          "type": "string"
+        },
+        "moderator_user_id": {
+          "type": "string"
+        },
+        "moderator_user_name": {
+          "type": "string"
+        },
+        "moderator_user_login": {
+          "type": "string"
+        },
+        "viewer_count": {
+          "type": "integer"
+        },
+        "started_at": {
+          "type": "string"
+        },
+        "cooldown_ends_at": {
+          "type": "string"
+        },
+        "target_cooldown_ends_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_name",
+        "broadcaster_user_login",
+        "to_broadcaster_user_id",
+        "to_broadcaster_user_name",
+        "to_broadcaster_user_login",
+        "moderator_user_id",
+        "moderator_user_name",
+        "moderator_user_login",
+        "viewer_count",
+        "started_at",
+        "cooldown_ends_at",
+        "target_cooldown_ends_at"
+      ],
+      "x-go-struct": "ShoutoutCreateEventSubEvent",
+      "x-go-file": "shoutout.go"
+    },
+    "ShoutoutReceivedEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ShoutoutReceivedEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "ShoutoutReceivedEventSubResponse",
+      "x-go-file": "shoutout.go"
+    },
+    "ShoutoutReceivedEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "from_broadcaster_user_id": {
+          "type": "string"
+        },
+        "from_broadcaster_user_name": {
+          "type": "string"
+        },
+        "from_broadcaster_user_login": {
+          "type": "string"
+        },
+        "viewer_count": {
+          "type": "integer"
+        },
+        "started_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_name",
+        "broadcaster_user_login",
+        "from_broadcaster_user_id",
+        "from_broadcaster_user_name",
+        "from_broadcaster_user_login",
+        "viewer_count",
+        "started_at"
+      ],
+      "x-go-struct": "ShoutoutReceivedEventSubEvent",
+      "x-go-file": "shoutout.go"
+    },
+    "StreamDownEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/StreamUpEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "StreamDownEventSubResponse",
+      "x-go-file": "streamdown.go"
+    },
+    "StreamDownEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name"
+      ],
+      "x-go-struct": "StreamDownEventSubEvent",
+      "x-go-file": "streamdown.go"
+    },
+    "StreamUpEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/StreamUpEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "StreamUpEventSubResponse",
+      "x-go-file": "streamup.go"
+    },
+    "StreamUpEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "type": {
+          "type": "string"
+        },
+        "started_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "type",
+        "started_at"
+      ],
+      "x-go-struct": "StreamUpEventSubEvent",
+      "x-go-file": "streamup.go"
+    },
+    "SubEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/SubEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "SubEventSubResponse",
+      "x-go-file": "subs.go"
+    },
+    "SubEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "tier": {
+          "type": "string"
+        },
+        "is_gift": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "tier",
+        "is_gift"
+      ],
+      "x-go-struct": "SubEventSubEvent",
+      "x-go-file": "subs.go"
+    },
+    "GiftEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/GiftEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "GiftEventSubResponse",
+      "x-go-file": "subs.go"
+    },
+    "GiftEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "tier": {
+          "type": "string"
+        },
+        "total": {
+          "type": "integer"
+        },
+        "is_anonymous": {
+          "type": "boolean"
+        },
+        "cumulative_total": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "tier",
+        "total",
+        "is_anonymous"
+      ],
+      "x-go-struct": "GiftEventSubEvent",
+      "x-go-file": "subs.go"
+    },
+    "SubscribeMessageEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/SubscribeMessageEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "SubscribeMessageEventSubResponse",
+      "x-go-file": "subs.go"
+    },
+    "SubscribeMessageEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "tier": {
+          "type": "string"
+        },
+        "message": {
+          "$ref": "#/definitions/SubscribeMessageEventSubMessage"
+        },
+        "cumulative_months": {
+          "type": "integer"
+        },
+        "streak_months": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "duration_months": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "tier",
+        "message",
+        "cumulative_months",
+        "duration_months"
+      ],
+      "x-go-struct": "SubscribeMessageEventSubEvent",
+      "x-go-file": "subs.go"
+    },
+    "SubscribeMessageEventSubMessage": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "emotes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/SubscribeMessageEventSubMessageEmote"
+          }
+        }
+      },
+      "required": [
+        "text",
+        "emotes"
+      ],
+      "x-go-struct": "SubscribeMessageEventSubMessage",
+      "x-go-file": "subs.go"
+    },
+    "SubscribeMessageEventSubMessageEmote": {
+      "type": "object",
+      "properties": {
+        "begin": {
+          "type": "integer"
+        },
+        "end": {
+          "type": "integer"
+        },
+        "id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "begin",
+        "end",
+        "id"
+      ],
+      "x-go-struct": "SubscribeMessageEventSubMessageEmote",
+      "x-go-file": "subs.go"
+    },
+    "TransactionEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "extension_client_id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "product": {
+          "$ref": "#/definitions/TransactionEventSubProduct"
+        }
+      },
+      "required": [
+        "id",
+        "extension_client_id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "user_name",
+        "user_login",
+        "user_id",
+        "product"
+      ],
+      "x-go-struct": "TransactionEventSubEvent",
+      "x-go-file": "transactions.go"
+    },
+    "TransactionEventSubProduct": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "sku": {
+          "type": "string"
+        },
+        "bits": {
+          "type": "integer"
+        },
+        "in_development": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "name",
+        "sku",
+        "bits",
+        "in_development"
+      ],
+      "x-go-struct": "TransactionEventSubProduct",
+      "x-go-file": "transactions.go"
+    },
+    "TransactionEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/TransactionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "TransactionEventSubResponse",
+      "x-go-file": "transactions.go"
+    },
+    "TransactionProduct": {
+      "type": "object",
+      "properties": {
+        "sku": {
+          "type": "string"
+        },
+        "cost": {
+          "$ref": "#/definitions/TransactionCost"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "inDevelopment": {
+          "type": "boolean"
+        },
+        "broadcast": {
+          "type": "boolean"
+        },
+        "domain": {
+          "type": "string"
+        },
+        "expiration": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "sku",
+        "cost",
+        "displayName",
+        "inDevelopment",
+        "broadcast",
+        "domain",
+        "expiration"
+      ],
+      "x-go-struct": "TransactionProduct",
+      "x-go-file": "transactions.go"
+    },
+    "TransactionCost": {
+      "type": "object",
+      "properties": {
+        "amount": {
+          "type": "integer"
+        },
+        "type": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "amount",
+        "type"
+      ],
+      "x-go-struct": "TransactionCost",
+      "x-go-file": "transactions.go"
+    },
+    "UnbanRequestCreateEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "user_id",
+        "user_login",
+        "user_name",
+        "text",
+        "created_at"
+      ],
+      "x-go-struct": "UnbanRequestCreateEventSubEvent",
+      "x-go-file": "unban_requests.go"
+    },
+    "UnbanRequestCreateEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/TransactionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "UnbanRequestCreateEventSubResponse",
+      "x-go-file": "unban_requests.go"
+    },
+    "UnbanRequestResolveEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "broadcaster_user_id": {
+          "type": "string"
+        },
+        "broadcaster_user_login": {
+          "type": "string"
+        },
+        "broadcaster_user_name": {
+          "type": "string"
+        },
+        "moderator_user_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "moderator_user_login": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "moderator_user_name": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "resolution_text": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "broadcaster_user_id",
+        "broadcaster_user_login",
+        "broadcaster_user_name",
+        "user_id",
+        "user_login",
+        "user_name",
+        "resolution_text",
+        "status"
+      ],
+      "x-go-struct": "UnbanRequestResolveEventSubEvent",
+      "x-go-file": "unban_requests.go"
+    },
+    "UserUpdateEventSubResponse": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/StreamUpEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ],
+      "x-go-struct": "UserUpdateEventSubResponse",
+      "x-go-file": "user_update.go"
+    },
+    "UserUpdateEventSubEvent": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string"
+        },
+        "user_login": {
+          "type": "string"
+        },
+        "user_name": {
+          "type": "string"
+        },
+        "email": {
+          "type": "string"
+        },
+        "email_verified": {
+          "type": "boolean"
+        },
+        "description": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "user_id",
+        "user_login",
+        "user_name",
+        "email",
+        "email_verified",
+        "description"
+      ],
+      "x-go-struct": "UserUpdateEventSubEvent",
+      "x-go-file": "user_update.go"
+    },
+    "Notification_channel_ad_break_begin_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/AdBreakBeginEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_user_authorization_grant_1": {
+      "$ref": "#/definitions/AuthorizationRevokeEventSubResponse"
+    },
+    "Notification_user_authorization_revoke_1": {
+      "$ref": "#/definitions/AuthorizationRevokeEventSubResponse"
+    },
+    "Notification_channel_ban_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/BanEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_channel_points_custom_reward_redemption_add_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RedemptionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_channel_points_custom_reward_redemption_update_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RedemptionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_channel_points_custom_reward_add_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RewardEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_channel_points_custom_reward_remove_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RewardEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_channel_points_custom_reward_update_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RewardEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_update_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ChannelUpdateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_update_2": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ChannelUpdateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_charity_campaign_donate_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CharityEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_charity_campaign_progress_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CharityEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_charity_campaign_start_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CharityEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_charity_campaign_stop_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CharityEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_cheer_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/CheerEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_drop_entitlement_grant_1": {
+      "$ref": "#/definitions/DropsEntitlementEventSubResponse"
+    },
+    "Notification_extension_bits_transaction_create_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/TransactionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_follow_2": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/FollowEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_subscription_gift_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/GiftEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_goal_begin_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/GoalEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_goal_end_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/GoalEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_goal_progress_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/GoalEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_hype_train_begin_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/HypeTrainEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_hype_train_end_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/HypeTrainEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_hype_train_progress_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/HypeTrainEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_moderator_add_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ModeratorChangeEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_moderator_remove_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ModeratorChangeEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_poll_begin_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PollEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_poll_end_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PollEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_poll_progress_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PollEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_prediction_begin_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PredictionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_prediction_end_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PredictionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_prediction_lock_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PredictionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_prediction_progress_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/PredictionEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_raid_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/RaidEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_shield_mode_begin_1": {
+      "$ref": "#/definitions/ShieldModeEventSubResponse"
+    },
+    "Notification_channel_shield_mode_end_1": {
+      "$ref": "#/definitions/ShieldModeEventSubResponse"
+    },
+    "Notification_channel_shoutout_create_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ShoutoutCreateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_shoutout_receive_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/ShoutoutReceivedEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_stream_offline_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/StreamDownEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_stream_online_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/StreamUpEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_subscribe_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/SubEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_subscription_end_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/SubEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_subscription_message_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/SubscribeMessageEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_unban_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/UnbanEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_unban_request_create_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/UnbanRequestCreateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_channel_unban_request_resolve_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/UnbanRequestResolveEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    },
+    "Notification_user_update_1": {
+      "type": "object",
+      "properties": {
+        "subscription": {
+          "$ref": "#/definitions/EventsubSubscription"
+        },
+        "event": {
+          "$ref": "#/definitions/UserUpdateEventSubEvent"
+        }
+      },
+      "required": [
+        "subscription",
+        "event"
+      ]
+    }
+  },
+  "x-event-index": {
+    "channel.ad_break.begin@1": "Notification_channel_ad_break_begin_1",
+    "user.authorization.grant@1": "Notification_user_authorization_grant_1",
+    "user.authorization.revoke@1": "Notification_user_authorization_revoke_1",
+    "channel.ban@1": "Notification_channel_ban_1",
+    "channel.channel_points_custom_reward_redemption.add@1": "Notification_channel_channel_points_custom_reward_redemption_add_1",
+    "channel.channel_points_custom_reward_redemption.update@1": "Notification_channel_channel_points_custom_reward_redemption_update_1",
+    "channel.channel_points_custom_reward.add@1": "Notification_channel_channel_points_custom_reward_add_1",
+    "channel.channel_points_custom_reward.remove@1": "Notification_channel_channel_points_custom_reward_remove_1",
+    "channel.channel_points_custom_reward.update@1": "Notification_channel_channel_points_custom_reward_update_1",
+    "channel.update@1": "Notification_channel_update_1",
+    "channel.update@2": "Notification_channel_update_2",
+    "channel.charity_campaign.donate@1": "Notification_channel_charity_campaign_donate_1",
+    "channel.charity_campaign.progress@1": "Notification_channel_charity_campaign_progress_1",
+    "channel.charity_campaign.start@1": "Notification_channel_charity_campaign_start_1",
+    "channel.charity_campaign.stop@1": "Notification_channel_charity_campaign_stop_1",
+    "channel.cheer@1": "Notification_channel_cheer_1",
+    "drop.entitlement.grant@1": "Notification_drop_entitlement_grant_1",
+    "extension.bits_transaction.create@1": "Notification_extension_bits_transaction_create_1",
+    "channel.follow@2": "Notification_channel_follow_2",
+    "channel.subscription.gift@1": "Notification_channel_subscription_gift_1",
+    "channel.goal.begin@1": "Notification_channel_goal_begin_1",
+    "channel.goal.end@1": "Notification_channel_goal_end_1",
+    "channel.goal.progress@1": "Notification_channel_goal_progress_1",
+    "channel.hype_train.begin@1": "Notification_channel_hype_train_begin_1",
+    "channel.hype_train.end@1": "Notification_channel_hype_train_end_1",
+    "channel.hype_train.progress@1": "Notification_channel_hype_train_progress_1",
+    "channel.moderator.add@1": "Notification_channel_moderator_add_1",
+    "channel.moderator.remove@1": "Notification_channel_moderator_remove_1",
+    "channel.poll.begin@1": "Notification_channel_poll_begin_1",
+    "channel.poll.end@1": "Notification_channel_poll_end_1",
+    "channel.poll.progress@1": "Notification_channel_poll_progress_1",
+    "channel.prediction.begin@1": "Notification_channel_prediction_begin_1",
+    "channel.prediction.end@1": "Notification_channel_prediction_end_1",
+    "channel.prediction.lock@1": "Notification_channel_prediction_lock_1",
+    "channel.prediction.progress@1": "Notification_channel_prediction_progress_1",
+    "channel.raid@1": "Notification_channel_raid_1",
+    "channel.shield_mode.begin@1": "Notification_channel_shield_mode_begin_1",
+    "channel.shield_mode.end@1": "Notification_channel_shield_mode_end_1",
+    "channel.shoutout.create@1": "Notification_channel_shoutout_create_1",
+    "channel.shoutout.receive@1": "Notification_channel_shoutout_receive_1",
+    "stream.offline@1": "Notification_stream_offline_1",
+    "stream.online@1": "Notification_stream_online_1",
+    "channel.subscribe@1": "Notification_channel_subscribe_1",
+    "channel.subscription.end@1": "Notification_channel_subscription_end_1",
+    "channel.subscription.message@1": "Notification_channel_subscription_message_1",
+    "channel.unban@1": "Notification_channel_unban_1",
+    "channel.unban_request.create@1": "Notification_channel_unban_request_create_1",
+    "channel.unban_request.resolve@1": "Notification_channel_unban_request_resolve_1",
+    "user.update@1": "Notification_user_update_1"
+  }
+}

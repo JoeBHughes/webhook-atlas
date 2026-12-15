@@ -1,0 +1,68 @@
+# Builds and checks the docs on every pull request, and publishes the site from main.
+name: Docs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 14 * * 1"   # Mondays: re-extract from the latest Mux SDK and Twitch CLI
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Python libraries
+        run: pip install -r requirements.txt
+
+      - name: Fetch the latest sources (weekly run only)
+        if: github.event_name == 'schedule'
+        run: |
+          git clone --depth 1 https://github.com/muxinc/mux-node-sdk vendor/mux-node-sdk
+          git clone --depth 1 https://github.com/twitchdev/twitch-cli vendor/twitch-cli
+          python scripts/build_mux_schema.py vendor/mux-node-sdk
+
+      - name: Build and check
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            python scripts/build_all.py --refresh vendor/mux-node-sdk vendor/twitch-cli
+          else
+            python scripts/build_all.py
+          fi
+
+      - name: Run the Node snippets
+        run: node --test tests/test_snippets.mjs
+
+      - name: Upload the site
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

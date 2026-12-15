@@ -1,0 +1,748 @@
+{
+  "meta": {
+    "source": "https://github.com/twitchdev/twitch-cli",
+    "commit": "fd7dac646eea56c9ac9c1d36893e611de855c21e"
+  },
+  "events": [
+    {
+      "id": "twitch.event.channel.ad_break.begin@1",
+      "type": "channel.ad_break.begin",
+      "version": "1",
+      "event_struct": "AdBreakBeginEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "ad_break",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channels/commercial"
+      ]
+    },
+    {
+      "id": "twitch.event.user.authorization.grant@1",
+      "type": "user.authorization.grant",
+      "version": "1",
+      "event_struct": "AuthorizationRevokeEvent",
+      "envelope_struct": "AuthorizationRevokeEventSubResponse",
+      "cli_package": "authorization_grant",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.user.authorization.revoke@1",
+      "type": "user.authorization.revoke",
+      "version": "1",
+      "event_struct": "AuthorizationRevokeEvent",
+      "envelope_struct": "AuthorizationRevokeEventSubResponse",
+      "cli_package": "authorization_revoke",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.ban@1",
+      "type": "channel.ban",
+      "version": "1",
+      "event_struct": "BanEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "ban",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/bans",
+        "/helix/moderation/banned"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.channel_points_custom_reward_redemption.add@1",
+      "type": "channel.channel_points_custom_reward_redemption.add",
+      "version": "1",
+      "event_struct": "RedemptionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_points_redemption",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channel_points/custom_rewards/redemptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.channel_points_custom_reward_redemption.update@1",
+      "type": "channel.channel_points_custom_reward_redemption.update",
+      "version": "1",
+      "event_struct": "RedemptionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_points_redemption",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channel_points/custom_rewards/redemptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.channel_points_custom_reward.add@1",
+      "type": "channel.channel_points_custom_reward.add",
+      "version": "1",
+      "event_struct": "RewardEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_points_reward",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channel_points/custom_rewards"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.channel_points_custom_reward.remove@1",
+      "type": "channel.channel_points_custom_reward.remove",
+      "version": "1",
+      "event_struct": "RewardEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_points_reward",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channel_points/custom_rewards"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.channel_points_custom_reward.update@1",
+      "type": "channel.channel_points_custom_reward.update",
+      "version": "1",
+      "event_struct": "RewardEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_points_reward",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channel_points/custom_rewards"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.update@1",
+      "type": "channel.update",
+      "version": "1",
+      "event_struct": "ChannelUpdateEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_update_v1",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channels"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.update@2",
+      "type": "channel.update",
+      "version": "2",
+      "event_struct": "ChannelUpdateEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "channel_update_v2",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channels"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.charity_campaign.donate@1",
+      "type": "channel.charity_campaign.donate",
+      "version": "1",
+      "event_struct": "CharityEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "charity",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/charity/campaigns",
+        "/helix/charity/donations"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.charity_campaign.progress@1",
+      "type": "channel.charity_campaign.progress",
+      "version": "1",
+      "event_struct": "CharityEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "charity",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/charity/campaigns",
+        "/helix/charity/donations"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.charity_campaign.start@1",
+      "type": "channel.charity_campaign.start",
+      "version": "1",
+      "event_struct": "CharityEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "charity",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/charity/campaigns",
+        "/helix/charity/donations"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.charity_campaign.stop@1",
+      "type": "channel.charity_campaign.stop",
+      "version": "1",
+      "event_struct": "CharityEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "charity",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/charity/campaigns",
+        "/helix/charity/donations"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.cheer@1",
+      "type": "channel.cheer",
+      "version": "1",
+      "event_struct": "CheerEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "cheer",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/bits/leaderboard"
+      ]
+    },
+    {
+      "id": "twitch.event.drop.entitlement.grant@1",
+      "type": "drop.entitlement.grant",
+      "version": "1",
+      "event_struct": "DropsEntitlementEventSubEvent",
+      "envelope_struct": "DropsEntitlementEventSubResponse",
+      "cli_package": "drop",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/entitlements/drops"
+      ]
+    },
+    {
+      "id": "twitch.event.extension.bits_transaction.create@1",
+      "type": "extension.bits_transaction.create",
+      "version": "1",
+      "event_struct": "TransactionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "extension_transaction",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.follow@2",
+      "type": "channel.follow",
+      "version": "2",
+      "event_struct": "FollowEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "follow",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/channels/followers"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.subscription.gift@1",
+      "type": "channel.subscription.gift",
+      "version": "1",
+      "event_struct": "GiftEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "gift",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.goal.begin@1",
+      "type": "channel.goal.begin",
+      "version": "1",
+      "event_struct": "GoalEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "goal",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/goals"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.goal.end@1",
+      "type": "channel.goal.end",
+      "version": "1",
+      "event_struct": "GoalEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "goal",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/goals"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.goal.progress@1",
+      "type": "channel.goal.progress",
+      "version": "1",
+      "event_struct": "GoalEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "goal",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/goals"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.hype_train.begin@1",
+      "type": "channel.hype_train.begin",
+      "version": "1",
+      "event_struct": "HypeTrainEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "hype_train",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/hypetrain/events"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.hype_train.end@1",
+      "type": "channel.hype_train.end",
+      "version": "1",
+      "event_struct": "HypeTrainEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "hype_train",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/hypetrain/events"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.hype_train.progress@1",
+      "type": "channel.hype_train.progress",
+      "version": "1",
+      "event_struct": "HypeTrainEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "hype_train",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/hypetrain/events"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.moderator.add@1",
+      "type": "channel.moderator.add",
+      "version": "1",
+      "event_struct": "ModeratorChangeEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "moderator_change",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/moderators"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.moderator.remove@1",
+      "type": "channel.moderator.remove",
+      "version": "1",
+      "event_struct": "ModeratorChangeEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "moderator_change",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/moderators"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.poll.begin@1",
+      "type": "channel.poll.begin",
+      "version": "1",
+      "event_struct": "PollEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "poll",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/polls"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.poll.end@1",
+      "type": "channel.poll.end",
+      "version": "1",
+      "event_struct": "PollEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "poll",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/polls"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.poll.progress@1",
+      "type": "channel.poll.progress",
+      "version": "1",
+      "event_struct": "PollEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "poll",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/polls"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.prediction.begin@1",
+      "type": "channel.prediction.begin",
+      "version": "1",
+      "event_struct": "PredictionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "prediction",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/predictions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.prediction.end@1",
+      "type": "channel.prediction.end",
+      "version": "1",
+      "event_struct": "PredictionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "prediction",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/predictions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.prediction.lock@1",
+      "type": "channel.prediction.lock",
+      "version": "1",
+      "event_struct": "PredictionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "prediction",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/predictions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.prediction.progress@1",
+      "type": "channel.prediction.progress",
+      "version": "1",
+      "event_struct": "PredictionEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "prediction",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/predictions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.raid@1",
+      "type": "channel.raid",
+      "version": "1",
+      "event_struct": "RaidEvent",
+      "envelope_struct": null,
+      "cli_package": "raid",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/raids"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.shield_mode.begin@1",
+      "type": "channel.shield_mode.begin",
+      "version": "1",
+      "event_struct": "ShieldModeEventSubEvent",
+      "envelope_struct": "ShieldModeEventSubResponse",
+      "cli_package": "shield_mode",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/shield_mode"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.shield_mode.end@1",
+      "type": "channel.shield_mode.end",
+      "version": "1",
+      "event_struct": "ShieldModeEventSubEvent",
+      "envelope_struct": "ShieldModeEventSubResponse",
+      "cli_package": "shield_mode",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/shield_mode"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.shoutout.create@1",
+      "type": "channel.shoutout.create",
+      "version": "1",
+      "event_struct": "ShoutoutCreateEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "shoutout",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/chat/shoutouts"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.shoutout.receive@1",
+      "type": "channel.shoutout.receive",
+      "version": "1",
+      "event_struct": "ShoutoutReceivedEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "shoutout",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/chat/shoutouts"
+      ]
+    },
+    {
+      "id": "twitch.event.stream.offline@1",
+      "type": "stream.offline",
+      "version": "1",
+      "event_struct": "StreamDownEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "streamdown",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/streams"
+      ]
+    },
+    {
+      "id": "twitch.event.stream.online@1",
+      "type": "stream.online",
+      "version": "1",
+      "event_struct": "StreamUpEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "streamup",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/streams"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.subscribe@1",
+      "type": "channel.subscribe",
+      "version": "1",
+      "event_struct": "SubEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "subscribe",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.subscription.end@1",
+      "type": "channel.subscription.end",
+      "version": "1",
+      "event_struct": "SubEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "subscribe",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.subscription.message@1",
+      "type": "channel.subscription.message",
+      "version": "1",
+      "event_struct": "SubscribeMessageEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "subscription_message",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/subscriptions"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.unban@1",
+      "type": "channel.unban",
+      "version": "1",
+      "event_struct": "UnbanEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "unban",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/bans",
+        "/helix/moderation/banned"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.unban_request.create@1",
+      "type": "channel.unban_request.create",
+      "version": "1",
+      "event_struct": "UnbanRequestCreateEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "unban_requests",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/bans",
+        "/helix/moderation/banned"
+      ]
+    },
+    {
+      "id": "twitch.event.channel.unban_request.resolve@1",
+      "type": "channel.unban_request.resolve",
+      "version": "1",
+      "event_struct": "UnbanRequestResolveEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "unban_requests",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/moderation/bans",
+        "/helix/moderation/banned"
+      ]
+    },
+    {
+      "id": "twitch.event.user.update@1",
+      "type": "user.update",
+      "version": "1",
+      "event_struct": "UserUpdateEventSubEvent",
+      "envelope_struct": null,
+      "cli_package": "user",
+      "related_endpoint_groups": [
+        "eventsub/subscriptions"
+      ],
+      "related_paths": [
+        "/helix/eventsub/subscriptions",
+        "/helix/users"
+      ]
+    }
+  ]
+}

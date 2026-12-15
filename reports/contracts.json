@@ -1,0 +1,2123 @@
+{
+  "summary": {
+    "mux.undeclared_field": 161,
+    "mux.schema_error": 9,
+    "mux.untested_type": 154
+  },
+  "findings": [
+    {
+      "platform": "mux",
+      "event": "video.asset.created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.deleted",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.errored",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.errored",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.errored",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.live_stream_completed",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.live_stream_completed",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.live_stream_completed",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.deleted",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.errored",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.errored",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.errored",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.preparing",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.preparing",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.preparing",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.ready",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.ready",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.master.ready",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.non_standard_input_detected",
+      "kind": "undeclared_field",
+      "path": "data.tracks[0].max_channel_layout",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.non_standard_input_detected",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.non_standard_input_detected",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.non_standard_input_detected",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.ready",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.ready",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.ready",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.created",
+      "kind": "schema_error",
+      "path": "data/filesize",
+      "detail": "'30000000' is not of type 'number'"
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.deleted",
+      "kind": "schema_error",
+      "path": "data/filesize",
+      "detail": "'30000000' is not of type 'number'"
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.deleted",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.errored",
+      "kind": "schema_error",
+      "path": "data/filesize",
+      "detail": "'30000000' is not of type 'number'"
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.errored",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.errored",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.errored",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.ready",
+      "kind": "schema_error",
+      "path": "data/filesize",
+      "detail": "'30000000' is not of type 'number'"
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.ready",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.ready",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.ready",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.skipped",
+      "kind": "schema_error",
+      "path": "data/filesize",
+      "detail": "'30000000' is not of type 'number'"
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.skipped",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.skipped",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_rendition.skipped",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.deleted",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.errored",
+      "kind": "undeclared_field",
+      "path": "data.errors",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.errored",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.errored",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.errored",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.ready",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.ready",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.ready",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.updated",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.updated",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.updated",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.created_at",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.video_quality",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.max_resolution_tier",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.encoding_tier",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.ingest_type",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.master_access",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.mp4_support",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.normalize_audio",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.is_live",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.test",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.meta",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.progress",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.duration",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.aspect_ratio",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.max_stored_resolution",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.max_stored_frame_rate",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.resolution_tier",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.tracks",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.playback_ids",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "data.static_renditions",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.warning",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.active",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.active",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.active",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.connected",
+      "kind": "schema_error",
+      "path": "data/status",
+      "detail": "'connected' is not one of ['active', 'idle', 'disabled']"
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.connected",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.connected",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.connected",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.deleted",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disabled",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disabled",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disabled",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disconnected",
+      "kind": "schema_error",
+      "path": "data/status",
+      "detail": "'disconnected' is not one of ['active', 'idle', 'disabled']"
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disconnected",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disconnected",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.disconnected",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.enabled",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.enabled",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.enabled",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.idle",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.idle",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.idle",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.recording",
+      "kind": "schema_error",
+      "path": "data/status",
+      "detail": "'recording' is not one of ['active', 'idle', 'disabled']"
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.recording",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.recording",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.recording",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.broadcasting",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.broadcasting",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.broadcasting",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.deleted",
+      "kind": "schema_error",
+      "path": "data/status",
+      "detail": "'deleted' is not one of ['idle', 'starting', 'broadcasting', 'errored']"
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.deleted",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.deleted",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.errored",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.errored",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.errored",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.idle",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.idle",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.idle",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.starting",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.starting",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.starting",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.updated",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.updated",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.simulcast_target.updated",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.updated",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.updated",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.updated",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "data.created_at",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "data.playback_ids",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "data.new_asset_settings",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "data.latency_mode",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "data.reconnect_window",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "data.max_continuous_duration",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.live_stream.warning",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.asset_created",
+      "kind": "undeclared_field",
+      "path": "data.created_at",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.asset_created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.asset_created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.asset_created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.cancelled",
+      "kind": "undeclared_field",
+      "path": "data.created_at",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.cancelled",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.cancelled",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.cancelled",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.created",
+      "kind": "undeclared_field",
+      "path": "data.created_at",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.created",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.created",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.created",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.errored",
+      "kind": "undeclared_field",
+      "path": "data.created_at",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.errored",
+      "kind": "undeclared_field",
+      "path": "request_id",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.errored",
+      "kind": "undeclared_field",
+      "path": "accessor",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.upload.errored",
+      "kind": "undeclared_field",
+      "path": "accessor_source",
+      "detail": "The example sends this field, but the SDK type doesn't declare it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.directive_run.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.directive_run.created",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.directive_run.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.directive_run.partial",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.analyze_structure.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.analyze_structure.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.analyze_structure.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.analyze_structure.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.analyze_structure.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.ask_questions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.ask_questions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.ask_questions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.ask_questions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.ask_questions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.edit_captions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.edit_captions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.edit_captions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.edit_captions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.edit_captions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_best_thumbnails.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_best_thumbnails.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_best_thumbnails.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_best_thumbnails.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_best_thumbnails.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_key_moments.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_key_moments.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_key_moments.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_key_moments.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_key_moments.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_scenes.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_scenes.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_scenes.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_scenes.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.find_scenes.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_chapters.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_chapters.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_chapters.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_chapters.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_chapters.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_contextual_text.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_contextual_text.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_contextual_text.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_contextual_text.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_contextual_text.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_engagement_insights.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_engagement_insights.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_engagement_insights.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_engagement_insights.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_engagement_insights.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_premium_captions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_premium_captions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_premium_captions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_premium_captions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.generate_premium_captions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.moderate.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.moderate.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.moderate.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.moderate.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.moderate.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.summarize.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.summarize.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.summarize.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.summarize.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.summarize.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_audio.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_audio.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_audio.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_audio.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_audio.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_captions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_captions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_captions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_captions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.job.translate_captions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.directive_run.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.directive_run.created",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.directive_run.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.directive_run.partial",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.analyze_structure.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.analyze_structure.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.analyze_structure.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.analyze_structure.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.analyze_structure.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.ask_questions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.ask_questions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.ask_questions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.ask_questions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.ask_questions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.edit_captions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.edit_captions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.edit_captions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.edit_captions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.edit_captions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_best_thumbnails.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_best_thumbnails.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_best_thumbnails.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_best_thumbnails.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_best_thumbnails.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_key_moments.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_key_moments.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_key_moments.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_key_moments.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.find_key_moments.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_chapters.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_chapters.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_chapters.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_chapters.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_chapters.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_contextual_text.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_contextual_text.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_contextual_text.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_contextual_text.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_contextual_text.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_engagement_insights.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_engagement_insights.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_engagement_insights.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_engagement_insights.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_engagement_insights.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_premium_captions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_premium_captions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_premium_captions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_premium_captions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.generate_premium_captions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.moderate.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.moderate.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.moderate.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.moderate.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.moderate.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.summarize.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.summarize.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.summarize.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.summarize.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.summarize.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_audio.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_audio.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_audio.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_audio.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_audio.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_captions.cancelled",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_captions.completed",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_captions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_captions.pending",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "robots.v1.job.translate_captions.processing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.shots.created",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.shots.deleted",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.shots.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.shots.ready",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.shots.skipped",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_renditions.deleted",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_renditions.errored",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_renditions.preparing",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.static_renditions.ready",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.asset.track.skipped",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    },
+    {
+      "platform": "mux",
+      "event": "video.delivery.high_traffic",
+      "kind": "untested_type",
+      "detail": "The SDK defines this event type, but no CLI example covers it."
+    }
+  ]
+}

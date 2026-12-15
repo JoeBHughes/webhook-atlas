@@ -1,0 +1,29 @@
+{
+  "type": "video.upload.errored",
+  "id": "c388c039-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "upload",
+    "id": "fe68c614f791b54ac439c6"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "fe68c614f791b54ac439c6",
+    "status": "errored",
+    "created_at": 1797292800,
+    "timeout": 3600,
+    "new_asset_settings": {
+      "playback_policies": [
+        "public"
+      ]
+    },
+    "cors_origin": "https://example.com"
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

@@ -1,0 +1,37 @@
+{
+  "type": "video.live_stream.idle",
+  "id": "374ced9b-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "live-stream",
+    "id": "b33cdd3106cbfc931e6460"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "b33cdd3106cbfc931e6460",
+    "status": "idle",
+    "created_at": 1797292800,
+    "stream_key": "9c6cc66d321aebcb9d9451",
+    "playback_ids": [
+      {
+        "id": "758201bddbc170d8d838fc",
+        "policy": "public"
+      }
+    ],
+    "new_asset_settings": {
+      "playback_policies": [
+        "public"
+      ]
+    },
+    "latency_mode": "low",
+    "reconnect_window": 60,
+    "max_continuous_duration": 43200
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

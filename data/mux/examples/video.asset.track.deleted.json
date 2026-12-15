@@ -1,0 +1,26 @@
+{
+  "type": "video.asset.track.deleted",
+  "id": "f196d2a8-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "track",
+    "id": "ae8fbfbe93d02ff2110395"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "ae8fbfbe93d02ff2110395",
+    "type": "text",
+    "text_type": "subtitles",
+    "language_code": "en",
+    "name": "English",
+    "status": "ready",
+    "duration": 120.5
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

@@ -1,0 +1,25 @@
+{
+  "subscription": {
+    "id": "12826",
+    "status": "enabled",
+    "type": "stream.online",
+    "version": "1",
+    "condition": {
+      "broadcaster_user_id": "12826"
+    },
+    "transport": {
+      "method": "webhook",
+      "callback": "https://example.com/webhooks/twitch"
+    },
+    "created_at": "2026-12-15T00:00:00.000000000Z",
+    "cost": 0
+  },
+  "event": {
+    "id": "12826",
+    "broadcaster_user_id": "12826",
+    "broadcaster_user_login": "examplestreamer",
+    "broadcaster_user_name": "ExampleStreamer",
+    "type": "example",
+    "started_at": "2026-12-15T00:00:00.000000000Z"
+  }
+}

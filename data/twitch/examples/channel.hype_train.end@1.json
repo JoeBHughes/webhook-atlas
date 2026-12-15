@@ -1,0 +1,47 @@
+{
+  "subscription": {
+    "id": "12826",
+    "status": "enabled",
+    "type": "channel.hype_train.end",
+    "version": "1",
+    "condition": {
+      "broadcaster_user_id": "12826"
+    },
+    "transport": {
+      "method": "webhook",
+      "callback": "https://example.com/webhooks/twitch"
+    },
+    "created_at": "2026-12-15T00:00:00.000000000Z",
+    "cost": 0
+  },
+  "event": {
+    "id": "12826",
+    "broadcaster_user_id": "12826",
+    "broadcaster_user_login": "examplestreamer",
+    "broadcaster_user_name": "ExampleStreamer",
+    "level": 100,
+    "total": 100,
+    "progress": 100,
+    "goal": 100,
+    "top_contributions": [
+      {
+        "total": 100,
+        "type": "example",
+        "user_id": "12826",
+        "user_name": "ExampleStreamer",
+        "user_login": "examplestreamer"
+      }
+    ],
+    "last_contribution": {
+      "total": 100,
+      "type": "example",
+      "user_id": "12826",
+      "user_name": "ExampleStreamer",
+      "user_login": "examplestreamer"
+    },
+    "started_at": "2026-12-15T00:00:00.000000000Z",
+    "expires_at": "2026-12-15T00:00:00.000000000Z",
+    "ended_at": "2026-12-15T00:00:00.000000000Z",
+    "cooldown_ends_at": "2026-12-15T00:00:00.000000000Z"
+  }
+}

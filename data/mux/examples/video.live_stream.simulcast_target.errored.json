@@ -1,0 +1,24 @@
+{
+  "type": "video.live_stream.simulcast_target.errored",
+  "id": "e65c3488-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "simulcast-target",
+    "id": "2ef2de0e7998a33fecbcc7"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "2ef2de0e7998a33fecbcc7",
+    "status": "errored",
+    "url": "rtmp://live.example.com/app",
+    "stream_key": "fd602c76f1fc1c530bad8c",
+    "passthrough": ""
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

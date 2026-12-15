@@ -1,0 +1,252 @@
+{
+  "secret": "atlas-test-secret-0123456789",
+  "now": 1797292800,
+  "now_iso": "2026-12-15T00:00:00Z",
+  "vectors": [
+    {
+      "platform": "mux",
+      "name": "valid signature",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770,v1=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": true
+    },
+    {
+      "platform": "mux",
+      "name": "valid, with two v1 signatures (the Mux SDK accepts any match)",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770,v1=9a9838e1d5853dd6bcf1ae813636495444dd62593b54433bc92f9b32f9e3bffa,v1=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": true
+    },
+    {
+      "platform": "mux",
+      "name": "valid, with spaces after commas",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770, v1=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": true
+    },
+    {
+      "platform": "mux",
+      "name": "body changed after signing",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"errored\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770,v1=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "body re-serialized as compact JSON",
+      "body": "{\"type\":\"video.asset.ready\",\"id\":\"8b9e7195-0000-4000-8000-000000000000\",\"created_at\":\"2026-12-15T00:00:00.000000Z\",\"object\":{\"type\":\"asset\",\"id\":\"c7f929eb9b612dabe9e781\"},\"environment\":{\"name\":\"Development\",\"id\":\"env-example\"},\"data\":{\"id\":\"c7f929eb9b612dabe9e781\",\"status\":\"ready\",\"created_at\":1797292800,\"video_quality\":\"plus\",\"max_resolution_tier\":\"1080p\",\"encoding_tier\":\"smart\",\"ingest_type\":\"on_demand_url\",\"master_access\":\"none\",\"mp4_support\":\"none\",\"normalize_audio\":false,\"passthrough\":\"\",\"is_live\":false,\"test\":false,\"meta\":{\"title\":\"\",\"creator_id\":\"\",\"external_id\":\"\"},\"progress\":{\"state\":\"completed\",\"progress\":100},\"duration\":120.5,\"aspect_ratio\":\"16:9\",\"max_stored_resolution\":\"HD\",\"max_stored_frame_rate\":29.97,\"resolution_tier\":\"1080p\",\"tracks\":[{\"type\":\"video\",\"id\":\"f4ca4fc16c04a2e03e7e26\",\"status\":\"ready\",\"primary\":true,\"max_width\":1920,\"max_height\":1080,\"max_frame_rate\":29.97,\"duration\":120.5},{\"type\":\"audio\",\"id\":\"d62055a6b721860c8234d2\",\"status\":\"ready\",\"primary\":true,\"name\":\"Default\",\"language_code\":\"und\",\"max_channels\":2,\"duration\":120.5}],\"playback_ids\":[{\"id\":\"17cfc233c8c744e4313a5e\",\"policy\":\"public\"}],\"static_renditions\":{\"status\":\"ready\"}},\"request_id\":null,\"attempts\":[],\"accessor\":null,\"accessor_source\":null}",
+      "headers": {
+        "Mux-Signature": "t=1797292770,v1=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "signed with a different secret",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770,v1=7e7f18d96e1f4a32df06994941cdc5850ed43474c43aa766be4ef0e5406e4463"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "timestamp changed after signing",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292771,v1=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "timestamp older than 5 minutes",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292499,v1=127683f1614322a17c21475c5a355595be491bcdb0e97a4c7dd03f43dcc7209f"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "missing v1 signature",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "unknown scheme only",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": "t=1797292770,v0=d2e124a43a300bdcbb5d19f6e626d9b891e5e46e658379ac4f925c6bf145d2b1"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "mux",
+      "name": "empty header",
+      "body": "{\n  \"type\": \"video.asset.ready\",\n  \"id\": \"8b9e7195-0000-4000-8000-000000000000\",\n  \"created_at\": \"2026-12-15T00:00:00.000000Z\",\n  \"object\": {\n    \"type\": \"asset\",\n    \"id\": \"c7f929eb9b612dabe9e781\"\n  },\n  \"environment\": {\n    \"name\": \"Development\",\n    \"id\": \"env-example\"\n  },\n  \"data\": {\n    \"id\": \"c7f929eb9b612dabe9e781\",\n    \"status\": \"ready\",\n    \"created_at\": 1797292800,\n    \"video_quality\": \"plus\",\n    \"max_resolution_tier\": \"1080p\",\n    \"encoding_tier\": \"smart\",\n    \"ingest_type\": \"on_demand_url\",\n    \"master_access\": \"none\",\n    \"mp4_support\": \"none\",\n    \"normalize_audio\": false,\n    \"passthrough\": \"\",\n    \"is_live\": false,\n    \"test\": false,\n    \"meta\": {\n      \"title\": \"\",\n      \"creator_id\": \"\",\n      \"external_id\": \"\"\n    },\n    \"progress\": {\n      \"state\": \"completed\",\n      \"progress\": 100\n    },\n    \"duration\": 120.5,\n    \"aspect_ratio\": \"16:9\",\n    \"max_stored_resolution\": \"HD\",\n    \"max_stored_frame_rate\": 29.97,\n    \"resolution_tier\": \"1080p\",\n    \"tracks\": [\n      {\n        \"type\": \"video\",\n        \"id\": \"f4ca4fc16c04a2e03e7e26\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"max_width\": 1920,\n        \"max_height\": 1080,\n        \"max_frame_rate\": 29.97,\n        \"duration\": 120.5\n      },\n      {\n        \"type\": \"audio\",\n        \"id\": \"d62055a6b721860c8234d2\",\n        \"status\": \"ready\",\n        \"primary\": true,\n        \"name\": \"Default\",\n        \"language_code\": \"und\",\n        \"max_channels\": 2,\n        \"duration\": 120.5\n      }\n    ],\n    \"playback_ids\": [\n      {\n        \"id\": \"17cfc233c8c744e4313a5e\",\n        \"policy\": \"public\"\n      }\n    ],\n    \"static_renditions\": {\n      \"status\": \"ready\"\n    }\n  },\n  \"request_id\": null,\n  \"attempts\": [],\n  \"accessor\": null,\n  \"accessor_source\": null\n}\n",
+      "headers": {
+        "Mux-Signature": ""
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "twitch",
+      "name": "valid notification",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.123456789Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=c3d59f0d3fe88e806b7dde71945f67c0960662697a3581724feea5bdf5b1b191",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": true
+    },
+    {
+      "platform": "twitch",
+      "name": "valid, header names in lowercase",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "twitch-eventsub-message-id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "twitch-eventsub-message-timestamp": "2026-12-14T23:59:30.123456789Z",
+        "twitch-eventsub-message-signature": "sha256=c3d59f0d3fe88e806b7dde71945f67c0960662697a3581724feea5bdf5b1b191",
+        "twitch-eventsub-message-type": "notification",
+        "twitch-eventsub-subscription-type": "channel.follow",
+        "twitch-eventsub-subscription-version": "2"
+      },
+      "now": 1797292800,
+      "expect": true
+    },
+    {
+      "platform": "twitch",
+      "name": "valid, timestamp ends in zeros (sign it exactly as sent)",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.120000000Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=36d02f16c46dcd3f0a31e787dcce0e4ed80fc67aeff500d0059bd27c10aab6a4",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": true
+    },
+    {
+      "platform": "twitch",
+      "name": "body changed after signing",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"someoneelse\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.123456789Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=c3d59f0d3fe88e806b7dde71945f67c0960662697a3581724feea5bdf5b1b191",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "twitch",
+      "name": "message ID changed after signing",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "00000000-0000-0000-0000-000000000000",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.123456789Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=c3d59f0d3fe88e806b7dde71945f67c0960662697a3581724feea5bdf5b1b191",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "twitch",
+      "name": "timestamp reformatted before signing",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.120000000Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=ed22e305594b593fa7858ccdf41812e4b9d1f7a136f671f4bcb819edd641b65b",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "twitch",
+      "name": "signed with a different secret",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.123456789Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=0bddb2a70514642e84d1f48eb45f8e458f0247f11873e32c7319329a0475e9fb",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "twitch",
+      "name": "signature without the sha256= prefix",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:59:30.123456789Z",
+        "Twitch-Eventsub-Message-Signature": "c3d59f0d3fe88e806b7dde71945f67c0960662697a3581724feea5bdf5b1b191",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": false
+    },
+    {
+      "platform": "twitch",
+      "name": "timestamp older than 10 minutes",
+      "body": "{\n  \"subscription\": {\n    \"id\": \"12826\",\n    \"status\": \"enabled\",\n    \"type\": \"channel.follow\",\n    \"version\": \"2\",\n    \"condition\": {\n      \"broadcaster_user_id\": \"12826\"\n    },\n    \"transport\": {\n      \"method\": \"webhook\",\n      \"callback\": \"https://example.com/webhooks/twitch\"\n    },\n    \"created_at\": \"2026-12-15T00:00:00.000000000Z\",\n    \"cost\": 0\n  },\n  \"event\": {\n    \"user_id\": \"12826\",\n    \"user_login\": \"examplestreamer\",\n    \"user_name\": \"ExampleStreamer\",\n    \"broadcaster_user_id\": \"12826\",\n    \"broadcaster_user_login\": \"examplestreamer\",\n    \"broadcaster_user_name\": \"ExampleStreamer\",\n    \"followed_at\": \"2026-12-15T00:00:00.000000000Z\"\n  }\n}\n",
+      "headers": {
+        "Twitch-Eventsub-Message-Id": "befa7b53-d79d-478f-86b9-120f112b044e",
+        "Twitch-Eventsub-Message-Timestamp": "2026-12-14T23:49:59.000000000Z",
+        "Twitch-Eventsub-Message-Signature": "sha256=1e7cd19a8344bfb69a9f7d96713bb935fa5b8e4cd8356f76f7ba291ee13e9caa",
+        "Twitch-Eventsub-Message-Type": "notification",
+        "Twitch-Eventsub-Subscription-Type": "channel.follow",
+        "Twitch-Eventsub-Subscription-Version": "2"
+      },
+      "now": 1797292800,
+      "expect": false
+    }
+  ]
+}

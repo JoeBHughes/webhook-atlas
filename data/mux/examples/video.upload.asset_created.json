@@ -1,0 +1,30 @@
+{
+  "type": "video.upload.asset_created",
+  "id": "34e9463a-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "upload",
+    "id": "241b6ddce4ed655b57d85e"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "241b6ddce4ed655b57d85e",
+    "status": "asset_created",
+    "created_at": 1797292800,
+    "timeout": 3600,
+    "new_asset_settings": {
+      "playback_policies": [
+        "public"
+      ]
+    },
+    "cors_origin": "https://example.com",
+    "asset_id": "b43869c690c7cce6d87248"
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

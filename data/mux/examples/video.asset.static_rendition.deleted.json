@@ -1,0 +1,30 @@
+{
+  "type": "video.asset.static_rendition.deleted",
+  "id": "8f35bbd5-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "static-rendition",
+    "id": "de1b0a6dd1064d79e922a2"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "de1b0a6dd1064d79e922a2",
+    "name": "720p.mp4",
+    "ext": "mp4",
+    "resolution": "720p",
+    "resolution_tier": "720p",
+    "width": 1280,
+    "height": 720,
+    "bitrate": 2000000,
+    "filesize": "30000000",
+    "status": "ready",
+    "type": "standard"
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

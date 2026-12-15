@@ -1,0 +1,5 @@
+{
+  "source": "https://github.com/twitchdev/twitch-cli",
+  "commit": "fd7dac646eea56c9ac9c1d36893e611de855c21e",
+  "note": "Generated from the CLI's Go structs with placeholder values"
+}

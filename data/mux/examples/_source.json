@@ -1,0 +1,5 @@
+{
+  "source": "https://github.com/muxinc/cli/blob/0352a3de6036ac11a431d4a4c5da4a904750153d/src/lib/example-webhooks.ts",
+  "note": "Python port with fixed IDs and timestamps",
+  "event_types": 43
+}

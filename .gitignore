@@ -1,0 +1,7 @@
+site/
+agent_test/runs/
+reports/tests.xml
+__pycache__/
+.pytest_cache/
+node_modules/
+vendor/

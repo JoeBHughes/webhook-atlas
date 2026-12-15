@@ -1,0 +1,33 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Webhook Atlas page front matter",
+  "description": "Every page in docs/ starts with this front matter. scripts/check_docs.py enforces it in CI.",
+  "type": "object",
+  "required": ["id", "title", "doc_type", "platform", "audience", "lifecycle", "owner", "last_verified", "generated", "source", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Stable ID. Other pages link to it in related. Never reuse or change an ID.",
+      "pattern": "^(mux|twitch|guide|concept|error|reference|contributing|index)\\.[a-z0-9_.@-]+$"
+    },
+    "title": {"type": "string", "minLength": 3, "maxLength": 90},
+    "doc_type": {
+      "enum": ["event", "endpoint", "asset", "concept", "how-to", "error", "reference", "contributing", "index"],
+      "description": "The page's template. See docs/_templates/."
+    },
+    "platform": {"enum": ["mux", "twitch", "cross-platform"]},
+    "audience": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"enum": ["partner-engineer", "platform-engineer", "docs-contributor"]}
+    },
+    "api_version": {"type": "string"},
+    "lifecycle": {"enum": ["draft", "current", "deprecated"]},
+    "owner": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "last_verified": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "generated": {"type": "boolean", "description": "true for pages scripts/build_docs.py writes. Don't edit those by hand."},
+    "source": {"type": "string", "pattern": "^https://"},
+    "related": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "summary": {"type": "string", "minLength": 20, "maxLength": 200}
+  }
+}

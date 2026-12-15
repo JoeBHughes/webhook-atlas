@@ -1,0 +1,31 @@
+{
+  "type": "video.asset.track.errored",
+  "id": "ad2e2e48-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "track",
+    "id": "110cad2a1d730934aaccf8"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "110cad2a1d730934aaccf8",
+    "type": "text",
+    "text_type": "subtitles",
+    "language_code": "en",
+    "name": "English",
+    "status": "errored",
+    "errors": {
+      "type": "invalid_input",
+      "messages": [
+        "The subtitle file could not be parsed."
+      ]
+    }
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

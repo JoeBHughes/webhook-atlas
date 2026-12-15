@@ -1,0 +1,48 @@
+{
+  "subscription": {
+    "id": "12826",
+    "status": "enabled",
+    "type": "channel.charity_campaign.donate",
+    "version": "1",
+    "condition": {
+      "broadcaster_user_id": "12826"
+    },
+    "transport": {
+      "method": "webhook",
+      "callback": "https://example.com/webhooks/twitch"
+    },
+    "created_at": "2026-12-15T00:00:00.000000000Z",
+    "cost": 0
+  },
+  "event": {
+    "campaign_id": "12826",
+    "id": "12826",
+    "broadcaster_user_id": "12826",
+    "broadcaster_user_name": "ExampleStreamer",
+    "broadcaster_user_login": "examplestreamer",
+    "user_id": "12826",
+    "user_name": "ExampleStreamer",
+    "user_login": "examplestreamer",
+    "charity_name": "ExampleStreamer",
+    "charity_description": "example",
+    "charity_logo": "example",
+    "charity_website": "example",
+    "amount": {
+      "value": 100,
+      "decimal_places": 100,
+      "currency": "example"
+    },
+    "current_amount": {
+      "value": 100,
+      "decimal_places": 100,
+      "currency": "example"
+    },
+    "target_amount": {
+      "value": 100,
+      "decimal_places": 100,
+      "currency": "example"
+    },
+    "started_at": "2026-12-15T00:00:00.000000000Z",
+    "stopped_at": "2026-12-15T00:00:00.000000000Z"
+  }
+}

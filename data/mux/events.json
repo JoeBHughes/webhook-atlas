@@ -1,0 +1,2175 @@
+{
+  "meta": {
+    "source": "https://github.com/muxinc/mux-node-sdk",
+    "commit": "608582f35084f9d597dc40ea9d8ec27ef1e6e320"
+  },
+  "events": [
+    {
+      "id": "mux.event.video.asset.created",
+      "type": "video.asset.created",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetCreatedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.ready",
+      "type": "video.asset.ready",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetReadyWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.errored",
+      "type": "video.asset.errored",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetErroredWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.updated",
+      "type": "video.asset.updated",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetUpdatedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.deleted",
+      "type": "video.asset.deleted",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetDeletedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.live_stream_completed",
+      "type": "video.asset.live_stream_completed",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetLiveStreamCompletedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_renditions.ready",
+      "type": "video.asset.static_renditions.ready",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionsReadyWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_renditions.preparing",
+      "type": "video.asset.static_renditions.preparing",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionsPreparingWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_renditions.deleted",
+      "type": "video.asset.static_renditions.deleted",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionsDeletedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_renditions.errored",
+      "type": "video.asset.static_renditions.errored",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionsErroredWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.master.ready",
+      "type": "video.asset.master.ready",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetMasterReadyWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.master.preparing",
+      "type": "video.asset.master.preparing",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetMasterPreparingWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.master.deleted",
+      "type": "video.asset.master.deleted",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetMasterDeletedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.master.errored",
+      "type": "video.asset.master.errored",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetMasterErroredWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.track.created",
+      "type": "video.asset.track.created",
+      "product": "video",
+      "object": "track",
+      "sdk_type": "VideoAssetTrackCreatedWebhookEvent",
+      "data_type": "WebhookAssetTrack",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.track.ready",
+      "type": "video.asset.track.ready",
+      "product": "video",
+      "object": "track",
+      "sdk_type": "VideoAssetTrackReadyWebhookEvent",
+      "data_type": "WebhookAssetTrack",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.track.errored",
+      "type": "video.asset.track.errored",
+      "product": "video",
+      "object": "track",
+      "sdk_type": "VideoAssetTrackErroredWebhookEvent",
+      "data_type": "WebhookAssetTrack",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.track.skipped",
+      "type": "video.asset.track.skipped",
+      "product": "video",
+      "object": "track",
+      "sdk_type": "VideoAssetTrackSkippedWebhookEvent",
+      "data_type": "WebhookAssetTrack",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.track.deleted",
+      "type": "video.asset.track.deleted",
+      "product": "video",
+      "object": "track",
+      "sdk_type": "VideoAssetTrackDeletedWebhookEvent",
+      "data_type": "WebhookAssetTrack",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.shots.created",
+      "type": "video.asset.shots.created",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetShotsCreatedWebhookEvent",
+      "data_type": "VideoAssetShotsCreatedWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.shots.ready",
+      "type": "video.asset.shots.ready",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetShotsReadyWebhookEvent",
+      "data_type": "VideoAssetShotsReadyWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.shots.skipped",
+      "type": "video.asset.shots.skipped",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetShotsSkippedWebhookEvent",
+      "data_type": "VideoAssetShotsSkippedWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.shots.errored",
+      "type": "video.asset.shots.errored",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetShotsErroredWebhookEvent",
+      "data_type": "VideoAssetShotsErroredWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.shots.deleted",
+      "type": "video.asset.shots.deleted",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetShotsDeletedWebhookEvent",
+      "data_type": "VideoAssetShotsDeletedWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_rendition.created",
+      "type": "video.asset.static_rendition.created",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionCreatedWebhookEvent",
+      "data_type": "WebhookAssetStaticRendition",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_rendition.ready",
+      "type": "video.asset.static_rendition.ready",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionReadyWebhookEvent",
+      "data_type": "WebhookAssetStaticRendition",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_rendition.errored",
+      "type": "video.asset.static_rendition.errored",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionErroredWebhookEvent",
+      "data_type": "WebhookAssetStaticRendition",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_rendition.deleted",
+      "type": "video.asset.static_rendition.deleted",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionDeletedWebhookEvent",
+      "data_type": "WebhookAssetStaticRendition",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.static_rendition.skipped",
+      "type": "video.asset.static_rendition.skipped",
+      "product": "video",
+      "object": "static-rendition",
+      "sdk_type": "VideoAssetStaticRenditionSkippedWebhookEvent",
+      "data_type": "WebhookAssetStaticRendition",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.warning",
+      "type": "video.asset.warning",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetWarningWebhookEvent",
+      "data_type": "WebhookAssetWarning",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.asset.non_standard_input_detected",
+      "type": "video.asset.non_standard_input_detected",
+      "product": "video",
+      "object": "asset",
+      "sdk_type": "VideoAssetNonStandardInputDetectedWebhookEvent",
+      "data_type": "WebhookAsset",
+      "related_endpoint_groups": [
+        "video/assets"
+      ]
+    },
+    {
+      "id": "mux.event.video.upload.asset_created",
+      "type": "video.upload.asset_created",
+      "product": "video",
+      "object": "upload",
+      "sdk_type": "VideoUploadAssetCreatedWebhookEvent",
+      "data_type": "WebhookDirectUpload",
+      "related_endpoint_groups": [
+        "video/uploads"
+      ]
+    },
+    {
+      "id": "mux.event.video.upload.cancelled",
+      "type": "video.upload.cancelled",
+      "product": "video",
+      "object": "upload",
+      "sdk_type": "VideoUploadCancelledWebhookEvent",
+      "data_type": "WebhookDirectUpload",
+      "related_endpoint_groups": [
+        "video/uploads"
+      ]
+    },
+    {
+      "id": "mux.event.video.upload.created",
+      "type": "video.upload.created",
+      "product": "video",
+      "object": "upload",
+      "sdk_type": "VideoUploadCreatedWebhookEvent",
+      "data_type": "WebhookDirectUpload",
+      "related_endpoint_groups": [
+        "video/uploads"
+      ]
+    },
+    {
+      "id": "mux.event.video.upload.errored",
+      "type": "video.upload.errored",
+      "product": "video",
+      "object": "upload",
+      "sdk_type": "VideoUploadErroredWebhookEvent",
+      "data_type": "WebhookDirectUpload",
+      "related_endpoint_groups": [
+        "video/uploads"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.created",
+      "type": "video.live_stream.created",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamCreatedWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.connected",
+      "type": "video.live_stream.connected",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamConnectedWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.recording",
+      "type": "video.live_stream.recording",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamRecordingWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.active",
+      "type": "video.live_stream.active",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamActiveWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.disconnected",
+      "type": "video.live_stream.disconnected",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamDisconnectedWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.idle",
+      "type": "video.live_stream.idle",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamIdleWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.updated",
+      "type": "video.live_stream.updated",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamUpdatedWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.enabled",
+      "type": "video.live_stream.enabled",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamEnabledWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.disabled",
+      "type": "video.live_stream.disabled",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamDisabledWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.deleted",
+      "type": "video.live_stream.deleted",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamDeletedWebhookEvent",
+      "data_type": "WebhookLiveStream",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.warning",
+      "type": "video.live_stream.warning",
+      "product": "video",
+      "object": "live-stream",
+      "sdk_type": "VideoLiveStreamWarningWebhookEvent",
+      "data_type": "WebhookLiveStreamWarning",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.created",
+      "type": "video.live_stream.simulcast_target.created",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetCreatedWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.idle",
+      "type": "video.live_stream.simulcast_target.idle",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetIdleWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.starting",
+      "type": "video.live_stream.simulcast_target.starting",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetStartingWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.broadcasting",
+      "type": "video.live_stream.simulcast_target.broadcasting",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetBroadcastingWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.errored",
+      "type": "video.live_stream.simulcast_target.errored",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetErroredWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.deleted",
+      "type": "video.live_stream.simulcast_target.deleted",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetDeletedWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.live_stream.simulcast_target.updated",
+      "type": "video.live_stream.simulcast_target.updated",
+      "product": "video",
+      "object": "simulcast-target",
+      "sdk_type": "VideoLiveStreamSimulcastTargetUpdatedWebhookEvent",
+      "data_type": "WebhookSimulcastTarget",
+      "related_endpoint_groups": [
+        "video/live-streams"
+      ]
+    },
+    {
+      "id": "mux.event.video.delivery.high_traffic",
+      "type": "video.delivery.high_traffic",
+      "product": "video",
+      "object": "delivery",
+      "sdk_type": "VideoDeliveryHighTrafficWebhookEvent",
+      "data_type": "WebhookVideoDeliveryHighTraffic",
+      "related_endpoint_groups": [
+        "video/delivery-usage"
+      ]
+    },
+    {
+      "id": "mux.event.robots.directive_run.completed",
+      "type": "robots.directive_run.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsDirectiveRunCompletedWebhookEvent",
+      "data_type": "RobotsDirectiveRunCompletedWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.directive_run.created",
+      "type": "robots.directive_run.created",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsDirectiveRunCreatedWebhookEvent",
+      "data_type": "RobotsDirectiveRunCreatedWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.directive_run.errored",
+      "type": "robots.directive_run.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsDirectiveRunErroredWebhookEvent",
+      "data_type": "RobotsDirectiveRunErroredWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.directive_run.partial",
+      "type": "robots.directive_run.partial",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsDirectiveRunPartialWebhookEvent",
+      "data_type": "RobotsDirectiveRunPartialWebhookEvent.Data",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.analyze_structure.cancelled",
+      "type": "robots.job.analyze_structure.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAnalyzeStructureCancelledWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.analyze_structure.completed",
+      "type": "robots.job.analyze_structure.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAnalyzeStructureCompletedWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.analyze_structure.errored",
+      "type": "robots.job.analyze_structure.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAnalyzeStructureErroredWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.analyze_structure.pending",
+      "type": "robots.job.analyze_structure.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAnalyzeStructurePendingWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.analyze_structure.processing",
+      "type": "robots.job.analyze_structure.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAnalyzeStructureProcessingWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.ask_questions.cancelled",
+      "type": "robots.job.ask_questions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAskQuestionsCancelledWebhookEvent",
+      "data_type": "WebhookAskQuestionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.ask_questions.completed",
+      "type": "robots.job.ask_questions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAskQuestionsCompletedWebhookEvent",
+      "data_type": "WebhookAskQuestionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.ask_questions.errored",
+      "type": "robots.job.ask_questions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAskQuestionsErroredWebhookEvent",
+      "data_type": "WebhookAskQuestionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.ask_questions.pending",
+      "type": "robots.job.ask_questions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAskQuestionsPendingWebhookEvent",
+      "data_type": "WebhookAskQuestionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.ask_questions.processing",
+      "type": "robots.job.ask_questions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobAskQuestionsProcessingWebhookEvent",
+      "data_type": "WebhookAskQuestionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.edit_captions.cancelled",
+      "type": "robots.job.edit_captions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobEditCaptionsCancelledWebhookEvent",
+      "data_type": "WebhookEditCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.edit_captions.completed",
+      "type": "robots.job.edit_captions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobEditCaptionsCompletedWebhookEvent",
+      "data_type": "WebhookEditCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.edit_captions.errored",
+      "type": "robots.job.edit_captions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobEditCaptionsErroredWebhookEvent",
+      "data_type": "WebhookEditCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.edit_captions.pending",
+      "type": "robots.job.edit_captions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobEditCaptionsPendingWebhookEvent",
+      "data_type": "WebhookEditCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.edit_captions.processing",
+      "type": "robots.job.edit_captions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobEditCaptionsProcessingWebhookEvent",
+      "data_type": "WebhookEditCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_best_thumbnails.cancelled",
+      "type": "robots.job.find_best_thumbnails.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindBestThumbnailsCancelledWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_best_thumbnails.completed",
+      "type": "robots.job.find_best_thumbnails.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindBestThumbnailsCompletedWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_best_thumbnails.errored",
+      "type": "robots.job.find_best_thumbnails.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindBestThumbnailsErroredWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_best_thumbnails.pending",
+      "type": "robots.job.find_best_thumbnails.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindBestThumbnailsPendingWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_best_thumbnails.processing",
+      "type": "robots.job.find_best_thumbnails.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindBestThumbnailsProcessingWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_key_moments.cancelled",
+      "type": "robots.job.find_key_moments.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindKeyMomentsCancelledWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_key_moments.completed",
+      "type": "robots.job.find_key_moments.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindKeyMomentsCompletedWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_key_moments.errored",
+      "type": "robots.job.find_key_moments.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindKeyMomentsErroredWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_key_moments.pending",
+      "type": "robots.job.find_key_moments.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindKeyMomentsPendingWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_key_moments.processing",
+      "type": "robots.job.find_key_moments.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindKeyMomentsProcessingWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_scenes.cancelled",
+      "type": "robots.job.find_scenes.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindScenesCancelledWebhookEvent",
+      "data_type": "WebhookFindScenesJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_scenes.completed",
+      "type": "robots.job.find_scenes.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindScenesCompletedWebhookEvent",
+      "data_type": "WebhookFindScenesJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_scenes.errored",
+      "type": "robots.job.find_scenes.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindScenesErroredWebhookEvent",
+      "data_type": "WebhookFindScenesJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_scenes.pending",
+      "type": "robots.job.find_scenes.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindScenesPendingWebhookEvent",
+      "data_type": "WebhookFindScenesJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.find_scenes.processing",
+      "type": "robots.job.find_scenes.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobFindScenesProcessingWebhookEvent",
+      "data_type": "WebhookFindScenesJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_chapters.cancelled",
+      "type": "robots.job.generate_chapters.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateChaptersCancelledWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_chapters.completed",
+      "type": "robots.job.generate_chapters.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateChaptersCompletedWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_chapters.errored",
+      "type": "robots.job.generate_chapters.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateChaptersErroredWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_chapters.pending",
+      "type": "robots.job.generate_chapters.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateChaptersPendingWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_chapters.processing",
+      "type": "robots.job.generate_chapters.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateChaptersProcessingWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_contextual_text.cancelled",
+      "type": "robots.job.generate_contextual_text.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateContextualTextCancelledWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_contextual_text.completed",
+      "type": "robots.job.generate_contextual_text.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateContextualTextCompletedWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_contextual_text.errored",
+      "type": "robots.job.generate_contextual_text.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateContextualTextErroredWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_contextual_text.pending",
+      "type": "robots.job.generate_contextual_text.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateContextualTextPendingWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_contextual_text.processing",
+      "type": "robots.job.generate_contextual_text.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateContextualTextProcessingWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_engagement_insights.cancelled",
+      "type": "robots.job.generate_engagement_insights.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateEngagementInsightsCancelledWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_engagement_insights.completed",
+      "type": "robots.job.generate_engagement_insights.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateEngagementInsightsCompletedWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_engagement_insights.errored",
+      "type": "robots.job.generate_engagement_insights.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateEngagementInsightsErroredWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_engagement_insights.pending",
+      "type": "robots.job.generate_engagement_insights.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateEngagementInsightsPendingWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_engagement_insights.processing",
+      "type": "robots.job.generate_engagement_insights.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGenerateEngagementInsightsProcessingWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_premium_captions.cancelled",
+      "type": "robots.job.generate_premium_captions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGeneratePremiumCaptionsCancelledWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_premium_captions.completed",
+      "type": "robots.job.generate_premium_captions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGeneratePremiumCaptionsCompletedWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_premium_captions.errored",
+      "type": "robots.job.generate_premium_captions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGeneratePremiumCaptionsErroredWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_premium_captions.pending",
+      "type": "robots.job.generate_premium_captions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGeneratePremiumCaptionsPendingWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.generate_premium_captions.processing",
+      "type": "robots.job.generate_premium_captions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobGeneratePremiumCaptionsProcessingWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.moderate.cancelled",
+      "type": "robots.job.moderate.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobModerateCancelledWebhookEvent",
+      "data_type": "WebhookModerateJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.moderate.completed",
+      "type": "robots.job.moderate.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobModerateCompletedWebhookEvent",
+      "data_type": "WebhookModerateJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.moderate.errored",
+      "type": "robots.job.moderate.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobModerateErroredWebhookEvent",
+      "data_type": "WebhookModerateJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.moderate.pending",
+      "type": "robots.job.moderate.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobModeratePendingWebhookEvent",
+      "data_type": "WebhookModerateJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.moderate.processing",
+      "type": "robots.job.moderate.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobModerateProcessingWebhookEvent",
+      "data_type": "WebhookModerateJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.summarize.cancelled",
+      "type": "robots.job.summarize.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobSummarizeCancelledWebhookEvent",
+      "data_type": "WebhookSummarizeJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.summarize.completed",
+      "type": "robots.job.summarize.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobSummarizeCompletedWebhookEvent",
+      "data_type": "WebhookSummarizeJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.summarize.errored",
+      "type": "robots.job.summarize.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobSummarizeErroredWebhookEvent",
+      "data_type": "WebhookSummarizeJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.summarize.pending",
+      "type": "robots.job.summarize.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobSummarizePendingWebhookEvent",
+      "data_type": "WebhookSummarizeJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.summarize.processing",
+      "type": "robots.job.summarize.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobSummarizeProcessingWebhookEvent",
+      "data_type": "WebhookSummarizeJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_audio.cancelled",
+      "type": "robots.job.translate_audio.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateAudioCancelledWebhookEvent",
+      "data_type": "WebhookTranslateAudioJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_audio.completed",
+      "type": "robots.job.translate_audio.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateAudioCompletedWebhookEvent",
+      "data_type": "WebhookTranslateAudioJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_audio.errored",
+      "type": "robots.job.translate_audio.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateAudioErroredWebhookEvent",
+      "data_type": "WebhookTranslateAudioJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_audio.pending",
+      "type": "robots.job.translate_audio.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateAudioPendingWebhookEvent",
+      "data_type": "WebhookTranslateAudioJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_audio.processing",
+      "type": "robots.job.translate_audio.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateAudioProcessingWebhookEvent",
+      "data_type": "WebhookTranslateAudioJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_captions.cancelled",
+      "type": "robots.job.translate_captions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateCaptionsCancelledWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_captions.completed",
+      "type": "robots.job.translate_captions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateCaptionsCompletedWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_captions.errored",
+      "type": "robots.job.translate_captions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateCaptionsErroredWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_captions.pending",
+      "type": "robots.job.translate_captions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateCaptionsPendingWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.job.translate_captions.processing",
+      "type": "robots.job.translate_captions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsJobTranslateCaptionsProcessingWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJobV0",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.directive_run.completed",
+      "type": "robots.v1.directive_run.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1DirectiveRunCompletedWebhookEvent",
+      "data_type": "WebhookDirectiveRun",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.directive_run.created",
+      "type": "robots.v1.directive_run.created",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1DirectiveRunCreatedWebhookEvent",
+      "data_type": "WebhookDirectiveRun",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.directive_run.errored",
+      "type": "robots.v1.directive_run.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1DirectiveRunErroredWebhookEvent",
+      "data_type": "WebhookDirectiveRun",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.directive_run.partial",
+      "type": "robots.v1.directive_run.partial",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1DirectiveRunPartialWebhookEvent",
+      "data_type": "WebhookDirectiveRun",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.analyze_structure.cancelled",
+      "type": "robots.v1.job.analyze_structure.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAnalyzeStructureCancelledWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.analyze_structure.completed",
+      "type": "robots.v1.job.analyze_structure.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAnalyzeStructureCompletedWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.analyze_structure.errored",
+      "type": "robots.v1.job.analyze_structure.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAnalyzeStructureErroredWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.analyze_structure.pending",
+      "type": "robots.v1.job.analyze_structure.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAnalyzeStructurePendingWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.analyze_structure.processing",
+      "type": "robots.v1.job.analyze_structure.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAnalyzeStructureProcessingWebhookEvent",
+      "data_type": "WebhookAnalyzeStructureJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.ask_questions.cancelled",
+      "type": "robots.v1.job.ask_questions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAskQuestionsCancelledWebhookEvent",
+      "data_type": "WebhookAskQuestionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.ask_questions.completed",
+      "type": "robots.v1.job.ask_questions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAskQuestionsCompletedWebhookEvent",
+      "data_type": "WebhookAskQuestionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.ask_questions.errored",
+      "type": "robots.v1.job.ask_questions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAskQuestionsErroredWebhookEvent",
+      "data_type": "WebhookAskQuestionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.ask_questions.pending",
+      "type": "robots.v1.job.ask_questions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAskQuestionsPendingWebhookEvent",
+      "data_type": "WebhookAskQuestionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.ask_questions.processing",
+      "type": "robots.v1.job.ask_questions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobAskQuestionsProcessingWebhookEvent",
+      "data_type": "WebhookAskQuestionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.edit_captions.cancelled",
+      "type": "robots.v1.job.edit_captions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobEditCaptionsCancelledWebhookEvent",
+      "data_type": "WebhookEditCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.edit_captions.completed",
+      "type": "robots.v1.job.edit_captions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobEditCaptionsCompletedWebhookEvent",
+      "data_type": "WebhookEditCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.edit_captions.errored",
+      "type": "robots.v1.job.edit_captions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobEditCaptionsErroredWebhookEvent",
+      "data_type": "WebhookEditCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.edit_captions.pending",
+      "type": "robots.v1.job.edit_captions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobEditCaptionsPendingWebhookEvent",
+      "data_type": "WebhookEditCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.edit_captions.processing",
+      "type": "robots.v1.job.edit_captions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobEditCaptionsProcessingWebhookEvent",
+      "data_type": "WebhookEditCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_best_thumbnails.cancelled",
+      "type": "robots.v1.job.find_best_thumbnails.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindBestThumbnailsCancelledWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_best_thumbnails.completed",
+      "type": "robots.v1.job.find_best_thumbnails.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindBestThumbnailsCompletedWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_best_thumbnails.errored",
+      "type": "robots.v1.job.find_best_thumbnails.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindBestThumbnailsErroredWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_best_thumbnails.pending",
+      "type": "robots.v1.job.find_best_thumbnails.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindBestThumbnailsPendingWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_best_thumbnails.processing",
+      "type": "robots.v1.job.find_best_thumbnails.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindBestThumbnailsProcessingWebhookEvent",
+      "data_type": "WebhookFindBestThumbnailsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_key_moments.cancelled",
+      "type": "robots.v1.job.find_key_moments.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindKeyMomentsCancelledWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_key_moments.completed",
+      "type": "robots.v1.job.find_key_moments.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindKeyMomentsCompletedWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_key_moments.errored",
+      "type": "robots.v1.job.find_key_moments.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindKeyMomentsErroredWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_key_moments.pending",
+      "type": "robots.v1.job.find_key_moments.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindKeyMomentsPendingWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.find_key_moments.processing",
+      "type": "robots.v1.job.find_key_moments.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobFindKeyMomentsProcessingWebhookEvent",
+      "data_type": "WebhookFindKeyMomentsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_chapters.cancelled",
+      "type": "robots.v1.job.generate_chapters.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateChaptersCancelledWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_chapters.completed",
+      "type": "robots.v1.job.generate_chapters.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateChaptersCompletedWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_chapters.errored",
+      "type": "robots.v1.job.generate_chapters.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateChaptersErroredWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_chapters.pending",
+      "type": "robots.v1.job.generate_chapters.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateChaptersPendingWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_chapters.processing",
+      "type": "robots.v1.job.generate_chapters.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateChaptersProcessingWebhookEvent",
+      "data_type": "WebhookGenerateChaptersJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_contextual_text.cancelled",
+      "type": "robots.v1.job.generate_contextual_text.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateContextualTextCancelledWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_contextual_text.completed",
+      "type": "robots.v1.job.generate_contextual_text.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateContextualTextCompletedWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_contextual_text.errored",
+      "type": "robots.v1.job.generate_contextual_text.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateContextualTextErroredWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_contextual_text.pending",
+      "type": "robots.v1.job.generate_contextual_text.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateContextualTextPendingWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_contextual_text.processing",
+      "type": "robots.v1.job.generate_contextual_text.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateContextualTextProcessingWebhookEvent",
+      "data_type": "WebhookGenerateContextualTextJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_engagement_insights.cancelled",
+      "type": "robots.v1.job.generate_engagement_insights.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateEngagementInsightsCancelledWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_engagement_insights.completed",
+      "type": "robots.v1.job.generate_engagement_insights.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateEngagementInsightsCompletedWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_engagement_insights.errored",
+      "type": "robots.v1.job.generate_engagement_insights.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateEngagementInsightsErroredWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_engagement_insights.pending",
+      "type": "robots.v1.job.generate_engagement_insights.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateEngagementInsightsPendingWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_engagement_insights.processing",
+      "type": "robots.v1.job.generate_engagement_insights.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGenerateEngagementInsightsProcessingWebhookEvent",
+      "data_type": "WebhookGenerateEngagementInsightsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_premium_captions.cancelled",
+      "type": "robots.v1.job.generate_premium_captions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGeneratePremiumCaptionsCancelledWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_premium_captions.completed",
+      "type": "robots.v1.job.generate_premium_captions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGeneratePremiumCaptionsCompletedWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_premium_captions.errored",
+      "type": "robots.v1.job.generate_premium_captions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGeneratePremiumCaptionsErroredWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_premium_captions.pending",
+      "type": "robots.v1.job.generate_premium_captions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGeneratePremiumCaptionsPendingWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.generate_premium_captions.processing",
+      "type": "robots.v1.job.generate_premium_captions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobGeneratePremiumCaptionsProcessingWebhookEvent",
+      "data_type": "WebhookGeneratePremiumCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.moderate.cancelled",
+      "type": "robots.v1.job.moderate.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobModerateCancelledWebhookEvent",
+      "data_type": "WebhookModerateJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.moderate.completed",
+      "type": "robots.v1.job.moderate.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobModerateCompletedWebhookEvent",
+      "data_type": "WebhookModerateJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.moderate.errored",
+      "type": "robots.v1.job.moderate.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobModerateErroredWebhookEvent",
+      "data_type": "WebhookModerateJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.moderate.pending",
+      "type": "robots.v1.job.moderate.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobModeratePendingWebhookEvent",
+      "data_type": "WebhookModerateJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.moderate.processing",
+      "type": "robots.v1.job.moderate.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobModerateProcessingWebhookEvent",
+      "data_type": "WebhookModerateJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.summarize.cancelled",
+      "type": "robots.v1.job.summarize.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobSummarizeCancelledWebhookEvent",
+      "data_type": "WebhookSummarizeJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.summarize.completed",
+      "type": "robots.v1.job.summarize.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobSummarizeCompletedWebhookEvent",
+      "data_type": "WebhookSummarizeJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.summarize.errored",
+      "type": "robots.v1.job.summarize.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobSummarizeErroredWebhookEvent",
+      "data_type": "WebhookSummarizeJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.summarize.pending",
+      "type": "robots.v1.job.summarize.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobSummarizePendingWebhookEvent",
+      "data_type": "WebhookSummarizeJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.summarize.processing",
+      "type": "robots.v1.job.summarize.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobSummarizeProcessingWebhookEvent",
+      "data_type": "WebhookSummarizeJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_audio.cancelled",
+      "type": "robots.v1.job.translate_audio.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateAudioCancelledWebhookEvent",
+      "data_type": "WebhookTranslateAudioJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_audio.completed",
+      "type": "robots.v1.job.translate_audio.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateAudioCompletedWebhookEvent",
+      "data_type": "WebhookTranslateAudioJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_audio.errored",
+      "type": "robots.v1.job.translate_audio.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateAudioErroredWebhookEvent",
+      "data_type": "WebhookTranslateAudioJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_audio.pending",
+      "type": "robots.v1.job.translate_audio.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateAudioPendingWebhookEvent",
+      "data_type": "WebhookTranslateAudioJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_audio.processing",
+      "type": "robots.v1.job.translate_audio.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateAudioProcessingWebhookEvent",
+      "data_type": "WebhookTranslateAudioJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_captions.cancelled",
+      "type": "robots.v1.job.translate_captions.cancelled",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateCaptionsCancelledWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_captions.completed",
+      "type": "robots.v1.job.translate_captions.completed",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateCaptionsCompletedWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_captions.errored",
+      "type": "robots.v1.job.translate_captions.errored",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateCaptionsErroredWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_captions.pending",
+      "type": "robots.v1.job.translate_captions.pending",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateCaptionsPendingWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    },
+    {
+      "id": "mux.event.robots.v1.job.translate_captions.processing",
+      "type": "robots.v1.job.translate_captions.processing",
+      "product": "robots",
+      "object": "robots-job",
+      "sdk_type": "RobotsV1JobTranslateCaptionsProcessingWebhookEvent",
+      "data_type": "WebhookTranslateCaptionsJob",
+      "related_endpoint_groups": [
+        "robots/jobs"
+      ]
+    }
+  ]
+}

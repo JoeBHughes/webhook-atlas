@@ -1,0 +1,66 @@
+{
+  "type": "video.asset.non_standard_input_detected",
+  "id": "00fa92c5-0000-4000-8000-000000000000",
+  "created_at": "2026-12-15T00:00:00.000000Z",
+  "object": {
+    "type": "asset",
+    "id": "7444bb135fbd161384b811"
+  },
+  "environment": {
+    "name": "Development",
+    "id": "env-example"
+  },
+  "data": {
+    "id": "7444bb135fbd161384b811",
+    "status": "preparing",
+    "created_at": 1797292800,
+    "video_quality": "plus",
+    "max_resolution_tier": "1080p",
+    "encoding_tier": "smart",
+    "ingest_type": "on_demand_url",
+    "master_access": "none",
+    "mp4_support": "none",
+    "normalize_audio": false,
+    "passthrough": "",
+    "is_live": false,
+    "test": false,
+    "meta": {
+      "title": "",
+      "creator_id": "",
+      "external_id": ""
+    },
+    "progress": {
+      "state": "ingesting",
+      "progress": 0
+    },
+    "non_standard_input_reasons": {
+      "video_codec": "av1"
+    },
+    "aspect_ratio": "16:9",
+    "max_stored_resolution": "HD",
+    "max_stored_frame_rate": 30,
+    "resolution_tier": "1080p",
+    "tracks": [
+      {
+        "type": "audio",
+        "primary": true,
+        "max_channels": 2,
+        "max_channel_layout": "stereo",
+        "id": "d0089429a2273a58505f37",
+        "duration": 120.5
+      },
+      {
+        "type": "video",
+        "max_width": 1920,
+        "max_height": 1080,
+        "max_frame_rate": 30,
+        "id": "411dfc1b704572d51b542e",
+        "duration": 120.5
+      }
+    ]
+  },
+  "request_id": null,
+  "attempts": [],
+  "accessor": null,
+  "accessor_source": null
+}

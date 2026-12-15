@@ -1,0 +1,133 @@
+# Webhook Atlas
+
+> Developer docs for receiving webhooks from Mux and Twitch: signature verification, verification challenges, event payloads and the endpoints that manage each object. Every page has a Markdown version at the same path with a .md extension.
+
+Code on these pages runs in CI against signature test vectors. Event payload pages are generated from Mux's official Node SDK and the official Twitch CLI.
+
+## Guides
+
+- [Verify a webhook signature](https://joebhughes.github.io/webhook-atlas/guides/verify-webhook-signatures.md): Check that a Mux or Twitch webhook is genuine and recent before you act on it, in Python or Node.
+- [Build one receiver for Mux and Twitch](https://joebhughes.github.io/webhook-atlas/guides/build-a-webhook-receiver.md): A standard-library Python server that verifies, deduplicates and acknowledges webhooks from both platforms.
+- [Answer the Twitch verification challenge](https://joebhughes.github.io/webhook-atlas/guides/handle-twitch-challenge.md): Prove to Twitch that you own your callback URL, so your EventSub subscription turns on.
+- [Subscribe to Twitch events with a webhook](https://joebhughes.github.io/webhook-atlas/guides/subscribe-to-twitch-events.md): Create a Twitch EventSub webhook subscription, pass the verification challenge and confirm it's enabled.
+- [Publish a video when its asset is ready](https://joebhughes.github.io/webhook-atlas/guides/publish-when-asset-ready.md): Upload a video to Mux, wait for the video.asset.ready webhook and build the player URLs from it.
+- [Test webhooks on your machine](https://joebhughes.github.io/webhook-atlas/guides/test-webhooks-locally.md): Send signed test events to a local receiver with the official Mux and Twitch CLIs.
+
+## Concepts and troubleshooting
+
+- [Webhook envelopes on Mux and Twitch](https://joebhughes.github.io/webhook-atlas/concepts/webhook-envelopes.md): Where to find the event type, the event ID and the payload in each platform's webhook body.
+- [How Mux and Twitch sign webhooks](https://joebhughes.github.io/webhook-atlas/concepts/webhook-security-models.md): Both platforms sign with HMAC-SHA256, but they sign different strings and send the result in different headers.
+- [Signature verification failures](https://joebhughes.github.io/webhook-atlas/errors/signature-verification-failures.md): Why a genuine Mux or Twitch webhook can fail your signature check, and how to fix each cause.
+- [Contract check results](https://joebhughes.github.io/webhook-atlas/reference/contract-findings.md): Where each platform's official CLI examples and official SDK types disagree, and what that means for your code.
+
+## Reference
+
+- [Full index of all 307 pages](https://joebhughes.github.io/webhook-atlas/index.json): IDs, summaries, paths and the event-to-endpoint graph
+- [Mux event schema](https://joebhughes.github.io/webhook-atlas/data/mux/events.schema.json): JSON Schema for 197 event types
+- [Twitch event schema](https://joebhughes.github.io/webhook-atlas/data/twitch/events.schema.json): JSON Schema for 49 subscription types
+
+## Optional
+
+- [video.asset.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.created.md)
+- [video.asset.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.deleted.md)
+- [video.asset.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.errored.md)
+- [video.asset.live_stream_completed](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.live_stream_completed.md)
+- [video.asset.master.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.deleted.md)
+- [video.asset.master.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.errored.md)
+- [video.asset.master.preparing](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.preparing.md)
+- [video.asset.master.ready](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.ready.md)
+- [video.asset.non_standard_input_detected](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.non_standard_input_detected.md)
+- [video.asset.ready](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.ready.md)
+- [video.asset.shots.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.created.md)
+- [video.asset.shots.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.deleted.md)
+- [video.asset.shots.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.errored.md)
+- [video.asset.shots.ready](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.ready.md)
+- [video.asset.shots.skipped](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.skipped.md)
+- [video.asset.static_rendition.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.created.md)
+- [video.asset.static_rendition.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.deleted.md)
+- [video.asset.static_rendition.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.errored.md)
+- [video.asset.static_rendition.ready](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.ready.md)
+- [video.asset.static_rendition.skipped](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.skipped.md)
+- [video.asset.static_renditions.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.deleted.md)
+- [video.asset.static_renditions.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.errored.md)
+- [video.asset.static_renditions.preparing](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.preparing.md)
+- [video.asset.static_renditions.ready](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.ready.md)
+- [video.asset.track.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.created.md)
+- [video.asset.track.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.deleted.md)
+- [video.asset.track.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.errored.md)
+- [video.asset.track.ready](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.ready.md)
+- [video.asset.track.skipped](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.skipped.md)
+- [video.asset.updated](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.updated.md)
+- [video.asset.warning](https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.warning.md)
+- [video.delivery.high_traffic](https://joebhughes.github.io/webhook-atlas/events/mux/video.delivery.high_traffic.md)
+- [video.live_stream.active](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.active.md)
+- [video.live_stream.connected](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.connected.md)
+- [video.live_stream.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.created.md)
+- [video.live_stream.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.deleted.md)
+- [video.live_stream.disabled](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.disabled.md)
+- [video.live_stream.disconnected](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.disconnected.md)
+- [video.live_stream.enabled](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.enabled.md)
+- [video.live_stream.idle](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.idle.md)
+- [video.live_stream.recording](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.recording.md)
+- [video.live_stream.simulcast_target.broadcasting](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.broadcasting.md)
+- [video.live_stream.simulcast_target.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.created.md)
+- [video.live_stream.simulcast_target.deleted](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.deleted.md)
+- [video.live_stream.simulcast_target.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.errored.md)
+- [video.live_stream.simulcast_target.idle](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.idle.md)
+- [video.live_stream.simulcast_target.starting](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.starting.md)
+- [video.live_stream.simulcast_target.updated](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.updated.md)
+- [video.live_stream.updated](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.updated.md)
+- [video.live_stream.warning](https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.warning.md)
+- [video.upload.asset_created](https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.asset_created.md)
+- [video.upload.cancelled](https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.cancelled.md)
+- [video.upload.created](https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.created.md)
+- [video.upload.errored](https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.errored.md)
+- [channel.ad_break.begin (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.ad_break.begin@1.md)
+- [channel.ban (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.ban@1.md)
+- [channel.channel_points_custom_reward.add (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.add@1.md)
+- [channel.channel_points_custom_reward.remove (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.remove@1.md)
+- [channel.channel_points_custom_reward.update (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.update@1.md)
+- [channel.channel_points_custom_reward_redemption.add (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward_redemption.add@1.md)
+- [channel.channel_points_custom_reward_redemption.update (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward_redemption.update@1.md)
+- [channel.charity_campaign.donate (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.donate@1.md)
+- [channel.charity_campaign.progress (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.progress@1.md)
+- [channel.charity_campaign.start (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.start@1.md)
+- [channel.charity_campaign.stop (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.stop@1.md)
+- [channel.cheer (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.cheer@1.md)
+- [channel.follow (version 2)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.follow@2.md)
+- [channel.goal.begin (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.begin@1.md)
+- [channel.goal.end (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.end@1.md)
+- [channel.goal.progress (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.progress@1.md)
+- [channel.hype_train.begin (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.begin@1.md)
+- [channel.hype_train.end (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.end@1.md)
+- [channel.hype_train.progress (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.progress@1.md)
+- [channel.moderator.add (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.moderator.add@1.md)
+- [channel.moderator.remove (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.moderator.remove@1.md)
+- [channel.poll.begin (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.begin@1.md)
+- [channel.poll.end (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.end@1.md)
+- [channel.poll.progress (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.progress@1.md)
+- [channel.prediction.begin (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.begin@1.md)
+- [channel.prediction.end (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.end@1.md)
+- [channel.prediction.lock (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.lock@1.md)
+- [channel.prediction.progress (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.progress@1.md)
+- [channel.raid (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.raid@1.md)
+- [channel.shield_mode.begin (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shield_mode.begin@1.md)
+- [channel.shield_mode.end (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shield_mode.end@1.md)
+- [channel.shoutout.create (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shoutout.create@1.md)
+- [channel.shoutout.receive (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shoutout.receive@1.md)
+- [channel.subscribe (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscribe@1.md)
+- [channel.subscription.end (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.end@1.md)
+- [channel.subscription.gift (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.gift@1.md)
+- [channel.subscription.message (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.message@1.md)
+- [channel.unban (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban@1.md)
+- [channel.unban_request.create (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban_request.create@1.md)
+- [channel.unban_request.resolve (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban_request.resolve@1.md)
+- [channel.update (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.update@1.md)
+- [channel.update (version 2)](https://joebhughes.github.io/webhook-atlas/events/twitch/channel.update@2.md)
+- [drop.entitlement.grant (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/drop.entitlement.grant@1.md)
+- [extension.bits_transaction.create (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/extension.bits_transaction.create@1.md)
+- [stream.offline (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/stream.offline@1.md)
+- [stream.online (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/stream.online@1.md)
+- [user.authorization.grant (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/user.authorization.grant@1.md)
+- [user.authorization.revoke (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/user.authorization.revoke@1.md)
+- [user.update (version 1)](https://joebhughes.github.io/webhook-atlas/events/twitch/user.update@1.md)

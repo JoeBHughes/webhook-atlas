@@ -1,0 +1,1727 @@
+{
+  "meta": {
+    "source": "https://github.com/muxinc/mux-node-sdk",
+    "commit": "608582f35084f9d597dc40ea9d8ec27ef1e6e320"
+  },
+  "endpoints": [
+    {
+      "id": "mux.system.signingKeys.create",
+      "method": "POST",
+      "path": "/system/v1/signing-keys",
+      "group": "system/signing-keys",
+      "sdk_call": "client.system.signingKeys.create()",
+      "returns": "SigningKey",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.signingKeys.list",
+      "method": "GET",
+      "path": "/system/v1/signing-keys",
+      "group": "system/signing-keys",
+      "sdk_call": "client.system.signingKeys.list({ ...params })",
+      "returns": "SigningKeysBasePage",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.signingKeys.retrieve",
+      "method": "GET",
+      "path": "/system/v1/signing-keys/{SIGNING_KEY_ID}",
+      "group": "system/signing-keys",
+      "sdk_call": "client.system.signingKeys.retrieve(signingKeyID)",
+      "returns": "SigningKey",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.signingKeys.delete",
+      "method": "DELETE",
+      "path": "/system/v1/signing-keys/{SIGNING_KEY_ID}",
+      "group": "system/signing-keys",
+      "sdk_call": "client.system.signingKeys.delete(signingKeyID)",
+      "returns": "void",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.utilities.whoami",
+      "method": "GET",
+      "path": "/system/v1/whoami",
+      "group": "system/whoami",
+      "sdk_call": "client.system.utilities.whoami()",
+      "returns": "UtilityWhoamiResponse",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.usageExports.list",
+      "method": "GET",
+      "path": "/system/v1/usage/exports",
+      "group": "system/usage",
+      "sdk_call": "client.system.usageExports.list({ ...params })",
+      "returns": "UsageExportsResponse",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.webhooks.create",
+      "method": "POST",
+      "path": "/system/v1/webhooks",
+      "group": "system/webhooks",
+      "sdk_call": "client.system.webhooks.create({ ...params })",
+      "returns": "Webhook",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.webhooks.list",
+      "method": "GET",
+      "path": "/system/v1/webhooks",
+      "group": "system/webhooks",
+      "sdk_call": "client.system.webhooks.list({ ...params })",
+      "returns": "WebhooksBasePage",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.webhooks.retrieve",
+      "method": "GET",
+      "path": "/system/v1/webhooks/{WEBHOOK_ID}",
+      "group": "system/webhooks",
+      "sdk_call": "client.system.webhooks.retrieve(webhookID)",
+      "returns": "Webhook",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.webhooks.update",
+      "method": "PATCH",
+      "path": "/system/v1/webhooks/{WEBHOOK_ID}",
+      "group": "system/webhooks",
+      "sdk_call": "client.system.webhooks.update(webhookID, { ...params })",
+      "returns": "Webhook",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.system.webhooks.delete",
+      "method": "DELETE",
+      "path": "/system/v1/webhooks/{WEBHOOK_ID}",
+      "group": "system/webhooks",
+      "sdk_call": "client.system.webhooks.delete(webhookID)",
+      "returns": "void",
+      "source": "api.md"
+    },
+    {
+      "id": "mux.data.dimensions.list",
+      "method": "GET",
+      "path": "/data/v1/dimensions",
+      "group": "data/dimensions",
+      "sdk_call": "client.data.dimensions.list()",
+      "returns": "DimensionsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.dimensions.listValues",
+      "method": "GET",
+      "path": "/data/v1/dimensions/{DIMENSION_ID}",
+      "group": "data/dimensions",
+      "sdk_call": "client.data.dimensions.listValues(dimensionID, { ...params })",
+      "returns": "DimensionValuesBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.dimensions.listTraceElements",
+      "method": "GET",
+      "path": "/data/v1/dimensions/{DIMENSION_ID}/elements",
+      "group": "data/dimensions",
+      "sdk_call": "client.data.dimensions.listTraceElements(dimensionID, { ...params })",
+      "returns": "DimensionValuesBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.monitoring.listDimensions",
+      "method": "GET",
+      "path": "/data/v1/monitoring/dimensions",
+      "group": "data/monitoring",
+      "sdk_call": "client.data.monitoring.listDimensions()",
+      "returns": "MonitoringListDimensionsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.monitoring.metrics.list",
+      "method": "GET",
+      "path": "/data/v1/monitoring/metrics",
+      "group": "data/monitoring",
+      "sdk_call": "client.data.monitoring.metrics.list()",
+      "returns": "MetricListResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.monitoring.metrics.getBreakdown",
+      "method": "GET",
+      "path": "/data/v1/monitoring/metrics/{MONITORING_METRIC_ID}/breakdown",
+      "group": "data/monitoring",
+      "sdk_call": "client.data.monitoring.metrics.getBreakdown(monitoringMetricID, { ...params })",
+      "returns": "MetricGetBreakdownResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.monitoring.metrics.getTimeseries",
+      "method": "GET",
+      "path": "/data/v1/monitoring/metrics/{MONITORING_METRIC_ID}/timeseries",
+      "group": "data/monitoring",
+      "sdk_call": "client.data.monitoring.metrics.getTimeseries(monitoringMetricID, { ...params })",
+      "returns": "MetricGetTimeseriesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.monitoring.metrics.getBreakdownTimeseries",
+      "method": "GET",
+      "path": "/data/v1/monitoring/metrics/{MONITORING_METRIC_ID}/breakdown-timeseries",
+      "group": "data/monitoring",
+      "sdk_call": "client.data.monitoring.metrics.getBreakdownTimeseries(monitoringMetricID, { ...params })",
+      "returns": "MetricGetBreakdownTimeseriesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.monitoring.metrics.getHistogramTimeseries",
+      "method": "GET",
+      "path": "/data/v1/monitoring/metrics/{MONITORING_HISTOGRAM_METRIC_ID}/histogram-timeseries",
+      "group": "data/monitoring",
+      "sdk_call": "client.data.monitoring.metrics.getHistogramTimeseries(monitoringHistogramMetricID, { ...params })",
+      "returns": "MetricGetHistogramTimeseriesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.errors.list",
+      "method": "GET",
+      "path": "/data/v1/errors",
+      "group": "data/errors",
+      "sdk_call": "client.data.errors.list({ ...params })",
+      "returns": "ErrorsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.exports.listVideoViews",
+      "method": "GET",
+      "path": "/data/v1/exports/views",
+      "group": "data/exports",
+      "sdk_call": "client.data.exports.listVideoViews()",
+      "returns": "VideoViewExportsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.incidents.retrieve",
+      "method": "GET",
+      "path": "/data/v1/incidents/{INCIDENT_ID}",
+      "group": "data/incidents",
+      "sdk_call": "client.data.incidents.retrieve(incidentID)",
+      "returns": "IncidentResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.incidents.listRelated",
+      "method": "GET",
+      "path": "/data/v1/incidents/{INCIDENT_ID}/related",
+      "group": "data/incidents",
+      "sdk_call": "client.data.incidents.listRelated(incidentID, { ...params })",
+      "returns": "IncidentsBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.incidents.list",
+      "method": "GET",
+      "path": "/data/v1/incidents",
+      "group": "data/incidents",
+      "sdk_call": "client.data.incidents.list({ ...params })",
+      "returns": "IncidentsBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.metrics.list",
+      "method": "GET",
+      "path": "/data/v1/metrics/comparison",
+      "group": "data/metrics",
+      "sdk_call": "client.data.metrics.list({ ...params })",
+      "returns": "AllMetricValuesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.metrics.listBreakdownValues",
+      "method": "GET",
+      "path": "/data/v1/metrics/{METRIC_ID}/breakdown",
+      "group": "data/metrics",
+      "sdk_call": "client.data.metrics.listBreakdownValues(metricID, { ...params })",
+      "returns": "BreakdownValuesBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.metrics.getOverallValues",
+      "method": "GET",
+      "path": "/data/v1/metrics/{METRIC_ID}/overall",
+      "group": "data/metrics",
+      "sdk_call": "client.data.metrics.getOverallValues(metricID, { ...params })",
+      "returns": "OverallValuesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.metrics.getInsights",
+      "method": "GET",
+      "path": "/data/v1/metrics/{METRIC_ID}/insights",
+      "group": "data/metrics",
+      "sdk_call": "client.data.metrics.getInsights(metricID, { ...params })",
+      "returns": "InsightsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.metrics.getTimeseries",
+      "method": "GET",
+      "path": "/data/v1/metrics/{METRIC_ID}/timeseries",
+      "group": "data/metrics",
+      "sdk_call": "client.data.metrics.getTimeseries(metricID, { ...params })",
+      "returns": "MetricTimeseriesDataResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.subviewMetrics.getOverallValues",
+      "method": "GET",
+      "path": "/data/v1/subview-metrics/{METRIC_ID}/{SUBVIEW_TYPE}/overall",
+      "group": "data/subview-metrics",
+      "sdk_call": "client.data.subviewMetrics.getOverallValues(metricID, subviewType, { ...params })",
+      "returns": "SubviewOverallValuesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.subviewMetrics.listBreakdownValues",
+      "method": "GET",
+      "path": "/data/v1/subview-metrics/{METRIC_ID}/{SUBVIEW_TYPE}/breakdown",
+      "group": "data/subview-metrics",
+      "sdk_call": "client.data.subviewMetrics.listBreakdownValues(metricID, subviewType, { ...params })",
+      "returns": "SubviewBreakdownValuesBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.subviewMetrics.listComparisonValues",
+      "method": "GET",
+      "path": "/data/v1/subview-metrics/{METRIC_ID}/{SUBVIEW_TYPE}/comparison",
+      "group": "data/subview-metrics",
+      "sdk_call": "client.data.subviewMetrics.listComparisonValues(metricID, subviewType, { ...params })",
+      "returns": "SubviewComparisonValuesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.subviewMetrics.getBreakdownTimeseries",
+      "method": "GET",
+      "path": "/data/v1/subview-metrics/{METRIC_ID}/{SUBVIEW_TYPE}/breakdown-timeseries",
+      "group": "data/subview-metrics",
+      "sdk_call": "client.data.subviewMetrics.getBreakdownTimeseries(metricID, subviewType, { ...params })",
+      "returns": "SubviewBreakdownTimeseriesResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.subviewMetrics.listDimensions",
+      "method": "GET",
+      "path": "/data/v1/subview-metrics/{SUBVIEW_TYPE}/dimensions",
+      "group": "data/subview-metrics",
+      "sdk_call": "client.data.subviewMetrics.listDimensions(subviewType)",
+      "returns": "SubviewDimensionsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.subviewMetrics.listDimensionValues",
+      "method": "GET",
+      "path": "/data/v1/subview-metrics/{SUBVIEW_TYPE}/dimensions/{DIMENSION_NAME}",
+      "group": "data/subview-metrics",
+      "sdk_call": "client.data.subviewMetrics.listDimensionValues(subviewType, dimensionName, { ...params })",
+      "returns": "SubviewDimensionValuesBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.videoViews.list",
+      "method": "GET",
+      "path": "/data/v1/video-views",
+      "group": "data/video-views",
+      "sdk_call": "client.data.videoViews.list({ ...params })",
+      "returns": "AbridgedVideoViewsBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.videoViews.retrieve",
+      "method": "GET",
+      "path": "/data/v1/video-views/{VIDEO_VIEW_ID}",
+      "group": "data/video-views",
+      "sdk_call": "client.data.videoViews.retrieve(videoViewID)",
+      "returns": "VideoViewResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.annotations.list",
+      "method": "GET",
+      "path": "/data/v1/annotations",
+      "group": "data/annotations",
+      "sdk_call": "client.data.annotations.list({ ...params })",
+      "returns": "AnnotationsBasePage",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.annotations.retrieve",
+      "method": "GET",
+      "path": "/data/v1/annotations/{ANNOTATION_ID}",
+      "group": "data/annotations",
+      "sdk_call": "client.data.annotations.retrieve(annotationID)",
+      "returns": "Annotation",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.annotations.create",
+      "method": "POST",
+      "path": "/data/v1/annotations",
+      "group": "data/annotations",
+      "sdk_call": "client.data.annotations.create({ ...params })",
+      "returns": "Annotation",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.annotations.delete",
+      "method": "DELETE",
+      "path": "/data/v1/annotations/{ANNOTATION_ID}",
+      "group": "data/annotations",
+      "sdk_call": "client.data.annotations.delete(annotationID)",
+      "returns": "void",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.annotations.update",
+      "method": "PATCH",
+      "path": "/data/v1/annotations/{ANNOTATION_ID}",
+      "group": "data/annotations",
+      "sdk_call": "client.data.annotations.update(annotationID, { ...params })",
+      "returns": "Annotation",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.engagement.assets.heatmap",
+      "method": "GET",
+      "path": "/data/v1/engagement/assets/{ASSET_ID}/heatmap",
+      "group": "data/engagement",
+      "sdk_call": "client.data.engagement.assets.heatmap(assetId, { ...params })",
+      "returns": "AssetHeatmapResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.engagement.assets.hotspots",
+      "method": "GET",
+      "path": "/data/v1/engagement/assets/{ASSET_ID}/hotspots",
+      "group": "data/engagement",
+      "sdk_call": "client.data.engagement.assets.hotspots(assetId, { ...params })",
+      "returns": "AssetHotspotsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.engagement.playbackIds.heatmap",
+      "method": "GET",
+      "path": "/data/v1/engagement/playback-ids/{PLAYBACK_ID}/heatmap",
+      "group": "data/engagement",
+      "sdk_call": "client.data.engagement.playbackIds.heatmap(playbackId, { ...params })",
+      "returns": "PlaybackIdsHeatmapResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.engagement.playbackIds.hotspots",
+      "method": "GET",
+      "path": "/data/v1/engagement/playback-ids/{PLAYBACK_ID}/hotspots",
+      "group": "data/engagement",
+      "sdk_call": "client.data.engagement.playbackIds.hotspots(playbackId, { ...params })",
+      "returns": "PlaybackIdsHotspotsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.engagement.videos.heatmap",
+      "method": "GET",
+      "path": "/data/v1/engagement/videos/{VIDEO_ID}/heatmap",
+      "group": "data/engagement",
+      "sdk_call": "client.data.engagement.videos.heatmap(videoID, { ...params })",
+      "returns": "VideoHeatmapResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.data.engagement.videos.hotspots",
+      "method": "GET",
+      "path": "/data/v1/engagement/videos/{VIDEO_ID}/hotspots",
+      "group": "data/engagement",
+      "sdk_call": "client.data.engagement.videos.hotspots(videoID, { ...params })",
+      "returns": "VideoHotspotsResponse",
+      "source": "src/resources/data/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.list",
+      "method": "GET",
+      "path": "/robots/v1/jobs",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.list({ ...params })",
+      "returns": "JobSummariesBasePage",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.cancel",
+      "method": "POST",
+      "path": "/robots/v1/jobs/{JOB_ID}/cancel",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.cancel(jobID)",
+      "returns": "JobSummary",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.analyzeStructure.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/analyze-structure",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.analyzeStructure.create({ ...params })",
+      "returns": "AnalyzeStructureJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.analyzeStructure.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/analyze-structure/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.analyzeStructure.retrieve(jobID)",
+      "returns": "AnalyzeStructureJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.askQuestions.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/ask-questions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.askQuestions.create({ ...params })",
+      "returns": "AskQuestionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.askQuestions.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/ask-questions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.askQuestions.retrieve(jobID)",
+      "returns": "AskQuestionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generateChapters.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/generate-chapters",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generateChapters.create({ ...params })",
+      "returns": "GenerateChaptersJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generateChapters.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/generate-chapters/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generateChapters.retrieve(jobID)",
+      "returns": "GenerateChaptersJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.findKeyMoments.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/find-key-moments",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.findKeyMoments.create({ ...params })",
+      "returns": "FindKeyMomentsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.findKeyMoments.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/find-key-moments/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.findKeyMoments.retrieve(jobID)",
+      "returns": "FindKeyMomentsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.moderate.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/moderate",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.moderate.create({ ...params })",
+      "returns": "ModerateJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.moderate.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/moderate/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.moderate.retrieve(jobID)",
+      "returns": "ModerateJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.summarize.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/summarize",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.summarize.create({ ...params })",
+      "returns": "SummarizeJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.summarize.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/summarize/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.summarize.retrieve(jobID)",
+      "returns": "SummarizeJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.translateCaptions.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/translate-captions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.translateCaptions.create({ ...params })",
+      "returns": "TranslateCaptionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.translateCaptions.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/translate-captions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.translateCaptions.retrieve(jobID)",
+      "returns": "TranslateCaptionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.editCaptions.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/edit-captions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.editCaptions.create({ ...params })",
+      "returns": "EditCaptionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.editCaptions.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/edit-captions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.editCaptions.retrieve(jobID)",
+      "returns": "EditCaptionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.findBestThumbnails.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/find-best-thumbnails",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.findBestThumbnails.create({ ...params })",
+      "returns": "FindBestThumbnailsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.findBestThumbnails.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/find-best-thumbnails/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.findBestThumbnails.retrieve(jobID)",
+      "returns": "FindBestThumbnailsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generateContextualText.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/generate-contextual-text",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generateContextualText.create({ ...params })",
+      "returns": "GenerateContextualTextJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generateContextualText.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/generate-contextual-text/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generateContextualText.retrieve(jobID)",
+      "returns": "GenerateContextualTextJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generateEngagementInsights.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/generate-engagement-insights",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generateEngagementInsights.create({ ...params })",
+      "returns": "GenerateEngagementInsightsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generateEngagementInsights.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/generate-engagement-insights/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generateEngagementInsights.retrieve(jobID)",
+      "returns": "GenerateEngagementInsightsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generatePremiumCaptions.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/generate-premium-captions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generatePremiumCaptions.create({ ...params })",
+      "returns": "GeneratePremiumCaptionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.generatePremiumCaptions.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/generate-premium-captions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.generatePremiumCaptions.retrieve(jobID)",
+      "returns": "GeneratePremiumCaptionsJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.translateAudio.create",
+      "method": "POST",
+      "path": "/robots/v1/jobs/translate-audio",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.translateAudio.create({ ...params })",
+      "returns": "TranslateAudioJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.jobs.translateAudio.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/jobs/translate-audio/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robots.jobs.translateAudio.retrieve(jobID)",
+      "returns": "TranslateAudioJob",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.create",
+      "method": "POST",
+      "path": "/robots/v1/directives",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.create({ ...params })",
+      "returns": "Directive",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.list",
+      "method": "GET",
+      "path": "/robots/v1/directives",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.list({ ...params })",
+      "returns": "DirectiveListResponsesBasePage",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/directives/{DIRECTIVE_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.retrieve(directiveID)",
+      "returns": "Directive",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.update",
+      "method": "PATCH",
+      "path": "/robots/v1/directives/{DIRECTIVE_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.update(directiveID, { ...params })",
+      "returns": "Directive",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.delete",
+      "method": "DELETE",
+      "path": "/robots/v1/directives/{DIRECTIVE_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.delete(directiveID)",
+      "returns": "void",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.runs.create",
+      "method": "POST",
+      "path": "/robots/v1/directives/{DIRECTIVE_ID}/runs",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.runs.create(directiveID, { ...params })",
+      "returns": "DirectiveRun",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.runs.list",
+      "method": "GET",
+      "path": "/robots/v1/directives/{DIRECTIVE_ID}/runs",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.runs.list(directiveID, { ...params })",
+      "returns": "DirectiveRunsBasePage",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robots.directives.runs.retrieve",
+      "method": "GET",
+      "path": "/robots/v1/directives/{DIRECTIVE_ID}/runs/{RUN_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robots.directives.runs.retrieve(directiveID, runID)",
+      "returns": "DirectiveRun",
+      "source": "src/resources/robots/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.list",
+      "method": "GET",
+      "path": "/robots/v0/jobs",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.list({ ...params })",
+      "returns": "JobSummariesBasePage",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.cancel",
+      "method": "POST",
+      "path": "/robots/v0/jobs/{JOB_ID}/cancel",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.cancel(jobID)",
+      "returns": "JobSummary",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.analyzeStructure.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/analyze-structure",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.analyzeStructure.create({ ...params })",
+      "returns": "AnalyzeStructureJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.analyzeStructure.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/analyze-structure/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.analyzeStructure.retrieve(jobID)",
+      "returns": "AnalyzeStructureJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.askQuestions.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/ask-questions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.askQuestions.create({ ...params })",
+      "returns": "AskQuestionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.askQuestions.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/ask-questions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.askQuestions.retrieve(jobID)",
+      "returns": "AskQuestionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generateChapters.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/generate-chapters",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generateChapters.create({ ...params })",
+      "returns": "GenerateChaptersJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generateChapters.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/generate-chapters/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generateChapters.retrieve(jobID)",
+      "returns": "GenerateChaptersJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.findKeyMoments.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/find-key-moments",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.findKeyMoments.create({ ...params })",
+      "returns": "FindKeyMomentsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.findKeyMoments.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/find-key-moments/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.findKeyMoments.retrieve(jobID)",
+      "returns": "FindKeyMomentsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.moderate.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/moderate",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.moderate.create({ ...params })",
+      "returns": "ModerateJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.moderate.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/moderate/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.moderate.retrieve(jobID)",
+      "returns": "ModerateJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.summarize.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/summarize",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.summarize.create({ ...params })",
+      "returns": "SummarizeJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.summarize.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/summarize/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.summarize.retrieve(jobID)",
+      "returns": "SummarizeJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.translateCaptions.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/translate-captions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.translateCaptions.create({ ...params })",
+      "returns": "TranslateCaptionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.translateCaptions.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/translate-captions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.translateCaptions.retrieve(jobID)",
+      "returns": "TranslateCaptionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.editCaptions.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/edit-captions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.editCaptions.create({ ...params })",
+      "returns": "EditCaptionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.editCaptions.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/edit-captions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.editCaptions.retrieve(jobID)",
+      "returns": "EditCaptionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.findBestThumbnails.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/find-best-thumbnails",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.findBestThumbnails.create({ ...params })",
+      "returns": "FindBestThumbnailsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.findBestThumbnails.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/find-best-thumbnails/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.findBestThumbnails.retrieve(jobID)",
+      "returns": "FindBestThumbnailsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.findScenes.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/find-scenes",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.findScenes.create({ ...params })",
+      "returns": "FindScenesJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.findScenes.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/find-scenes/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.findScenes.retrieve(jobID)",
+      "returns": "FindScenesJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generateContextualText.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/generate-contextual-text",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generateContextualText.create({ ...params })",
+      "returns": "GenerateContextualTextJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generateContextualText.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/generate-contextual-text/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generateContextualText.retrieve(jobID)",
+      "returns": "GenerateContextualTextJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generateEngagementInsights.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/generate-engagement-insights",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generateEngagementInsights.create({ ...params })",
+      "returns": "GenerateEngagementInsightsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generateEngagementInsights.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/generate-engagement-insights/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generateEngagementInsights.retrieve(jobID)",
+      "returns": "GenerateEngagementInsightsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generatePremiumCaptions.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/generate-premium-captions",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generatePremiumCaptions.create({ ...params })",
+      "returns": "GeneratePremiumCaptionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.generatePremiumCaptions.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/generate-premium-captions/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.generatePremiumCaptions.retrieve(jobID)",
+      "returns": "GeneratePremiumCaptionsJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.translateAudio.create",
+      "method": "POST",
+      "path": "/robots/v0/jobs/translate-audio",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.translateAudio.create({ ...params })",
+      "returns": "TranslateAudioJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.jobs.translateAudio.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/jobs/translate-audio/{JOB_ID}",
+      "group": "robots/jobs",
+      "sdk_call": "client.robotsV0.jobs.translateAudio.retrieve(jobID)",
+      "returns": "TranslateAudioJob",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.create",
+      "method": "POST",
+      "path": "/robots/v0/directives",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.create({ ...params })",
+      "returns": "Directive",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.list",
+      "method": "GET",
+      "path": "/robots/v0/directives",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.list({ ...params })",
+      "returns": "DirectivesBasePage",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/directives/{DIRECTIVE_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.retrieve(directiveID)",
+      "returns": "Directive",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.delete",
+      "method": "DELETE",
+      "path": "/robots/v0/directives/{DIRECTIVE_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.delete(directiveID)",
+      "returns": "void",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.runs.create",
+      "method": "POST",
+      "path": "/robots/v0/directives/{DIRECTIVE_ID}/runs",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.runs.create(directiveID, { ...params })",
+      "returns": "DirectiveRun",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.runs.list",
+      "method": "GET",
+      "path": "/robots/v0/directives/{DIRECTIVE_ID}/runs",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.runs.list(directiveID, { ...params })",
+      "returns": "DirectiveRunDetailsBasePage",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.robotsV0.directives.runs.retrieve",
+      "method": "GET",
+      "path": "/robots/v0/directives/{DIRECTIVE_ID}/runs/{RUN_ID}",
+      "group": "robots/directives",
+      "sdk_call": "client.robotsV0.directives.runs.retrieve(directiveID, runID)",
+      "returns": "DirectiveRunDetail",
+      "source": "src/resources/robots-v0/api.md"
+    },
+    {
+      "id": "mux.video.assets.create",
+      "method": "POST",
+      "path": "/video/v1/assets",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.create({ ...params })",
+      "returns": "Asset",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.list",
+      "method": "GET",
+      "path": "/video/v1/assets",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.list({ ...params })",
+      "returns": "AssetsCursorPage",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.retrieve",
+      "method": "GET",
+      "path": "/video/v1/assets/{ASSET_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.retrieve(assetId)",
+      "returns": "Asset",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.delete",
+      "method": "DELETE",
+      "path": "/video/v1/assets/{ASSET_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.delete(assetId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.update",
+      "method": "PATCH",
+      "path": "/video/v1/assets/{ASSET_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.update(assetId, { ...params })",
+      "returns": "Asset",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.retrievePlaybackId",
+      "method": "GET",
+      "path": "/video/v1/assets/{ASSET_ID}/playback-ids/{PLAYBACK_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.retrievePlaybackId(assetId, playbackId)",
+      "returns": "PlaybackId",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.createPlaybackId",
+      "method": "POST",
+      "path": "/video/v1/assets/{ASSET_ID}/playback-ids",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.createPlaybackId(assetId, { ...params })",
+      "returns": "PlaybackId",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.deletePlaybackId",
+      "method": "DELETE",
+      "path": "/video/v1/assets/{ASSET_ID}/playback-ids/{PLAYBACK_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.deletePlaybackId(assetId, playbackId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.createTrack",
+      "method": "POST",
+      "path": "/video/v1/assets/{ASSET_ID}/tracks",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.createTrack(assetId, { ...params })",
+      "returns": "Track",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.deleteTrack",
+      "method": "DELETE",
+      "path": "/video/v1/assets/{ASSET_ID}/tracks/{TRACK_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.deleteTrack(assetId, trackId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.updateTrack",
+      "method": "PATCH",
+      "path": "/video/v1/assets/{ASSET_ID}/tracks/{TRACK_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.updateTrack(assetId, trackId, { ...params })",
+      "returns": "Track",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.generateSubtitles",
+      "method": "POST",
+      "path": "/video/v1/assets/{ASSET_ID}/tracks/{TRACK_ID}/generate-subtitles",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.generateSubtitles(assetId, trackId, { ...params })",
+      "returns": "AssetGenerateSubtitlesResponse",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.retrieveInputInfo",
+      "method": "GET",
+      "path": "/video/v1/assets/{ASSET_ID}/input-info",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.retrieveInputInfo(assetId)",
+      "returns": "AssetRetrieveInputInfoResponse",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.updateMP4Support",
+      "method": "PUT",
+      "path": "/video/v1/assets/{ASSET_ID}/mp4-support",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.updateMP4Support(assetId, { ...params })",
+      "returns": "Asset",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.updateMasterAccess",
+      "method": "PUT",
+      "path": "/video/v1/assets/{ASSET_ID}/master-access",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.updateMasterAccess(assetId, { ...params })",
+      "returns": "Asset",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.createStaticRendition",
+      "method": "POST",
+      "path": "/video/v1/assets/{ASSET_ID}/static-renditions",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.createStaticRendition(assetId, { ...params })",
+      "returns": "StaticRendition",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.deleteStaticRendition",
+      "method": "DELETE",
+      "path": "/video/v1/assets/{ASSET_ID}/static-renditions/{STATIC_RENDITION_ID}",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.deleteStaticRendition(assetId, staticRenditionId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.retrieveShots",
+      "method": "GET",
+      "path": "/video/v1/assets/{ASSET_ID}/shots",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.retrieveShots(assetId)",
+      "returns": "AssetShots",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.generateShots",
+      "method": "POST",
+      "path": "/video/v1/assets/{ASSET_ID}/shots",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.generateShots(assetId)",
+      "returns": "AssetShots",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.deleteShots",
+      "method": "DELETE",
+      "path": "/video/v1/assets/{ASSET_ID}/shots",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.deleteShots(assetId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.assets.deleteThumbnailTime",
+      "method": "DELETE",
+      "path": "/video/v1/assets/{ASSET_ID}/thumbnail-time",
+      "group": "video/assets",
+      "sdk_call": "client.video.assets.deleteThumbnailTime(assetId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.deliveryUsage.list",
+      "method": "GET",
+      "path": "/video/v1/delivery-usage",
+      "group": "video/delivery-usage",
+      "sdk_call": "client.video.deliveryUsage.list({ ...params })",
+      "returns": "DeliveryReportsPageWithTimeframe",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.create",
+      "method": "POST",
+      "path": "/video/v1/live-streams",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.create({ ...params })",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.list",
+      "method": "GET",
+      "path": "/video/v1/live-streams",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.list({ ...params })",
+      "returns": "LiveStreamsBasePage",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.retrieve",
+      "method": "GET",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.retrieve(liveStreamId)",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.delete",
+      "method": "DELETE",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.delete(liveStreamId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.update",
+      "method": "PATCH",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.update(liveStreamId, { ...params })",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.createPlaybackId",
+      "method": "POST",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/playback-ids",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.createPlaybackId(liveStreamId, { ...params })",
+      "returns": "PlaybackId",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.retrievePlaybackId",
+      "method": "GET",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/playback-ids/{PLAYBACK_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.retrievePlaybackId(liveStreamId, playbackId)",
+      "returns": "PlaybackId",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.deletePlaybackId",
+      "method": "DELETE",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/playback-ids/{PLAYBACK_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.deletePlaybackId(liveStreamId, playbackId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.resetStreamKey",
+      "method": "POST",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/reset-stream-key",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.resetStreamKey(liveStreamId)",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.complete",
+      "method": "PUT",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/complete",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.complete(liveStreamId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.disable",
+      "method": "PUT",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/disable",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.disable(liveStreamId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.enable",
+      "method": "PUT",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/enable",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.enable(liveStreamId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.updateEmbeddedSubtitles",
+      "method": "PUT",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/embedded-subtitles",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.updateEmbeddedSubtitles(liveStreamId, { ...params })",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.updateGeneratedSubtitles",
+      "method": "PUT",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/generated-subtitles",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.updateGeneratedSubtitles(liveStreamId, { ...params })",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.createSimulcastTarget",
+      "method": "POST",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/simulcast-targets",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.createSimulcastTarget(liveStreamId, { ...params })",
+      "returns": "SimulcastTarget",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.deleteSimulcastTarget",
+      "method": "DELETE",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/simulcast-targets/{SIMULCAST_TARGET_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.deleteSimulcastTarget(liveStreamId, simulcastTargetId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.retrieveSimulcastTarget",
+      "method": "GET",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/simulcast-targets/{SIMULCAST_TARGET_ID}",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.retrieveSimulcastTarget(liveStreamId, simulcastTargetId)",
+      "returns": "SimulcastTarget",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.updateNewAssetSettingsStaticRenditions",
+      "method": "PUT",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/new-asset-settings/static-renditions",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.updateNewAssetSettingsStaticRenditions(liveStreamId, { ...params })",
+      "returns": "LiveStream",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.liveStreams.deleteNewAssetSettingsStaticRenditions",
+      "method": "DELETE",
+      "path": "/video/v1/live-streams/{LIVE_STREAM_ID}/new-asset-settings/static-renditions",
+      "group": "video/live-streams",
+      "sdk_call": "client.video.liveStreams.deleteNewAssetSettingsStaticRenditions(liveStreamId)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackIds.retrieve",
+      "method": "GET",
+      "path": "/video/v1/playback-ids/{PLAYBACK_ID}",
+      "group": "video/playback-ids",
+      "sdk_call": "client.video.playbackIds.retrieve(playbackId)",
+      "returns": "PlaybackIdsRetrieveResponse",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackRestrictions.create",
+      "method": "POST",
+      "path": "/video/v1/playback-restrictions",
+      "group": "video/playback-restrictions",
+      "sdk_call": "client.video.playbackRestrictions.create({ ...params })",
+      "returns": "PlaybackRestriction",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackRestrictions.list",
+      "method": "GET",
+      "path": "/video/v1/playback-restrictions",
+      "group": "video/playback-restrictions",
+      "sdk_call": "client.video.playbackRestrictions.list({ ...params })",
+      "returns": "PlaybackRestrictionsBasePage",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackRestrictions.delete",
+      "method": "DELETE",
+      "path": "/video/v1/playback-restrictions/{PLAYBACK_RESTRICTION_ID}",
+      "group": "video/playback-restrictions",
+      "sdk_call": "client.video.playbackRestrictions.delete(playbackRestrictionID)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackRestrictions.retrieve",
+      "method": "GET",
+      "path": "/video/v1/playback-restrictions/{PLAYBACK_RESTRICTION_ID}",
+      "group": "video/playback-restrictions",
+      "sdk_call": "client.video.playbackRestrictions.retrieve(playbackRestrictionID)",
+      "returns": "PlaybackRestriction",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackRestrictions.updateReferrer",
+      "method": "PUT",
+      "path": "/video/v1/playback-restrictions/{PLAYBACK_RESTRICTION_ID}/referrer",
+      "group": "video/playback-restrictions",
+      "sdk_call": "client.video.playbackRestrictions.updateReferrer(playbackRestrictionID, { ...params })",
+      "returns": "PlaybackRestriction",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playbackRestrictions.updateUserAgent",
+      "method": "PUT",
+      "path": "/video/v1/playback-restrictions/{PLAYBACK_RESTRICTION_ID}/user_agent",
+      "group": "video/playback-restrictions",
+      "sdk_call": "client.video.playbackRestrictions.updateUserAgent(playbackRestrictionID, { ...params })",
+      "returns": "PlaybackRestriction",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.transcriptionVocabularies.retrieve",
+      "method": "GET",
+      "path": "/video/v1/transcription-vocabularies/{TRANSCRIPTION_VOCABULARY_ID}",
+      "group": "video/transcription-vocabularies",
+      "sdk_call": "client.video.transcriptionVocabularies.retrieve(transcriptionVocabularyID)",
+      "returns": "TranscriptionVocabulary",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.transcriptionVocabularies.create",
+      "method": "POST",
+      "path": "/video/v1/transcription-vocabularies",
+      "group": "video/transcription-vocabularies",
+      "sdk_call": "client.video.transcriptionVocabularies.create({ ...params })",
+      "returns": "TranscriptionVocabulary",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.transcriptionVocabularies.delete",
+      "method": "DELETE",
+      "path": "/video/v1/transcription-vocabularies/{TRANSCRIPTION_VOCABULARY_ID}",
+      "group": "video/transcription-vocabularies",
+      "sdk_call": "client.video.transcriptionVocabularies.delete(transcriptionVocabularyID)",
+      "returns": "void",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.transcriptionVocabularies.update",
+      "method": "PUT",
+      "path": "/video/v1/transcription-vocabularies/{TRANSCRIPTION_VOCABULARY_ID}",
+      "group": "video/transcription-vocabularies",
+      "sdk_call": "client.video.transcriptionVocabularies.update(transcriptionVocabularyID, { ...params })",
+      "returns": "TranscriptionVocabulary",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.transcriptionVocabularies.list",
+      "method": "GET",
+      "path": "/video/v1/transcription-vocabularies",
+      "group": "video/transcription-vocabularies",
+      "sdk_call": "client.video.transcriptionVocabularies.list({ ...params })",
+      "returns": "TranscriptionVocabulariesBasePage",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.uploads.create",
+      "method": "POST",
+      "path": "/video/v1/uploads",
+      "group": "video/uploads",
+      "sdk_call": "client.video.uploads.create({ ...params })",
+      "returns": "Upload",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.uploads.retrieve",
+      "method": "GET",
+      "path": "/video/v1/uploads/{UPLOAD_ID}",
+      "group": "video/uploads",
+      "sdk_call": "client.video.uploads.retrieve(uploadID)",
+      "returns": "Upload",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.uploads.cancel",
+      "method": "PUT",
+      "path": "/video/v1/uploads/{UPLOAD_ID}/cancel",
+      "group": "video/uploads",
+      "sdk_call": "client.video.uploads.cancel(uploadID)",
+      "returns": "Upload",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.uploads.list",
+      "method": "GET",
+      "path": "/video/v1/uploads",
+      "group": "video/uploads",
+      "sdk_call": "client.video.uploads.list({ ...params })",
+      "returns": "UploadsBasePage",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.drmConfigurations.list",
+      "method": "GET",
+      "path": "/video/v1/drm-configurations",
+      "group": "video/drm-configurations",
+      "sdk_call": "client.video.drmConfigurations.list({ ...params })",
+      "returns": "DRMConfigurationsBasePage",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.drmConfigurations.retrieve",
+      "method": "GET",
+      "path": "/video/v1/drm-configurations/{DRM_CONFIGURATION_ID}",
+      "group": "video/drm-configurations",
+      "sdk_call": "client.video.drmConfigurations.retrieve(drmConfigurationID)",
+      "returns": "DRMConfiguration",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.thumbnail",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/thumbnail.{EXTENSION}",
+      "group": "playback",
+      "sdk_call": "client.video.playback.thumbnail(playbackId, extension, { ...params })",
+      "returns": "Response",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.animated",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/animated.{EXTENSION}",
+      "group": "playback",
+      "sdk_call": "client.video.playback.animated(playbackId, extension, { ...params })",
+      "returns": "Response",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.storyboard",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/storyboard.{EXTENSION}",
+      "group": "playback",
+      "sdk_call": "client.video.playback.storyboard(playbackId, extension, { ...params })",
+      "returns": "Response",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.storyboardVtt",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/storyboard.vtt",
+      "group": "playback",
+      "sdk_call": "client.video.playback.storyboardVtt(playbackId, { ...params })",
+      "returns": "string",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.storyboardMeta",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/storyboard.json",
+      "group": "playback",
+      "sdk_call": "client.video.playback.storyboardMeta(playbackId, { ...params })",
+      "returns": "StoryboardMetadata",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.hls",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}.m3u8",
+      "group": "playback",
+      "sdk_call": "client.video.playback.hls(playbackId, { ...params })",
+      "returns": "Response",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.staticRendition",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/{FILENAME}",
+      "group": "playback",
+      "sdk_call": "client.video.playback.staticRendition(playbackId, filename, { ...params })",
+      "returns": "Response",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.track",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/text/{TRACK_ID}.vtt",
+      "group": "playback",
+      "sdk_call": "client.video.playback.track(playbackId, trackId, { ...params })",
+      "returns": "string",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.transcript",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/text/{TRACK_ID}.txt",
+      "group": "playback",
+      "sdk_call": "client.video.playback.transcript(playbackId, trackId, { ...params })",
+      "returns": "string",
+      "source": "src/resources/video/api.md"
+    },
+    {
+      "id": "mux.video.playback.chapters",
+      "method": "GET",
+      "path": "/{PLAYBACK_ID}/chapters/{TRACK_ID}.json",
+      "group": "playback",
+      "sdk_call": "client.video.playback.chapters(playbackId, trackId, { ...params })",
+      "returns": "PlaybackChaptersResponse",
+      "source": "src/resources/video/api.md"
+    }
+  ]
+}
