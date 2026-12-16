@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "pages": [
     {
       "id": "mux.assets.playback-urls",
@@ -15,7 +15,7 @@
         "guide.publish-when-asset-ready"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "assets/mux-playback-urls.md",
       "url": "https://joebhughes.github.io/webhook-atlas/assets/mux-playback-urls.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/assets/mux-playback-urls.md"
@@ -60,6 +60,28 @@
       "path": "concepts/webhook-security-models.md",
       "url": "https://joebhughes.github.io/webhook-atlas/concepts/webhook-security-models.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/concepts/webhook-security-models.md"
+    },
+    {
+      "id": "concept.what-is-a-webhook",
+      "title": "What a webhook is and when to use one",
+      "doc_type": "concept",
+      "platform": "cross-platform",
+      "audience": [
+        "partner-engineer",
+        "platform-engineer",
+        "docs-contributor"
+      ],
+      "summary": "A plain-language definition of webhooks, with real uses on Mux and Twitch, for engineers and admins alike.",
+      "related": [
+        "concept.webhook-security-models",
+        "concept.webhook-envelopes",
+        "guide.build-a-webhook-receiver"
+      ],
+      "lifecycle": "current",
+      "last_verified": "2026-12-16",
+      "path": "concepts/what-is-a-webhook.md",
+      "url": "https://joebhughes.github.io/webhook-atlas/concepts/what-is-a-webhook.html",
+      "markdown": "https://joebhughes.github.io/webhook-atlas/concepts/what-is-a-webhook.md"
     },
     {
       "id": "contributing.add-a-platform",
@@ -111,7 +133,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-annotations.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-annotations.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-annotations.md"
@@ -129,7 +151,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-dimensions.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-dimensions.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-dimensions.md"
@@ -147,7 +169,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-engagement.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-engagement.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-engagement.md"
@@ -165,7 +187,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-errors.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-errors.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-errors.md"
@@ -183,7 +205,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-exports.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-exports.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-exports.md"
@@ -201,7 +223,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-incidents.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-incidents.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-incidents.md"
@@ -219,7 +241,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-metrics.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-metrics.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-metrics.md"
@@ -237,7 +259,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-monitoring.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-monitoring.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-monitoring.md"
@@ -255,7 +277,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-subview-metrics.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-subview-metrics.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-subview-metrics.md"
@@ -273,7 +295,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/data-video-views.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-video-views.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/data-video-views.md"
@@ -291,7 +313,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/robots-directives.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/robots-directives.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/robots-directives.md"
@@ -309,7 +331,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/robots-jobs.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/robots-jobs.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/robots-jobs.md"
@@ -327,7 +349,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/system-signing-keys.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-signing-keys.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-signing-keys.md"
@@ -345,7 +367,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/system-usage.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-usage.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-usage.md"
@@ -363,7 +385,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/system-webhooks.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-webhooks.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-webhooks.md"
@@ -381,7 +403,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/system-whoami.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-whoami.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/system-whoami.md"
@@ -399,7 +421,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-assets.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-assets.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-assets.md"
@@ -417,7 +439,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-delivery-usage.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-delivery-usage.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-delivery-usage.md"
@@ -435,7 +457,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-drm-configurations.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-drm-configurations.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-drm-configurations.md"
@@ -453,7 +475,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-live-streams.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-live-streams.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-live-streams.md"
@@ -471,7 +493,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-playback-ids.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-playback-ids.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-playback-ids.md"
@@ -489,7 +511,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-playback-restrictions.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-playback-restrictions.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-playback-restrictions.md"
@@ -507,7 +529,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-transcription-vocabularies.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-transcription-vocabularies.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-transcription-vocabularies.md"
@@ -525,7 +547,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/mux/video-uploads.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-uploads.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/mux/video-uploads.md"
@@ -543,7 +565,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/eventsub-subscriptions.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/eventsub-subscriptions.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/eventsub-subscriptions.md"
@@ -561,7 +583,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-bits.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-bits.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-bits.md"
@@ -579,7 +601,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-channel_points.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-channel_points.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-channel_points.md"
@@ -597,7 +619,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-channels.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-channels.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-channels.md"
@@ -615,7 +637,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-charity.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-charity.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-charity.md"
@@ -633,7 +655,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-chat.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-chat.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-chat.md"
@@ -651,7 +673,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-clips.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-clips.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-clips.md"
@@ -669,7 +691,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-content_classification_labels.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-content_classification_labels.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-content_classification_labels.md"
@@ -687,7 +709,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-entitlements.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-entitlements.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-entitlements.md"
@@ -705,7 +727,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-games.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-games.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-games.md"
@@ -723,7 +745,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-goals.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-goals.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-goals.md"
@@ -741,7 +763,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-hypetrain.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-hypetrain.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-hypetrain.md"
@@ -759,7 +781,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-moderation.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-moderation.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-moderation.md"
@@ -777,7 +799,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-polls.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-polls.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-polls.md"
@@ -795,7 +817,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-predictions.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-predictions.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-predictions.md"
@@ -813,7 +835,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-raids.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-raids.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-raids.md"
@@ -831,7 +853,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-schedule.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-schedule.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-schedule.md"
@@ -849,7 +871,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-search.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-search.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-search.md"
@@ -867,7 +889,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-streams.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-streams.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-streams.md"
@@ -885,7 +907,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-subscriptions.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-subscriptions.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-subscriptions.md"
@@ -903,7 +925,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-teams.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-teams.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-teams.md"
@@ -921,7 +943,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-users.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-users.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-users.md"
@@ -939,7 +961,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-videos.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-videos.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-videos.md"
@@ -957,7 +979,7 @@
         "guide.verify-webhook-signatures"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "endpoints/twitch/helix-whispers.md",
       "url": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-whispers.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/endpoints/twitch/helix-whispers.md"
@@ -996,7 +1018,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.directive_run.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.completed.md"
@@ -1016,7 +1038,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.directive_run.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.created.md"
@@ -1036,7 +1058,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.directive_run.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.errored.md"
@@ -1056,7 +1078,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.directive_run.partial.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.partial.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.directive_run.partial.md"
@@ -1076,7 +1098,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.analyze_structure.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.cancelled.md"
@@ -1096,7 +1118,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.analyze_structure.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.completed.md"
@@ -1116,7 +1138,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.analyze_structure.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.errored.md"
@@ -1136,7 +1158,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.analyze_structure.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.pending.md"
@@ -1156,7 +1178,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.analyze_structure.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.analyze_structure.processing.md"
@@ -1176,7 +1198,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.ask_questions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.cancelled.md"
@@ -1196,7 +1218,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.ask_questions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.completed.md"
@@ -1216,7 +1238,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.ask_questions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.errored.md"
@@ -1236,7 +1258,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.ask_questions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.pending.md"
@@ -1256,7 +1278,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.ask_questions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.ask_questions.processing.md"
@@ -1276,7 +1298,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.edit_captions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.cancelled.md"
@@ -1296,7 +1318,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.edit_captions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.completed.md"
@@ -1316,7 +1338,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.edit_captions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.errored.md"
@@ -1336,7 +1358,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.edit_captions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.pending.md"
@@ -1356,7 +1378,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.edit_captions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.edit_captions.processing.md"
@@ -1376,7 +1398,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_best_thumbnails.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.cancelled.md"
@@ -1396,7 +1418,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_best_thumbnails.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.completed.md"
@@ -1416,7 +1438,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_best_thumbnails.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.errored.md"
@@ -1436,7 +1458,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_best_thumbnails.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.pending.md"
@@ -1456,7 +1478,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_best_thumbnails.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_best_thumbnails.processing.md"
@@ -1476,7 +1498,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_key_moments.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.cancelled.md"
@@ -1496,7 +1518,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_key_moments.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.completed.md"
@@ -1516,7 +1538,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_key_moments.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.errored.md"
@@ -1536,7 +1558,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_key_moments.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.pending.md"
@@ -1556,7 +1578,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_key_moments.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_key_moments.processing.md"
@@ -1576,7 +1598,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_scenes.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.cancelled.md"
@@ -1596,7 +1618,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_scenes.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.completed.md"
@@ -1616,7 +1638,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_scenes.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.errored.md"
@@ -1636,7 +1658,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_scenes.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.pending.md"
@@ -1656,7 +1678,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.find_scenes.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.find_scenes.processing.md"
@@ -1676,7 +1698,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_chapters.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.cancelled.md"
@@ -1696,7 +1718,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_chapters.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.completed.md"
@@ -1716,7 +1738,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_chapters.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.errored.md"
@@ -1736,7 +1758,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_chapters.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.pending.md"
@@ -1756,7 +1778,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_chapters.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_chapters.processing.md"
@@ -1776,7 +1798,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_contextual_text.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.cancelled.md"
@@ -1796,7 +1818,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_contextual_text.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.completed.md"
@@ -1816,7 +1838,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_contextual_text.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.errored.md"
@@ -1836,7 +1858,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_contextual_text.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.pending.md"
@@ -1856,7 +1878,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_contextual_text.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_contextual_text.processing.md"
@@ -1876,7 +1898,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_engagement_insights.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.cancelled.md"
@@ -1896,7 +1918,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_engagement_insights.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.completed.md"
@@ -1916,7 +1938,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_engagement_insights.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.errored.md"
@@ -1936,7 +1958,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_engagement_insights.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.pending.md"
@@ -1956,7 +1978,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_engagement_insights.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_engagement_insights.processing.md"
@@ -1976,7 +1998,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_premium_captions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.cancelled.md"
@@ -1996,7 +2018,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_premium_captions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.completed.md"
@@ -2016,7 +2038,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_premium_captions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.errored.md"
@@ -2036,7 +2058,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_premium_captions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.pending.md"
@@ -2056,7 +2078,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.generate_premium_captions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.generate_premium_captions.processing.md"
@@ -2076,7 +2098,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.moderate.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.cancelled.md"
@@ -2096,7 +2118,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.moderate.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.completed.md"
@@ -2116,7 +2138,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.moderate.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.errored.md"
@@ -2136,7 +2158,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.moderate.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.pending.md"
@@ -2156,7 +2178,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.moderate.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.moderate.processing.md"
@@ -2176,7 +2198,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.summarize.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.cancelled.md"
@@ -2196,7 +2218,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.summarize.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.completed.md"
@@ -2216,7 +2238,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.summarize.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.errored.md"
@@ -2236,7 +2258,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.summarize.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.pending.md"
@@ -2256,7 +2278,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.summarize.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.summarize.processing.md"
@@ -2276,7 +2298,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_audio.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.cancelled.md"
@@ -2296,7 +2318,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_audio.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.completed.md"
@@ -2316,7 +2338,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_audio.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.errored.md"
@@ -2336,7 +2358,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_audio.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.pending.md"
@@ -2356,7 +2378,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_audio.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_audio.processing.md"
@@ -2376,7 +2398,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_captions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.cancelled.md"
@@ -2396,7 +2418,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_captions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.completed.md"
@@ -2416,7 +2438,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_captions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.errored.md"
@@ -2436,7 +2458,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_captions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.pending.md"
@@ -2456,7 +2478,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.job.translate_captions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.job.translate_captions.processing.md"
@@ -2476,7 +2498,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.directive_run.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.completed.md"
@@ -2496,7 +2518,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.directive_run.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.created.md"
@@ -2516,7 +2538,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.directive_run.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.errored.md"
@@ -2536,7 +2558,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.directive_run.partial.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.partial.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.directive_run.partial.md"
@@ -2556,7 +2578,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.analyze_structure.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.cancelled.md"
@@ -2576,7 +2598,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.analyze_structure.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.completed.md"
@@ -2596,7 +2618,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.analyze_structure.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.errored.md"
@@ -2616,7 +2638,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.analyze_structure.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.pending.md"
@@ -2636,7 +2658,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.analyze_structure.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.analyze_structure.processing.md"
@@ -2656,7 +2678,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.ask_questions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.cancelled.md"
@@ -2676,7 +2698,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.ask_questions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.completed.md"
@@ -2696,7 +2718,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.ask_questions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.errored.md"
@@ -2716,7 +2738,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.ask_questions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.pending.md"
@@ -2736,7 +2758,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.ask_questions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.ask_questions.processing.md"
@@ -2756,7 +2778,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.edit_captions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.cancelled.md"
@@ -2776,7 +2798,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.edit_captions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.completed.md"
@@ -2796,7 +2818,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.edit_captions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.errored.md"
@@ -2816,7 +2838,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.edit_captions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.pending.md"
@@ -2836,7 +2858,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.edit_captions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.edit_captions.processing.md"
@@ -2856,7 +2878,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_best_thumbnails.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.cancelled.md"
@@ -2876,7 +2898,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_best_thumbnails.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.completed.md"
@@ -2896,7 +2918,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_best_thumbnails.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.errored.md"
@@ -2916,7 +2938,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_best_thumbnails.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.pending.md"
@@ -2936,7 +2958,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_best_thumbnails.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_best_thumbnails.processing.md"
@@ -2956,7 +2978,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_key_moments.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.cancelled.md"
@@ -2976,7 +2998,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_key_moments.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.completed.md"
@@ -2996,7 +3018,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_key_moments.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.errored.md"
@@ -3016,7 +3038,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_key_moments.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.pending.md"
@@ -3036,7 +3058,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.find_key_moments.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.find_key_moments.processing.md"
@@ -3056,7 +3078,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_chapters.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.cancelled.md"
@@ -3076,7 +3098,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_chapters.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.completed.md"
@@ -3096,7 +3118,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_chapters.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.errored.md"
@@ -3116,7 +3138,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_chapters.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.pending.md"
@@ -3136,7 +3158,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_chapters.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_chapters.processing.md"
@@ -3156,7 +3178,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_contextual_text.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.cancelled.md"
@@ -3176,7 +3198,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_contextual_text.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.completed.md"
@@ -3196,7 +3218,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_contextual_text.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.errored.md"
@@ -3216,7 +3238,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_contextual_text.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.pending.md"
@@ -3236,7 +3258,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_contextual_text.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_contextual_text.processing.md"
@@ -3256,7 +3278,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_engagement_insights.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.cancelled.md"
@@ -3276,7 +3298,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_engagement_insights.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.completed.md"
@@ -3296,7 +3318,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_engagement_insights.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.errored.md"
@@ -3316,7 +3338,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_engagement_insights.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.pending.md"
@@ -3336,7 +3358,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_engagement_insights.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_engagement_insights.processing.md"
@@ -3356,7 +3378,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_premium_captions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.cancelled.md"
@@ -3376,7 +3398,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_premium_captions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.completed.md"
@@ -3396,7 +3418,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_premium_captions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.errored.md"
@@ -3416,7 +3438,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_premium_captions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.pending.md"
@@ -3436,7 +3458,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.generate_premium_captions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.generate_premium_captions.processing.md"
@@ -3456,7 +3478,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.moderate.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.cancelled.md"
@@ -3476,7 +3498,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.moderate.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.completed.md"
@@ -3496,7 +3518,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.moderate.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.errored.md"
@@ -3516,7 +3538,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.moderate.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.pending.md"
@@ -3536,7 +3558,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.moderate.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.moderate.processing.md"
@@ -3556,7 +3578,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.summarize.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.cancelled.md"
@@ -3576,7 +3598,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.summarize.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.completed.md"
@@ -3596,7 +3618,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.summarize.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.errored.md"
@@ -3616,7 +3638,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.summarize.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.pending.md"
@@ -3636,7 +3658,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.summarize.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.summarize.processing.md"
@@ -3656,7 +3678,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_audio.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.cancelled.md"
@@ -3676,7 +3698,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_audio.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.completed.md"
@@ -3696,7 +3718,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_audio.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.errored.md"
@@ -3716,7 +3738,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_audio.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.pending.md"
@@ -3736,7 +3758,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_audio.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_audio.processing.md"
@@ -3756,7 +3778,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_captions.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.cancelled.md"
@@ -3776,7 +3798,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_captions.completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.completed.md"
@@ -3796,7 +3818,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_captions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.errored.md"
@@ -3816,7 +3838,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_captions.pending.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.pending.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.pending.md"
@@ -3836,7 +3858,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/robots.v1.job.translate_captions.processing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.processing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/robots.v1.job.translate_captions.processing.md"
@@ -3856,7 +3878,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.created.md"
@@ -3876,7 +3898,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.deleted.md"
@@ -3896,7 +3918,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.errored.md"
@@ -3916,7 +3938,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.live_stream_completed.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.live_stream_completed.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.live_stream_completed.md"
@@ -3936,7 +3958,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.master.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.deleted.md"
@@ -3956,7 +3978,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.master.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.errored.md"
@@ -3976,7 +3998,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.master.preparing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.preparing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.preparing.md"
@@ -3996,7 +4018,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.master.ready.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.ready.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.master.ready.md"
@@ -4016,7 +4038,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.non_standard_input_detected.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.non_standard_input_detected.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.non_standard_input_detected.md"
@@ -4037,7 +4059,7 @@
         "guide.publish-when-asset-ready"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.ready.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.ready.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.ready.md"
@@ -4057,7 +4079,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.shots.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.created.md"
@@ -4077,7 +4099,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.shots.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.deleted.md"
@@ -4097,7 +4119,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.shots.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.errored.md"
@@ -4117,7 +4139,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.shots.ready.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.ready.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.ready.md"
@@ -4137,7 +4159,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.shots.skipped.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.skipped.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.shots.skipped.md"
@@ -4157,7 +4179,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_rendition.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.created.md"
@@ -4177,7 +4199,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_rendition.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.deleted.md"
@@ -4197,7 +4219,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_rendition.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.errored.md"
@@ -4217,7 +4239,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_rendition.ready.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.ready.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.ready.md"
@@ -4237,7 +4259,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_rendition.skipped.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.skipped.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_rendition.skipped.md"
@@ -4257,7 +4279,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_renditions.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.deleted.md"
@@ -4277,7 +4299,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_renditions.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.errored.md"
@@ -4297,7 +4319,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_renditions.preparing.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.preparing.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.preparing.md"
@@ -4317,7 +4339,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.static_renditions.ready.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.ready.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.static_renditions.ready.md"
@@ -4337,7 +4359,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.track.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.created.md"
@@ -4357,7 +4379,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.track.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.deleted.md"
@@ -4377,7 +4399,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.track.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.errored.md"
@@ -4397,7 +4419,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.track.ready.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.ready.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.ready.md"
@@ -4417,7 +4439,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.track.skipped.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.skipped.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.track.skipped.md"
@@ -4437,7 +4459,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.updated.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.updated.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.updated.md"
@@ -4457,7 +4479,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.asset.warning.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.warning.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.asset.warning.md"
@@ -4477,7 +4499,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.delivery.high_traffic.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.delivery.high_traffic.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.delivery.high_traffic.md"
@@ -4497,7 +4519,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.active.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.active.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.active.md"
@@ -4517,7 +4539,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.connected.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.connected.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.connected.md"
@@ -4537,7 +4559,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.created.md"
@@ -4557,7 +4579,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.deleted.md"
@@ -4577,7 +4599,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.disabled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.disabled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.disabled.md"
@@ -4597,7 +4619,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.disconnected.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.disconnected.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.disconnected.md"
@@ -4617,7 +4639,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.enabled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.enabled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.enabled.md"
@@ -4637,7 +4659,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.idle.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.idle.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.idle.md"
@@ -4657,7 +4679,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.recording.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.recording.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.recording.md"
@@ -4677,7 +4699,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.broadcasting.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.broadcasting.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.broadcasting.md"
@@ -4697,7 +4719,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.created.md"
@@ -4717,7 +4739,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.deleted.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.deleted.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.deleted.md"
@@ -4737,7 +4759,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.errored.md"
@@ -4757,7 +4779,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.idle.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.idle.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.idle.md"
@@ -4777,7 +4799,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.starting.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.starting.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.starting.md"
@@ -4797,7 +4819,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.simulcast_target.updated.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.updated.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.simulcast_target.updated.md"
@@ -4817,7 +4839,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.updated.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.updated.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.updated.md"
@@ -4837,7 +4859,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.live_stream.warning.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.warning.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.live_stream.warning.md"
@@ -4857,7 +4879,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.upload.asset_created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.asset_created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.asset_created.md"
@@ -4877,7 +4899,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.upload.cancelled.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.cancelled.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.cancelled.md"
@@ -4897,7 +4919,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.upload.created.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.created.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.created.md"
@@ -4917,7 +4939,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/mux/video.upload.errored.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.errored.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/mux/video.upload.errored.md"
@@ -4938,7 +4960,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.ad_break.begin@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.ad_break.begin@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.ad_break.begin@1.md"
@@ -4959,7 +4981,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.ban@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.ban@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.ban@1.md"
@@ -4980,7 +5002,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.channel_points_custom_reward.add@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.add@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.add@1.md"
@@ -5001,7 +5023,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.channel_points_custom_reward.remove@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.remove@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.remove@1.md"
@@ -5022,7 +5044,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.channel_points_custom_reward.update@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.update@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward.update@1.md"
@@ -5043,7 +5065,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.channel_points_custom_reward_redemption.add@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward_redemption.add@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward_redemption.add@1.md"
@@ -5064,7 +5086,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.channel_points_custom_reward_redemption.update@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward_redemption.update@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.channel_points_custom_reward_redemption.update@1.md"
@@ -5085,7 +5107,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.charity_campaign.donate@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.donate@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.donate@1.md"
@@ -5106,7 +5128,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.charity_campaign.progress@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.progress@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.progress@1.md"
@@ -5127,7 +5149,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.charity_campaign.start@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.start@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.start@1.md"
@@ -5148,7 +5170,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.charity_campaign.stop@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.stop@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.charity_campaign.stop@1.md"
@@ -5169,7 +5191,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.cheer@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.cheer@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.cheer@1.md"
@@ -5190,7 +5212,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.follow@2.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.follow@2.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.follow@2.md"
@@ -5211,7 +5233,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.goal.begin@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.begin@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.begin@1.md"
@@ -5232,7 +5254,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.goal.end@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.end@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.end@1.md"
@@ -5253,7 +5275,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.goal.progress@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.progress@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.goal.progress@1.md"
@@ -5274,7 +5296,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.hype_train.begin@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.begin@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.begin@1.md"
@@ -5295,7 +5317,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.hype_train.end@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.end@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.end@1.md"
@@ -5316,7 +5338,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.hype_train.progress@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.progress@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.hype_train.progress@1.md"
@@ -5337,7 +5359,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.moderator.add@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.moderator.add@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.moderator.add@1.md"
@@ -5358,7 +5380,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.moderator.remove@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.moderator.remove@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.moderator.remove@1.md"
@@ -5379,7 +5401,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.poll.begin@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.begin@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.begin@1.md"
@@ -5400,7 +5422,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.poll.end@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.end@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.end@1.md"
@@ -5421,7 +5443,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.poll.progress@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.progress@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.poll.progress@1.md"
@@ -5442,7 +5464,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.prediction.begin@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.begin@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.begin@1.md"
@@ -5463,7 +5485,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.prediction.end@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.end@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.end@1.md"
@@ -5484,7 +5506,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.prediction.lock@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.lock@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.lock@1.md"
@@ -5505,7 +5527,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.prediction.progress@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.progress@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.prediction.progress@1.md"
@@ -5526,7 +5548,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.raid@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.raid@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.raid@1.md"
@@ -5547,7 +5569,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.shield_mode.begin@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shield_mode.begin@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shield_mode.begin@1.md"
@@ -5568,7 +5590,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.shield_mode.end@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shield_mode.end@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shield_mode.end@1.md"
@@ -5589,7 +5611,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.shoutout.create@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shoutout.create@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shoutout.create@1.md"
@@ -5610,7 +5632,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.shoutout.receive@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shoutout.receive@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.shoutout.receive@1.md"
@@ -5631,7 +5653,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.subscribe@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscribe@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscribe@1.md"
@@ -5652,7 +5674,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.subscription.end@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.end@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.end@1.md"
@@ -5673,7 +5695,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.subscription.gift@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.gift@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.gift@1.md"
@@ -5694,7 +5716,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.subscription.message@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.message@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.subscription.message@1.md"
@@ -5715,7 +5737,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.unban@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban@1.md"
@@ -5736,7 +5758,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.unban_request.create@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban_request.create@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban_request.create@1.md"
@@ -5757,7 +5779,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.unban_request.resolve@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban_request.resolve@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.unban_request.resolve@1.md"
@@ -5778,7 +5800,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.update@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.update@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.update@1.md"
@@ -5799,7 +5821,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/channel.update@2.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.update@2.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/channel.update@2.md"
@@ -5820,7 +5842,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/drop.entitlement.grant@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/drop.entitlement.grant@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/drop.entitlement.grant@1.md"
@@ -5841,7 +5863,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/extension.bits_transaction.create@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/extension.bits_transaction.create@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/extension.bits_transaction.create@1.md"
@@ -5862,7 +5884,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/stream.offline@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/stream.offline@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/stream.offline@1.md"
@@ -5883,7 +5905,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/stream.online@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/stream.online@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/stream.online@1.md"
@@ -5904,7 +5926,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/user.authorization.grant@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/user.authorization.grant@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/user.authorization.grant@1.md"
@@ -5925,7 +5947,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/user.authorization.revoke@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/user.authorization.revoke@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/user.authorization.revoke@1.md"
@@ -5946,7 +5968,7 @@
         "concept.webhook-envelopes"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "events/twitch/user.update@1.md",
       "url": "https://joebhughes.github.io/webhook-atlas/events/twitch/user.update@1.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/events/twitch/user.update@1.md"
@@ -6088,7 +6110,7 @@
         "contributing.content-model"
       ],
       "lifecycle": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-16",
       "path": "reference/contract-findings.md",
       "url": "https://joebhughes.github.io/webhook-atlas/reference/contract-findings.html",
       "markdown": "https://joebhughes.github.io/webhook-atlas/reference/contract-findings.md"

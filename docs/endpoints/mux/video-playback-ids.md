@@ -8,7 +8,7 @@ audience:
 api_version: v1
 lifecycle: current
 owner: docs-platform
-last_verified: 2026-12-15
+last_verified: 2026-12-16
 generated: true
 source: "https://github.com/muxinc/mux-node-sdk/blob/608582f35084f9d597dc40ea9d8ec27ef1e6e320/api.md"
 related:

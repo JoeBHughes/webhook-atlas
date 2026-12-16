@@ -7,7 +7,7 @@ audience:
   - partner-engineer
 lifecycle: current
 owner: docs-platform
-last_verified: 2026-12-15
+last_verified: 2026-12-16
 generated: true
 source: https://github.com/JoeBHughes/webhook-atlas
 related: []
@@ -20,6 +20,8 @@ Developer docs for receiving webhooks from two media platforms, Mux and Twitch. 
 
 ## Start here
 
+New to webhooks? Read [What a webhook is and when to use one](concepts/what-is-a-webhook.md) first.
+
 - [Verify a webhook signature](guides/verify-webhook-signatures.md): Check that a Mux or Twitch webhook is genuine and recent before you act on it, in Python or Node.
 - [Build one receiver for Mux and Twitch](guides/build-a-webhook-receiver.md): A standard-library Python server that verifies, deduplicates and acknowledges webhooks from both platforms.
 - [Answer the Twitch verification challenge](guides/handle-twitch-challenge.md): Prove to Twitch that you own your callback URL, so your EventSub subscription turns on.
@@ -31,6 +33,7 @@ Developer docs for receiving webhooks from two media platforms, Mux and Twitch. 
 
 - [Webhook envelopes on Mux and Twitch](concepts/webhook-envelopes.md): Where to find the event type, the event ID and the payload in each platform's webhook body.
 - [How Mux and Twitch sign webhooks](concepts/webhook-security-models.md): Both platforms sign with HMAC-SHA256, but they sign different strings and send the result in different headers.
+- [What a webhook is and when to use one](concepts/what-is-a-webhook.md): A plain-language definition of webhooks, with real uses on Mux and Twitch, for engineers and admins alike.
 
 ## Troubleshooting
 

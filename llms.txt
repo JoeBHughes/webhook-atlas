@@ -17,12 +17,13 @@ Code on these pages runs in CI against signature test vectors. Event payload pag
 
 - [Webhook envelopes on Mux and Twitch](https://joebhughes.github.io/webhook-atlas/concepts/webhook-envelopes.md): Where to find the event type, the event ID and the payload in each platform's webhook body.
 - [How Mux and Twitch sign webhooks](https://joebhughes.github.io/webhook-atlas/concepts/webhook-security-models.md): Both platforms sign with HMAC-SHA256, but they sign different strings and send the result in different headers.
+- [What a webhook is and when to use one](https://joebhughes.github.io/webhook-atlas/concepts/what-is-a-webhook.md): A plain-language definition of webhooks, with real uses on Mux and Twitch, for engineers and admins alike.
 - [Signature verification failures](https://joebhughes.github.io/webhook-atlas/errors/signature-verification-failures.md): Why a genuine Mux or Twitch webhook can fail your signature check, and how to fix each cause.
 - [Contract check results](https://joebhughes.github.io/webhook-atlas/reference/contract-findings.md): Where each platform's official CLI examples and official SDK types disagree, and what that means for your code.
 
 ## Reference
 
-- [Full index of all 307 pages](https://joebhughes.github.io/webhook-atlas/index.json): IDs, summaries, paths and the event-to-endpoint graph
+- [Full index of all 308 pages](https://joebhughes.github.io/webhook-atlas/index.json): IDs, summaries, paths and the event-to-endpoint graph
 - [Mux event schema](https://joebhughes.github.io/webhook-atlas/data/mux/events.schema.json): JSON Schema for 197 event types
 - [Twitch event schema](https://joebhughes.github.io/webhook-atlas/data/twitch/events.schema.json): JSON Schema for 49 subscription types
 

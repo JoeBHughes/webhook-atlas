@@ -58,6 +58,10 @@ def main():
              f"subscription types and {sum(1 for p in by_type.get('endpoint', []))} groups of API endpoints, "
              "all generated from each platform's official SDK or CLI.", "",
              "## Start here", ""]
+    concepts = {p["id"]: p for p in by_type.get("concept", [])}
+    if "concept.what-is-a-webhook" in concepts:
+        c = concepts["concept.what-is-a-webhook"]
+        lines += [f"New to webhooks? Read {link(c)} first.", ""]
     order = ["guide.verify-webhook-signatures", "guide.build-a-webhook-receiver",
              "guide.handle-twitch-challenge", "guide.subscribe-to-twitch-events",
              "guide.publish-when-asset-ready", "guide.test-webhooks-locally"]

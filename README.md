@@ -4,6 +4,25 @@ Developer docs for receiving webhooks from two media platforms, Mux and Twitch, 
 
 Site: https://joebhughes.github.io/webhook-atlas/
 
+## What a webhook is
+
+A webhook is a message one service sends to another the moment something happens.
+
+You give a platform like Mux or Twitch a web address that belongs to you. When an event occurs, the platform sends a short message to that address, and your system acts on it. Think of a doorbell. Without one, you'd check the front door every few minutes. That's called polling. A webhook rings when someone's there.
+
+Here's what that looks like on these two platforms:
+
+| When this happens | The platform sends | What your system can do |
+|---|---|---|
+| A video finishes processing | Mux `video.asset.ready` | Publish the video on your site |
+| Processing fails | Mux `video.asset.errored` | Mark the upload as failed and alert support |
+| A live stream starts | Mux `video.live_stream.active` or Twitch `stream.online` | Notify followers, or switch a page to "live now" |
+| A live stream ends | Mux `video.asset.live_stream_completed` or Twitch `stream.offline` | Publish the recording |
+| Someone follows a channel | Twitch `channel.follow` | Thank them on screen or update a dashboard |
+| A user removes your app's access | Twitch `user.authorization.revoke` | Stop using their data |
+
+Because the web address is public, anyone could send it a fake message. Each platform signs its messages with a secret so your system can check they're genuine, and most of these docs are about doing that check correctly. For more, including notes for admins, see [What a webhook is and when to use one](docs/concepts/what-is-a-webhook.md).
+
 ## Why it exists
 
 Partner developers integrating with a media platform hit the same wall: every platform signs, wraps and retries webhooks a little differently. Mux signs a timestamp and the body. Twitch signs a message ID, a timestamp and the body, and adds a verification challenge and revocations. Docs that treat each platform as a one-off drift, and the drift shows up as broken integrations.

@@ -8,7 +8,7 @@ audience:
 api_version: "1"
 lifecycle: current
 owner: docs-platform
-last_verified: 2026-12-15
+last_verified: 2026-12-16
 generated: true
 source: "https://github.com/twitchdev/twitch-cli/tree/fd7dac646eea56c9ac9c1d36893e611de855c21e/internal/events/types/subscription_message"
 related:

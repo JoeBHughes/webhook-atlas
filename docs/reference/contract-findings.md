@@ -8,7 +8,7 @@ audience:
   - platform-engineer
 lifecycle: current
 owner: docs-platform
-last_verified: 2026-12-15
+last_verified: 2026-12-16
 generated: true
 source: https://github.com/muxinc/mux-node-sdk
 related:
