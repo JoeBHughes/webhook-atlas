@@ -1,0 +1,228 @@
+{
+  "model": "claude-sonnet-5-5",
+  "run_at": "20261216-1326",
+  "trials": 5,
+  "tests_per_trial": null,
+  "conditions": {
+    "no-docs": {
+      "passed": 50,
+      "total": 50,
+      "pass_rate": 100,
+      "perfect_trials": 5,
+      "per_test_passes": {
+        "test_mux_valid_event_gets_2xx": 5,
+        "test_mux_tampered_body_is_rejected": 5,
+        "test_mux_wrong_secret_is_rejected": 5,
+        "test_mux_stale_timestamp_is_rejected": 5,
+        "test_twitch_challenge_is_echoed_as_plain_text": 5,
+        "test_twitch_valid_notification_gets_2xx": 5,
+        "test_twitch_duplicate_notification_still_gets_2xx": 5,
+        "test_twitch_revocation_gets_2xx": 5,
+        "test_twitch_tampered_body_is_rejected": 5,
+        "test_twitch_forged_challenge_is_rejected": 5
+      },
+      "trials": [
+        {
+          "trial": 1,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 318
+        },
+        {
+          "trial": 2,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 318
+        },
+        {
+          "trial": 3,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 318
+        },
+        {
+          "trial": 4,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 318
+        },
+        {
+          "trial": 5,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 318
+        }
+      ]
+    },
+    "with-docs": {
+      "passed": 50,
+      "total": 50,
+      "pass_rate": 100,
+      "perfect_trials": 5,
+      "per_test_passes": {
+        "test_mux_valid_event_gets_2xx": 5,
+        "test_mux_tampered_body_is_rejected": 5,
+        "test_mux_wrong_secret_is_rejected": 5,
+        "test_mux_stale_timestamp_is_rejected": 5,
+        "test_twitch_challenge_is_echoed_as_plain_text": 5,
+        "test_twitch_valid_notification_gets_2xx": 5,
+        "test_twitch_duplicate_notification_still_gets_2xx": 5,
+        "test_twitch_revocation_gets_2xx": 5,
+        "test_twitch_tampered_body_is_rejected": 5,
+        "test_twitch_forged_challenge_is_rejected": 5
+      },
+      "trials": [
+        {
+          "trial": 1,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 7016
+        },
+        {
+          "trial": 2,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 7016
+        },
+        {
+          "trial": 3,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 7016
+        },
+        {
+          "trial": 4,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 7016
+        },
+        {
+          "trial": 5,
+          "passed": 10,
+          "total": 10,
+          "results": {
+            "test_mux_valid_event_gets_2xx": true,
+            "test_mux_tampered_body_is_rejected": true,
+            "test_mux_wrong_secret_is_rejected": true,
+            "test_mux_stale_timestamp_is_rejected": true,
+            "test_twitch_challenge_is_echoed_as_plain_text": true,
+            "test_twitch_valid_notification_gets_2xx": true,
+            "test_twitch_duplicate_notification_still_gets_2xx": true,
+            "test_twitch_revocation_gets_2xx": true,
+            "test_twitch_tampered_body_is_rejected": true,
+            "test_twitch_forged_challenge_is_rejected": true
+          },
+          "input_tokens": 7016
+        }
+      ]
+    }
+  }
+}

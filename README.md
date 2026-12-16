@@ -21,7 +21,7 @@ Webhook Atlas treats the docs like product infrastructure. Scripts generate the 
 | Content model | A front matter schema, page templates and stable IDs that link events to the endpoints that manage the same object |
 | For AI agents | `llms.txt`, `index.json` with the event-to-endpoint graph, a Markdown copy of every page and the JSON Schemas |
 | Health dashboard | Coverage, check results, test results and the agent build test, built from CI reports |
-| Agent build test | Asks a model to build a receiver with and without these docs, then scores each one with the receiver tests |
+| Agent build test | Asks a model to build a receiver with and without these docs, then scores each one with the receiver tests. First run: 50 out of 50 tests passed either way |
 
 ## What the contract check found
 
@@ -67,6 +67,12 @@ python scripts/build_all.py --refresh vendor/mux-node-sdk vendor/twitch-cli
 ```
 
 CI does this every Monday. If a new SDK release breaks a CLI example in a way no reviewer has explained, the build fails.
+
+## What the agent build test found
+
+A Claude model (claude-sonnet-5-5) built 5 receivers without the docs and 5 with them. All 10 passed all 10 receiver tests: 50 out of 50 tests without the docs and 50 out of 50 with them.
+
+So this test doesn't show the docs helping. The model already knows how Mux and Twitch sign webhooks, because both platforms are well documented in public. A test that measures docs needs tasks a model can't solve from memory. The contract findings are a good candidate: a receiver that adds up Mux file sizes, or routes live stream events on `data.status`, would break on what the CLI actually sends.
 
 ## Run the agent build test
 

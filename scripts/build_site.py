@@ -165,6 +165,11 @@ def health(pages):
             rows.append(bar(f"{cond}: receivers that passed all", c["perfect_trials"], agent["trials"]))
         agent_html = (f"<p>Model: <code>{html.escape(agent['model'])}</code>, {agent['trials']} receivers per "
                       f"condition, run {html.escape(agent['run_at'])}.</p>" + "".join(rows))
+        rates = {c["pass_rate"] for c in agent["conditions"].values()}
+        if len(rates) == 1:
+            agent_html += ("<p>Both conditions scored the same, so this test doesn't separate them. The model already "
+                           "knows how Mux and Twitch sign webhooks. A test that measures the docs needs tasks the model "
+                           "can't solve from memory, such as the contract findings.</p>")
 
     body = f"""
 <div class="meta"><span class="pill">dashboard</span><span class="pill">generated {date.today().isoformat()}</span></div>
